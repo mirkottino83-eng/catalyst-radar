@@ -1,7 +1,87 @@
 {
   "version": 1,
-  "updated_at": "2026-12-18T19:43:13.734450+00:00",
+  "updated_at": "2026-12-18T23:06:05.705413+00:00",
   "events": [
+    {
+      "id": "4b02afeb03e0",
+      "ticker": "RKLB",
+      "company": "Rocket Lab",
+      "category": "Space / Technology",
+      "headline": "Rocket Lab completes Iridium acquisition - Axios",
+      "source": "Axios",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNUmNDdV9kU0NNQ21GZ21ORjhXeUVlemlqTERNZl90aUxSYmpPU1plc2REbFZvdEhLNzJFbHJrSWtFSmZFMXpUMWI1TVVHelBMeFBLQnJaRFBmcVEtVWNNTkFsTWl1Uk8xZm1xNGVCVFFJUzAteXlaWnBSQXpFTC1mRlR6SmxTQQ?oc=5",
+      "catalyst_type": "ma",
+      "published_at": "2026-12-18T21:33:07+00:00",
+      "first_seen_at": "2026-12-18T23:06:05.705413+00:00",
+      "estimated_impact_pct": null,
+      "confidence_score": 67.0,
+      "verification_status": "RSS_INDICIZZATO_DA_VERIFICARE",
+      "pct_at_publication": -0.19,
+      "price_at_publication": 59.8171,
+      "publication_quote_at": "2026-12-18T21:35:00+00:00",
+      "pct_at_detection": 5.29,
+      "checkpoints": {
+        "2": null,
+        "5": null,
+        "8": null
+      }
+    },
+    {
+      "id": "6b82d1b27884",
+      "ticker": "RKLB",
+      "company": "Rocket Lab",
+      "category": "Space / Technology",
+      "headline": "Rocket Lab Closes $8 Billion Acquisition of Iridium Following Accelerated FCC Approval - SatNews Publishers",
+      "source": "SatNews Publishers",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOekJlXzRHYzlsdEVHYXdJVmpqM0VBYmE4bmJKZE1hdnoxRmk3N0k4NVh2M25zUU9JemxSc1A3RlkzSmlOVUpzdlBiS1YyQjZNdEo1bWIwNmZWQkRLOTNIVEJTd3ZIS2NZQXFxaFB2YXRiTTJISi1zTndER2wxeWc4dmI3bmNfVmhRWmtaSnhPTE1najhCRmVtQkN5MFRncUMwSmVtTkpYMlhLT00zc0l4TXduQ0VNS19E?oc=5",
+      "catalyst_type": "ma",
+      "published_at": "2026-12-18T20:12:01+00:00",
+      "first_seen_at": "2026-12-18T23:06:05.705413+00:00",
+      "estimated_impact_pct": null,
+      "confidence_score": 67.0,
+      "verification_status": "RSS_INDICIZZATO_DA_VERIFICARE",
+      "pct_at_publication": 5.4,
+      "price_at_publication": 59.8153,
+      "publication_quote_at": "2026-12-18T20:10:00+00:00",
+      "pct_at_detection": 5.29,
+      "checkpoints": {
+        "2": {
+          "return_pct": -0.18,
+          "price": 59.71,
+          "quote_at": "2026-12-18T22:10:00+00:00"
+        },
+        "5": null,
+        "8": null
+      }
+    },
+    {
+      "id": "b50ee4ca4270",
+      "ticker": "NVDA",
+      "company": "NVIDIA",
+      "category": "Semiconductors / AI",
+      "headline": "Nvidia's $13 Billion Acquisition of Hugging Face Raises Antitrust Concerns; Executive Vows: 'We Will Never Sacrifice the Trust of 18 Million Users' - BigGo Finance",
+      "source": "BigGo Finance",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBXcVRPRkJOTmdndDI0OFE4a2g3djRXS083TFRMUFVBZFh4M0RiYzBVUnk4aUdEQ1QtTWN5QXM5YnVIZ3BMbEZCaFRsOExKNHgzdWdSLUIxRFpPSVNfQVk4M2hLblJZcVdmTmxPM3ZNa0t3R1ZqUXc?oc=5",
+      "catalyst_type": "ma",
+      "published_at": "2026-12-18T18:15:00+00:00",
+      "first_seen_at": "2026-12-18T23:06:05.705413+00:00",
+      "estimated_impact_pct": null,
+      "confidence_score": 66.0,
+      "verification_status": "RSS_INDICIZZATO_DA_VERIFICARE",
+      "pct_at_publication": 1.06,
+      "price_at_publication": 139.23,
+      "publication_quote_at": "2026-12-18T18:15:00+00:00",
+      "pct_at_detection": 2.66,
+      "checkpoints": {
+        "2": {
+          "return_pct": 0.43,
+          "price": 139.83,
+          "quote_at": "2026-12-18T20:15:00+00:00"
+        },
+        "5": null,
+        "8": null
+      }
+    },
     {
       "id": "5947253c7000",
       "ticker": "NVO",
@@ -26,7 +106,11 @@
           "price": 38.885,
           "quote_at": "2026-12-18T17:25:00+00:00"
         },
-        "5": null,
+        "5": {
+          "return_pct": -0.32,
+          "price": 38.575,
+          "quote_at": "2026-12-18T20:25:00+00:00"
+        },
         "8": null
       }
     },
@@ -59,7 +143,11 @@
           "price": 58.825,
           "quote_at": "2026-12-18T18:55:00+00:00"
         },
-        "8": null
+        "8": {
+          "return_pct": 7.8,
+          "price": 59.87,
+          "quote_at": "2026-12-18T21:55:00+00:00"
+        }
       }
     },
     {
@@ -91,7 +179,11 @@
           "price": 792.39502,
           "quote_at": "2026-12-18T17:55:00+00:00"
         },
-        "8": null
+        "8": {
+          "return_pct": -0.41,
+          "price": 806.47998,
+          "quote_at": "2026-12-18T20:55:00+00:00"
+        }
       }
     },
     {
@@ -123,7 +215,11 @@
           "price": 38.885,
           "quote_at": "2026-12-18T17:25:00+00:00"
         },
-        "8": null
+        "8": {
+          "return_pct": -4.16,
+          "price": 38.575,
+          "quote_at": "2026-12-18T20:25:00+00:00"
+        }
       }
     },
     {
