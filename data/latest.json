@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T23:06:05.763408+00:00",
+  "generated_at": "2026-12-19T02:00:17.418708+00:00",
   "status": "ok",
   "monitoring_enabled": true,
   "macro": {
@@ -18,7 +18,7 @@
     "dollar_index": 106.44100189208984,
     "macro_score": 65.7,
     "tech_bias": "positive",
-    "summary": "Tech bias positive. Nasdaq +1.92%, SOX +0.14%, US10Y 4.98, WTI -0.56%.",
+    "summary": "Tech bias positive. Nasdaq +1.92%, SOX +0.14%, US10Y 4.98, WTI -0.56%. Geopolitica: Oil set for weekly gain on Middle East tanker attacks - Reuters",
     "quote_times": {
       "treasury_10y": "2026-12-18T19:55:00+00:00",
       "wti": "2026-12-18T21:55:00+00:00",
@@ -27,9 +27,15 @@
       "sox": "2026-12-18T21:00:00+00:00",
       "vix": "2026-12-18T21:15:00+00:00"
     },
-    "geopolitical_risk_score": null,
-    "geopolitical_risk_status": "UNKNOWN_NO_RECENT_VERIFIED_HEADLINES",
-    "geopolitical_headlines": []
+    "geopolitical_risk_score": 44,
+    "geopolitical_risk_status": "INDEXED_INDICATIVE",
+    "geopolitical_headlines": [
+      {
+        "title": "Oil set for weekly gain on Middle East tanker attacks - Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRGFOOHpaOFAybGlaRUMyUzNCbk93Si1pY0NGajZCbVFMaG9rWFI2dlNPRHNORmxWVTZFUC1KaDRZT19OeGx5Qm1ZcE44YnZ2NXpRQ0ZlV01YcmZEbHZTdS1UMHJncGNTTUphckxkN0E1ZWxHb1ltTkFSS3BwSURlbkU2SkdQQVM4ZVdVYWw5OWFBM2p2a1hlWjltMGJRVVZ1bDJFV0tfYlV0akxx?oc=5"
+      }
+    ]
   },
   "catalysts": [
     {
@@ -44,181 +50,40 @@
       "source": "ABC News - Breaking News, Latest News and Videos",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPSjRxUG5YOFM4MW5UYnpydHEzMFJQQUp1UnJFQkJISjdSR3RMMExUNjRtZDlRb1BSY2p2TENXakkyRE9mbXF3U1p1a25zN0JHS0tRNTNQNWhNeVhCMGlUUjE4Nk4zU0FVYjNpSkxkMlAwek41anJpdWwyN25TblFZLXJwYmN6ZW55TGYzNFQzYzNISWFJX2YzdnZOcmc1Ym9TYjU00gGoAUFVX3lxTE1LSWRlOWRJeGdTVHlLMm5BY25NTURMVDk3b2NRc1cxOURRSE11MkhoT2F0X3FQRU8xM3lMX0p3bXFwSkNBaDRBXzhFbGxGTFdhLV9jbHRnMk90Q2FxWG50bXU0eUE1RWlXVlYydzNfbGdxeXFVNW96SmhpcW1vZ09pdWVFdVBIa01qb3NXUHVLU1gtMjB1YlZFelNMYjJZY2tXcW9SZV82QQ?oc=5",
       "published_at": "2026-12-18T21:00:05+00:00",
-      "age_label": "2 h fa",
+      "age_label": "5 h fa",
       "catalyst_type": "fda_approval",
-      "current_change_pct": -3.98,
-      "short_term_change_pct": 0.05,
+      "current_change_pct": -3.95,
+      "short_term_change_pct": 0.0,
       "relative_volume": null,
       "volume_metric": "1h vs previous NY trading session same clock window",
-      "quote_at": "2026-12-18T23:01:35+00:00",
-      "quote_status": "RECENT_UNOFFICIAL",
-      "quote_age_minutes": 4.5,
+      "quote_at": "2026-12-19T00:55:00+00:00",
+      "quote_status": "STALE",
+      "quote_age_minutes": 65.3,
       "early_signal": false,
       "signal_status": "NEWS_TO_VERIFY",
       "estimated_impact_pct": null,
-      "confidence_score": 69.0,
+      "confidence_score": 48.0,
       "source_verified": false,
       "verification_status": "RSS_INDICIZZATO_DA_VERIFICARE",
       "headline_published_at": "2026-12-18T21:00:05+00:00",
       "event_occurred_at": null,
       "tradingview_symbol": "NVO",
-      "risk_flags": "Notizia RSS da verificare alla fonte originale.",
+      "risk_flags": "Quotazione non aggiornata: non trattare il momentum come live.",
       "factors": {
         "source_quality": 68,
         "catalyst_strength": 98,
-        "freshness": 78,
-        "volume": 28,
-        "momentum": 51,
-        "macro": 50,
-        "extension_penalty": 0,
-        "stale_quote_penalty": 0
-      }
-    },
-    {
-      "id": "6b82d1b27884",
-      "ticker": "RKLB",
-      "company": "Rocket Lab",
-      "category": "Space / Technology",
-      "priority": "normal",
-      "satispay_status": "check",
-      "headline": "Rocket Lab Closes $8 Billion Acquisition of Iridium Following Accelerated FCC Approval - SatNews Publishers",
-      "reason": "Possibile evento ma indicizzato da Google News. La data e quella della pubblicazione: verificare fonte primaria e data dell'evento prima di considerarlo un catalyst nuovo.",
-      "source": "SatNews Publishers",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOekJlXzRHYzlsdEVHYXdJVmpqM0VBYmE4bmJKZE1hdnoxRmk3N0k4NVh2M25zUU9JemxSc1A3RlkzSmlOVUpzdlBiS1YyQjZNdEo1bWIwNmZWQkRLOTNIVEJTd3ZIS2NZQXFxaFB2YXRiTTJISi1zTndER2wxeWc4dmI3bmNfVmhRWmtaSnhPTE1najhCRmVtQkN5MFRncUMwSmVtTkpYMlhLT00zc0l4TXduQ0VNS19E?oc=5",
-      "published_at": "2026-12-18T20:12:01+00:00",
-      "age_label": "2 h fa",
-      "catalyst_type": "ma",
-      "current_change_pct": 5.29,
-      "short_term_change_pct": 0.06,
-      "relative_volume": null,
-      "volume_metric": "1h vs previous NY trading session same clock window",
-      "quote_at": "2026-12-18T23:05:42+00:00",
-      "quote_status": "RECENT_UNOFFICIAL",
-      "quote_age_minutes": 0.3,
-      "early_signal": false,
-      "signal_status": "NEWS_TO_VERIFY",
-      "estimated_impact_pct": null,
-      "confidence_score": 67.0,
-      "source_verified": false,
-      "verification_status": "RSS_INDICIZZATO_DA_VERIFICARE",
-      "headline_published_at": "2026-12-18T20:12:01+00:00",
-      "event_occurred_at": null,
-      "tradingview_symbol": "RKLB",
-      "risk_flags": "Notizia RSS da verificare alla fonte originale.",
-      "factors": {
-        "source_quality": 68,
-        "catalyst_strength": 90,
-        "freshness": 78,
-        "volume": 28,
-        "momentum": 51,
-        "macro": 66,
-        "extension_penalty": 1,
-        "stale_quote_penalty": 0
-      }
-    },
-    {
-      "id": "4b02afeb03e0",
-      "ticker": "RKLB",
-      "company": "Rocket Lab",
-      "category": "Space / Technology",
-      "priority": "normal",
-      "satispay_status": "check",
-      "headline": "Rocket Lab completes Iridium acquisition - Axios",
-      "reason": "Possibile evento ma indicizzato da Google News. La data e quella della pubblicazione: verificare fonte primaria e data dell'evento prima di considerarlo un catalyst nuovo.",
-      "source": "Axios",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNUmNDdV9kU0NNQ21GZ21ORjhXeUVlemlqTERNZl90aUxSYmpPU1plc2REbFZvdEhLNzJFbHJrSWtFSmZFMXpUMWI1TVVHelBMeFBLQnJaRFBmcVEtVWNNTkFsTWl1Uk8xZm1xNGVCVFFJUzAteXlaWnBSQXpFTC1mRlR6SmxTQQ?oc=5",
-      "published_at": "2026-12-18T21:33:07+00:00",
-      "age_label": "92 min fa",
-      "catalyst_type": "ma",
-      "current_change_pct": 5.29,
-      "short_term_change_pct": 0.06,
-      "relative_volume": null,
-      "volume_metric": "1h vs previous NY trading session same clock window",
-      "quote_at": "2026-12-18T23:05:42+00:00",
-      "quote_status": "RECENT_UNOFFICIAL",
-      "quote_age_minutes": 0.3,
-      "early_signal": false,
-      "signal_status": "NEWS_TO_VERIFY",
-      "estimated_impact_pct": null,
-      "confidence_score": 67.0,
-      "source_verified": false,
-      "verification_status": "RSS_INDICIZZATO_DA_VERIFICARE",
-      "headline_published_at": "2026-12-18T21:33:07+00:00",
-      "event_occurred_at": null,
-      "tradingview_symbol": "RKLB",
-      "risk_flags": "Notizia RSS da verificare alla fonte originale.",
-      "factors": {
-        "source_quality": 68,
-        "catalyst_strength": 90,
-        "freshness": 78,
-        "volume": 28,
-        "momentum": 51,
-        "macro": 66,
-        "extension_penalty": 1,
-        "stale_quote_penalty": 0
-      }
-    },
-    {
-      "id": "b50ee4ca4270",
-      "ticker": "NVDA",
-      "company": "NVIDIA",
-      "category": "Semiconductors / AI",
-      "priority": "critical",
-      "satispay_status": "check",
-      "headline": "Nvidia's $13 Billion Acquisition of Hugging Face Raises Antitrust Concerns; Executive Vows: 'We Will Never Sacrifice the Trust of 18 Million Users' - BigGo Finance",
-      "reason": "Possibile evento ma indicizzato da Google News. La data e quella della pubblicazione: verificare fonte primaria e data dell'evento prima di considerarlo un catalyst nuovo.",
-      "source": "BigGo Finance",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBXcVRPRkJOTmdndDI0OFE4a2g3djRXS083TFRMUFVBZFh4M0RiYzBVUnk4aUdEQ1QtTWN5QXM5YnVIZ3BMbEZCaFRsOExKNHgzdWdSLUIxRFpPSVNfQVk4M2hLblJZcVdmTmxPM3ZNa0t3R1ZqUXc?oc=5",
-      "published_at": "2026-12-18T18:15:00+00:00",
-      "age_label": "4 h fa",
-      "catalyst_type": "ma",
-      "current_change_pct": 2.66,
-      "short_term_change_pct": 0.5,
-      "relative_volume": null,
-      "volume_metric": "1h vs previous NY trading session same clock window",
-      "quote_at": "2026-12-18T23:05:54+00:00",
-      "quote_status": "RECENT_UNOFFICIAL",
-      "quote_age_minutes": 0.2,
-      "early_signal": false,
-      "signal_status": "NEWS_TO_VERIFY",
-      "estimated_impact_pct": null,
-      "confidence_score": 66.0,
-      "source_verified": false,
-      "verification_status": "RSS_INDICIZZATO_DA_VERIFICARE",
-      "headline_published_at": "2026-12-18T18:15:00+00:00",
-      "event_occurred_at": null,
-      "tradingview_symbol": "NVDA",
-      "risk_flags": "Notizia RSS da verificare alla fonte originale.",
-      "factors": {
-        "source_quality": 68,
-        "catalyst_strength": 90,
         "freshness": 62,
         "volume": 28,
-        "momentum": 56,
-        "macro": 66,
+        "momentum": 50,
+        "macro": 50,
         "extension_penalty": 0,
-        "stale_quote_penalty": 0
+        "stale_quote_penalty": 18
       }
     }
   ],
-  "movers": [
-    {
-      "ticker": "HIMS",
-      "company": "Hims & Hers Health",
-      "category": "Health / Consumer",
-      "priority": "normal",
-      "satispay_status": "check",
-      "current_change_pct": 3.77,
-      "short_term_change_pct": 1.06,
-      "relative_volume": null,
-      "quote_at": "2026-12-18T23:00:24+00:00",
-      "early_move": false,
-      "status": "ANOMALY_NOT_A_CATALYST",
-      "tradingview_symbol": "HIMS"
-    }
-  ],
+  "movers": [],
   "news_watch": {
-    "updated_at": "2026-12-18T23:05:56.430412+00:00",
+    "updated_at": "2026-12-19T02:00:06.978550+00:00",
     "open_market_required": false,
     "window_hours": 48,
     "status": "OK",
@@ -242,7 +107,7 @@
         "status": "OK",
         "fetched": 16,
         "recent": 16,
-        "accepted": 13
+        "accepted": 15
       },
       {
         "area": "Titoli tech e AI",
@@ -261,6 +126,78 @@
     ],
     "geopolitics": [
       {
+        "title": "Trump calls Taiwan-made chips 'made in China' - DW.com",
+        "source": "DW.com",
+        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPb2s4QzZDWGY3bmVFTnhZVzlsVkRqVV9DbzFYRS12cHVYa3N0TWRmc2lrTzlCakFzQjg2OUsxTTVKcXlJb0VVNTN2T1kteVY0emZhbUV2ZzdtalBQSnBMc3pCb2VvRzBKalFsNkdPbVFhOUVrNDRtYVJhVmxheUNPa0tB0gGCAUFVX3lxTE9VY015N3h4cHEwUUdidmJ2Z01manBGR3ZlenNvVUM2bmZXb2lXMWx1dFpOaENKSVRfN09kZVo0T3pxdzR4ME9HUDZHRS1HM0R0MklnNEFnRDlqVV9RRTFJOUhwNDRjRkJqQ0ZxNVNFRE83VlVvZVB3WHU0RXk4NnZPLXc?oc=5",
+        "published_at": "2026-12-19T00:10:07+00:00",
+        "area": "USA / Cina / Taiwan",
+        "classification": "CONTESTO_NON_CLASSIFICATO",
+        "verification_status": "INDICE_RSS_DA_VERIFICARE"
+      },
+      {
+        "title": "Major Russian Oil Refinery Ablaze After Reported Drone Strike - Kyiv Post",
+        "source": "Kyiv Post",
+        "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9WanVVWmxZdjFBTkc4T2o1LS1LRjhucW1GcUY0R1BMRjlZeXNyMGM5WFFaNlN2QVRlWTIyRTRDbnBnYmpYYlYzN1MyMA?oc=5",
+        "published_at": "2026-12-19T00:08:31+00:00",
+        "area": "Russia / Ucraina",
+        "classification": "POSSIBILE_ESCALATION_DA_VERIFICARE",
+        "verification_status": "INDICE_RSS_DA_VERIFICARE"
+      },
+      {
+        "title": "2 years on, why a US drone ‘hellscape’ for Taiwan remains aspirational - South China Morning Post",
+        "source": "South China Morning Post",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQNXl6NWVna01KU2xBVWVfdGt2SE5MRWtJbl9xWUluMzdNZkdFMF9HY3hlODZaUnRqZ3RHb0M3Uk9OQUt4ZlozeDZsbktUOVRNR3FSdGdIS19QVllkb01zRC0wLUE2Z2MtXzFJeWpLVzJiYjBqN0xMcXJDZU8xbWZ0Qm1OVnd0M191ZDkxVzBaMC1TSV9EV1VNSXZUd2RnWnpDQVV2WHE0ZE5jV1ZkREdrM20xZ3dtUdIBtgFBVV95cUxOU1FUSE5TWEFFQ0czQ1d3QXcxSmhXTzE5dEYwOXF2Z19GQ1c0Wjkwdl9VZVRla0E0T1dod29yRjF4TGp4QVZjVzY4ZlJxQnAzdXB5V1ViSVEwY2dna0dXdkM0RFpsWl9aVFhtTm4yMFVfLWhHWVZOTWhrdTRlMmRtcVhLSXlEUEZtVGlmSU5yUTl4YklWSllndGFGV3FPVERTbktnSmMwdi1wenFDdGdDWHhPbmZJdw?oc=5",
+        "published_at": "2026-12-19T00:00:11+00:00",
+        "area": "USA / Cina / Taiwan",
+        "classification": "POSSIBILE_ESCALATION_DA_VERIFICARE",
+        "verification_status": "INDICE_RSS_DA_VERIFICARE"
+      },
+      {
+        "title": "He Couldn’t Watch His Men Die, So He Jumped in His Truck and Hit the Gas - WSJ",
+        "source": "WSJ",
+        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE13X1Z2NWlpbmVjMkZYSWtVNTUzTkpMT3NZeTVGc1RESXRVeGdaRWtHd0FaZU9MWGUzNjJ6dU5HUGtlWVRYMk1rYlZab1lkTjUxeFNwSngwTVZNUVlOdmQ2RFNlY01XbzhDcmxR?oc=5",
+        "published_at": "2026-12-18T23:58:32+00:00",
+        "area": "Russia / Ucraina",
+        "classification": "CONTESTO_NON_CLASSIFICATO",
+        "verification_status": "INDICE_RSS_DA_VERIFICARE"
+      },
+      {
+        "title": "Shutting the Back Door to Beijing: How Weak Export Enforcement Let America’s Most Advanced AI Chips Reach China - The Heritage Foundation",
+        "source": "The Heritage Foundation",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOWFhWa19WWWFldUFZOWNqSFNqQ1RqeWRsWVFsN2ktTmFTa0hua0dDNjNLNVE3dEVkVUEtLTlwZ2NicWpHMTVocVYzWHBxNDZBLS1uai1IaDhrbzVEWWJ5QnVlN1RocEJybnE5d3BjendpV3F4Y0lPS3FBdjJtY1lJQTc4b1pPSHA4aTdSM3RZdnQyTE45YW5RTWFXal93QmxxZ0Q5eEdjQUh6QnJaX2VhYzJWZ2ZXeTBhVWRCLTg4Mzc?oc=5",
+        "published_at": "2026-12-18T23:50:51+00:00",
+        "area": "USA / Cina / Taiwan",
+        "classification": "CONTESTO_NON_CLASSIFICATO",
+        "verification_status": "INDICE_RSS_DA_VERIFICARE"
+      },
+      {
+        "title": "Drones hit three ships off Romania, leaving one captain missing - Al Jazeera",
+        "source": "Al Jazeera",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQcVpjaWhOd3hvN0lVRklOeG5palJiR3B0R0dsYWNqSWE3NmNpaGxoV0xZOUtPOGhQN0pWaWFZN1RBSHFmcE5Ba3RsVjY2eTZsRjVrNHNGSWhXVmstbVJSa1g4Yy11MzBha0pIX0duSVd2eW1xLWQ3eTJyZlR2a0VOTjc4M2lyamVqQmt3cGNKc1lkOUZ6eUNZSm83R3RmQms0bFFJN1ZPc9IBrAFBVV95cUxQc0h6VXY4UmFXN2E1UkVhcGs0RldNQ3Q3T1hLRlVPTWY4dC1idDhYcXhMWV9nZm9zZ2NBZkRLT2RPaXpreW0zdmhObU5jLVRvTnVSVGJWckdkLUVhTUhMbW9UbEZ0NDljeWNrT3RWang1R2J6Y3Y4N21Yd1VQLTcySHhOQklLNk5aM1Rjb214dlFIek1xVnNSU2Y2RElWbVdIZ3h4X1dpUEwzM0VX?oc=5",
+        "published_at": "2026-12-18T23:37:30+00:00",
+        "area": "Russia / Ucraina",
+        "classification": "POSSIBILE_ESCALATION_DA_VERIFICARE",
+        "verification_status": "INDICE_RSS_DA_VERIFICARE"
+      },
+      {
+        "title": "Trump optimistic he’ll get trade deals with Canada and China before January deadlines - Washington Examiner",
+        "source": "Washington Examiner",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPUHMyMGdqaGdhNm5aMEJGMHJTc2RHT2tRY3FEUzRibDNPMFJESVE5YUNYSVVaSGpGT3hYYWdrUThjdXhKUHFzSWRVWnVvWGhlcW44eGt6eldJVzBsWjlFQ3MyWkdoNzRJb0RQNTktckJGNEtFY015Z1VMRVU1dWtFNWtfSmRsNUoyWGQ0R1BMSzdYbEpDN0xIS2dpMUVmWVVab2Z1dzdRSHdKSTYxdEpqaGpkaVpqajJJdTE1Yw?oc=5",
+        "published_at": "2026-12-18T23:22:10+00:00",
+        "area": "USA / Cina / Taiwan",
+        "classification": "POSSIBILE_ESCALATION_DA_VERIFICARE",
+        "verification_status": "INDICE_RSS_DA_VERIFICARE"
+      },
+      {
+        "title": "Trump labels Taiwan-made chips as 'made in China' - A News",
+        "source": "A News",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPUXBIX1R2M0RwYTk3TElGY0ZoNmxmNGdUUEFTVjJfaWNhemttOVlvMFJrNUkxQmlLN1dwcU5HRkdESFYxMWc1eGl5R2tpVk1YejN5RDZmaFhsOXdOU2lmUTZfN3RzSk84VWtaRUFCdW1VVVJlTHpDNDQ1aVg1UGE3LUM1NnRKWlBzRWNBYUdjdVhaS2fSAZgBQVVfeXFMTkQtLVhsR0JGbERzOGdlWllUWGNNSzJWd0hQWlBicHRvamNoUnFZZlZqdldDWTVrQlhWWE9OMVZOc1ZlQi1IMzF0WU1QZVQ2MDBCakR4OS1fQjFwNjJBdURqMDUxNTlqNFcwc2VlSkpKUTd0OHR3NWFFeDBKZFlrc3VrVWVvYl9NYUVSMWgza1NCSWhZcUU2WXo?oc=5",
+        "published_at": "2026-12-18T23:20:18+00:00",
+        "area": "USA / Cina / Taiwan",
+        "classification": "CONTESTO_NON_CLASSIFICATO",
+        "verification_status": "INDICE_RSS_DA_VERIFICARE"
+      },
+      {
         "title": "Binance Blocks Transactions With KuCoin Under EU Russia Sanctions: how 6 outlets split - NewsCord",
         "source": "NewsCord",
         "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQVllBOUdWSUs3azNwVHVBbUhhNjJqdWxQcTFpeWI3cFloVVF5NXFzcXktMloxaTBoaEo3OGVtYmFydEhsTTNmWlhYQUhHajVuSEVINXZqT2d2SDg0WXhvMFoyVFRYRUN4OFNEaklLVTNDRk1hckNSMlhmM19PeVZzSU1hRGJrOFZVWGFScU8wZzhTb0tUeXVwcTlsQXV5a3JrQ2U5NE15VXBsZHR5YTFkWk9YdEoyYlF4QmE3b0t1bmJDTG94bFNaTm5mREFoY2VKU2FxQXF3?oc=5",
@@ -270,12 +207,12 @@
         "verification_status": "INDICE_RSS_DA_VERIFICARE"
       },
       {
-        "title": "Taiwan’s Foxconn helping with a probe into theft of computer chips sold in China - Delco Times",
-        "source": "Delco Times",
-        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5FMmc0UEN0T19hU1phYU9oUjd2dWk5ZWRKbkwzc0RTWTFCSFNIckItcE15MUpCYkVlTTVDRjVtUFhoMGxMbWU5aVJjX0ZnMFBlSkZPUUxvbzBUTGpXVlV3amE2cHY1TlA2R0Vod0tLczNqMmgzME9tcVZwOA?oc=5",
-        "published_at": "2026-12-18T22:07:14+00:00",
-        "area": "USA / Cina / Taiwan",
-        "classification": "CONTESTO_NON_CLASSIFICATO",
+        "title": "Oil Steadies After Two-Day Jump as Iran Steps Up Gulf Attacks - Energy Connects",
+        "source": "Energy Connects",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQcUlMVHNZaU9XaGptS29WTEtsSnlfbnk0WlI1OThSZXh3ZGgzX3h6ajlrZ2lpZU9EQ0FzU0N4ZlROLWdNZUZKRW9SVGYtY0pDZmExd01YVVJxV254NkxuVkVPVXlTYVRwLTR2MzEyU3RObHBxdVNOQmJBYU0xaE9ReUdLZVQtTllDelM2U3RCM2c1dElZZXZYM1NIMGpyM2RSenhBMnFqRndkOG1ZVkN4UTE2QVR6Tmc?oc=5",
+        "published_at": "2026-12-18T22:18:45+00:00",
+        "area": "Medio Oriente / energia",
+        "classification": "POSSIBILE_ESCALATION_DA_VERIFICARE",
         "verification_status": "INDICE_RSS_DA_VERIFICARE"
       },
       {
@@ -297,75 +234,12 @@
         "verification_status": "INDICE_RSS_DA_VERIFICARE"
       },
       {
-        "title": "Ukraine reportedly strikes Russia's Ilsky oil refinery - The Kyiv Independent",
-        "source": "The Kyiv Independent",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPdUdtLTdiRkt4eDBvczZweXp1QzFNR1cyQmdMcEpUSWFTWDk5SDNvSzlTVU9SVzdsNnN0dzJXS3hBNHQyMjdfVXJLdVQtZEtOM1Bxc1NaOVp3NGN6T2RET2lWSW5WY0tMT3dDdEIwLWxFTy1hd1ZwcTFaM2ZVczVIdFFUbzRYODZhR2c?oc=5",
-        "published_at": "2026-12-18T21:05:14+00:00",
-        "area": "Russia / Ucraina",
-        "classification": "POSSIBILE_ESCALATION_DA_VERIFICARE",
-        "verification_status": "INDICE_RSS_DA_VERIFICARE"
-      },
-      {
-        "title": "How Wagner Veterans Bring Drone Warfare Training Into Russia’s Medical Colleges - UNITED24 Media",
-        "source": "UNITED24 Media",
-        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPOGdSMVM1MmwwejI3d2lkU1c0a2ZZSVg3UlktdENmY3BUWlNVSS1VT1hGQ3dfa0hQeGNUT3F2M1BfR2tYRkFYdUo5MHIxalR2QnM5QzZhMElmWGhDQTh4aHJ1aDI2bWpmYURuS0wzUTU2WjNyNXdRWTZteGFUM3liM1ZxYVRZWUVxZ1N4RnhsWTY1TFQ5d2hncUxUcHhOUUFJTmt4bFZvOWNURHYxTFJVVjF2QlRyb0laV3pFRjM4SkJzNTg?oc=5",
-        "published_at": "2026-12-18T20:46:47+00:00",
-        "area": "Russia / Ucraina",
-        "classification": "POSSIBILE_ESCALATION_DA_VERIFICARE",
-        "verification_status": "INDICE_RSS_DA_VERIFICARE"
-      },
-      {
-        "title": "America’s technological edge is at stake as advanced chips get to China - WSYX",
-        "source": "WSYX",
-        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZzNESHNSY1l0eGQ2NmtoWXdtTHE0ZS1xS3IwVzk1Ym1TaHBXQXJsVUZWWG84S2FrNkxid1JDajJSOUNkZlF3VUhycGhHMnpXbGdrQWh4TGtaTjNMRjQ1V0Q4ZVZOZC1ZMkdKdkZyMFJ0NnNKVE8zNVc4dEZZS3VVVDFfNlZOWkIzZldPR3N0cFBUUlBkNlVPLUVfQVA0ZW55TE8xbmlmWWtEN3pyc3R0Y0ZUWTRWdw?oc=5",
-        "published_at": "2026-12-18T20:39:44+00:00",
-        "area": "USA / Cina / Taiwan",
-        "classification": "CONTESTO_NON_CLASSIFICATO",
-        "verification_status": "INDICE_RSS_DA_VERIFICARE"
-      },
-      {
-        "title": "America’s technological edge is at stake as advanced chips get to China - KSNV",
-        "source": "KSNV",
-        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQZmY5d0tKcE5wd1o2UmZ1T3ZrUkFGb193cy03ell5Q2ttWFo2eV9lRm1RRnpDT1M3MHltSkYzNnhESnV3YVA3ZFpZN1FzUndRVVozZGgzcVVGeUVoaGU5R2lJcFRSanA1VDlIbmFDTjVvX2l1U18zWFo1bXFJOENablNxam9IMUpZQ0VTUVpLMlhpcHpoa3JkZkxHRng5WU5vaXd6bkhwd2w4S3BlRDBxZjVFa21VUQ?oc=5",
-        "published_at": "2026-12-18T20:37:30+00:00",
-        "area": "USA / Cina / Taiwan",
-        "classification": "CONTESTO_NON_CLASSIFICATO",
-        "verification_status": "INDICE_RSS_DA_VERIFICARE"
-      },
-      {
-        "title": "America’s technological edge is at stake as advanced chips get to China - WPDE",
-        "source": "WPDE",
-        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQm14RkVPcXVacXB6bWxLX2h6c1VLMmpjVzUxa3p5TjNpUDVJSUxGbkxUbVQ4Q0pQdkVNRC1fSmpFUTFnVnBVU2Rya2M3T3RuYXhRZ3hURTNFQ05ZVlROZGw3ajdpa1ZGZ3lQNDlLZ3VxWWp6ZFZJNTRDalB3endFeVBuRTZkcGpkaTZ4ei10czB2N3dVY0gtQmRzdlZ4QnNkQnBpaFVwajY?oc=5",
-        "published_at": "2026-12-18T20:34:12+00:00",
-        "area": "USA / Cina / Taiwan",
-        "classification": "CONTESTO_NON_CLASSIFICATO",
-        "verification_status": "INDICE_RSS_DA_VERIFICARE"
-      },
-      {
         "title": "State Department sanctions Iran’s oil and petrochemical products trade - JNS",
         "source": "JNS",
         "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPQnF0dmpfS2lISXlKNG5Ld2hCNnNDWGFnYlZuNWFSbWFlcTFRTFJpN2ZqX0JZNkt6XzJzb3lDUEZ2eEp1Sjh1MjVsS3hTcURBQmJ6WEYwQVYzbVhRUDJVQXNpVWpldy1lSXZ5LTlDUXJDOEVDdG5ZX2I2YkNhTUltSFBrVlpGR1VqUlFGa3pCa1NhUHN1R2dhODNZTkpfVTZZZENXUlhB?oc=5",
         "published_at": "2026-12-18T20:16:48+00:00",
         "area": "Medio Oriente / energia",
         "classification": "POSSIBILE_ESCALATION_DA_VERIFICARE",
-        "verification_status": "INDICE_RSS_DA_VERIFICARE"
-      },
-      {
-        "title": "EU's 22nd Russia Sanctions Package: Key Business Impacts - Clark Hill",
-        "source": "Clark Hill",
-        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPMFVCTkhJNjhCS0hOa1hHaDVKdTdSUHo1dE50aG1FY1FyMW9JX3BQd0hQeDdETEl3YzZlREkyZUlLenp3V2ZtYzNDdGdzMzNsX2cwRS1mZVhYalA1MEN3anh6LXBOTHkxQVdwb2tlQ194SW1MRV9qQkFMaUExbkRRV1A0bWNjeWZZSXBObHBYNC02aDgxVV9UQQ?oc=5",
-        "published_at": "2026-12-18T20:11:11+00:00",
-        "area": "Russia / Ucraina",
-        "classification": "POSSIBILE_ESCALATION_DA_VERIFICARE",
-        "verification_status": "INDICE_RSS_DA_VERIFICARE"
-      },
-      {
-        "title": "Trade Year in Review: Transshipment, Tariffs, De Minimis, Forced Labor, CAFTA-DR - Sandler, Travis & Rosenberg, P.A.",
-        "source": "Sandler, Travis & Rosenberg, P.A.",
-        "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNVlVqTDlfdThOR1dQMG5CUFlEQ2ZXcDBnZFZqWl9OTlRiNm5YM2JRY3dGOVdvbDNoVzgwRU9rZkF4TEtPWDdsX3NsblVtYUVNT2NaSW5HWFJpWDlDUFZ5XzB3ejdzclh1cmZZbVZPNnBDbTJGSHdReUloN2c3S0FtZm5JTnVnQXprRk5uN19HcTJhMm0zbXFnX21kOVk3bUNURXd2V3hyeW1KQ0ZGa3JSLVJlbW5zRFdYLXBobjZVNDNqazYzS192aWZ2TjBfRXp3RzcxbDdMVXQwaFdRZ2dOYQ?oc=5",
-        "published_at": "2026-12-18T19:57:05+00:00",
-        "area": "USA / Cina / Taiwan",
-        "classification": "CONTESTO_NON_CLASSIFICATO",
         "verification_status": "INDICE_RSS_DA_VERIFICARE"
       },
       {
@@ -385,33 +259,51 @@
         "area": "Medio Oriente / energia",
         "classification": "POSSIBILE_ESCALATION_DA_VERIFICARE",
         "verification_status": "INDICE_RSS_DA_VERIFICARE"
-      },
-      {
-        "title": "Eight nations call for end to attacks on commercial shipping after talks in Berlin - Reuters",
-        "source": "Reuters",
-        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPd0tkWDgwcWFjV29qMDIyclZCM0RhQWt4MEZuV2lRZGxrOUp5YmlwYndPVWswaV9lUGl3Njc2U3NCTUZENTVvdXdad1FkQzYtZ1BITWhuLUZHd01FOWx6VFZTQ1BxYjkxSVlQazA4VERORExLNE01T0t6M0NhSnVCcUtVQ0I4a1BVYW5KS2tZSFNRWElreGhKRnoyeU1tV21RTjlhWDRR?oc=5",
-        "published_at": "2026-12-18T17:33:43+00:00",
-        "area": "Medio Oriente / energia",
-        "classification": "POSSIBILE_ESCALATION_DA_VERIFICARE",
-        "verification_status": "INDICE_RSS_DA_VERIFICARE"
       }
     ],
     "corporate": [
       {
-        "title": "2 suspects in case of $200 million of stolen Nvidia chips are illegally in the U.S., feds say - San Bernardino Sun",
-        "source": "San Bernardino Sun",
-        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZTNhYXF3WmswbzYtQzBqRDRHMzlvZmxuS3lyb0ZHbWdIb2I0bHlET25IeU1ndDY3N1VXOVVfRGdtVGVIVXlWaF9xNWUtbjdTb05aYzFWeUpDZTl3bW1VWklfSkV3R3g5RzFveFczLWl0amVLNHlkenBWRFpEVUZ1TVZWblktTVc4UkxkT2ZJWE0wOGxfY2R2Ym44bVYzNUxKMEZTNXM4ZWE1WnlrbF96NWx4c1JCSU5hTWhYWkNHOHY3ZUE?oc=5",
-        "published_at": "2026-12-18T22:52:30+00:00",
+        "title": "Stocks close higher for third day but Micron weighs on chip rally - Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZk4tZkxOY3IxdlFSRjk5M2w2ZnlYRzY1ZGlhUkZmajFLcTV5bjFwcnZCYmlLUmduWjZoUUY2Rm9teVBMZXFBdi1FdnNvNkdCZkc1bUt3R2w1NXBPRVVhaUh0T1AyVW9SV2N5MjRlV2pGODlTNjB1eGtEbEVGalpLOUduLXBBTGZoTlpTajhESlNsTVYzYXRSWnZZR3JWYWFpM21naS1UakZOdGc1eUtMeGFpQURyUQ?oc=5",
+        "published_at": "2026-12-19T00:26:16+00:00",
         "area": "Titoli tech e AI",
         "classification": "NOTIZIA_SOCIETARIA_NON_VERIFICATA",
         "verification_status": "INDICE_RSS_DA_VERIFICARE"
       },
       {
-        "title": "Hims & Hers Adds Novo's Glemway® to Weight Loss Offering Following FDA Approval - Morningstar",
-        "source": "Morningstar",
-        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPd0Q1Tmx0S1RZTVhQS1BxdjdaR3MzTzFsaXA3eE8zQXFHWGVyMjBuQXpoRTZ5eVkwMEpadU5PYnVsdzRLb2dSbmhOcWtnd1dWM0UzNEpzU3hfMW9QZnlhbTN3VUM3RzVJd2ViUFFVTjJMc3AtSzgweHRSZUJWT00tSGdRYUFBQkRTTFhZd19rcUxoVnZjNlVOLTV4dTZNeVRMWUpjaHY1eG9RNmRUaVRvOTJOOXF2UnNnNVFPcm5kMXY3eGk3cWJUdHo5VjczVHVzTjlr?oc=5",
+        "title": "Outlook Therapeutics, Inc. (OTLK) Earnings Preview: From FDA Approval to Commercial Execution - AlphaStreet",
+        "source": "AlphaStreet",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOMEtmNXNNS3hOVUh0SC1RU1JBOFEzU09QUFNOS29YeHcwVy1FVHl5azNEYXJTR2dISjB1Q0pNMFdJR3pHcHdnVi0zY1BYbUZJMUN6YzV2MzhHd3E2VndxQ2RQMjQ3V05VTDVRZVp3QkhtWlN2Zy1Vd0hTZGxQQ3pqeXdYSWloVnFlbG52YTJtcjZfcGo2dFlHME5fY096UXE1ZXNFYU5sTWlpQS01dnN0ekJpMDFIci14X1HSAboBQVVfeXFMTjBLZjVzTUt4TlVIdEgtUVNSQThRM1NPUFBTTktvWHh3MFctRVR5eWszRGFyU0dnSEowdUNKTTBXSUd6R3B3Z1YtM2NQWG1GSTFDemM1djM4R3dxNlZ3cUNkUDI0N1dOVUw1UWVad0JIbVpTdmctVXdIU2RsUEN6anl3WElpaFZxZWxudmEybXI2X3BqNnRZRzBOX2NPelFxNWVzRWFObE1paUEtNXZzdHpCaTAxSHIteF9R?oc=5",
+        "published_at": "2026-12-18T23:09:25+00:00",
+        "area": "Farmaceutica e settori",
+        "classification": "NOTIZIA_SOCIETARIA_NON_VERIFICATA",
+        "verification_status": "INDICE_RSS_DA_VERIFICARE"
+      },
+      {
+        "title": "2 suspects in case of $200 million of stolen Nvidia chips are illegally in the U.S., feds say - San Bernardino Sun",
+        "source": "San Bernardino Sun",
+        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZTNhYXF3WmswbzYtQzBqRDRHMzlvZmxuS3lyb0ZHbWdIb2I0bHlET25IeU1ndDY3N1VXOVVfRGdtVGVIVXlWaF9xNWUtbjdTb05aYzFWeUpDZTl3bW1VWklfSkV3R3g5RzFveFczLWl0amVLNHlkenBWRFpEVUZ1TVZWblktTVc4UkxkT2ZJWE0wOGxfY2R2Ym44bVYzNUxKMEZTNXM4ZWE1WnlrbF96NWx4c1JCSU5hTWhYWkNHOHY3ZUE?oc=5",
+        "published_at": "2026-12-18T22:52:36+00:00",
+        "area": "Titoli tech e AI",
+        "classification": "NOTIZIA_SOCIETARIA_NON_VERIFICATA",
+        "verification_status": "INDICE_RSS_DA_VERIFICARE"
+      },
+      {
+        "title": "Hims & Hers Adds Novo's Glemway® to Weight Loss Offering Following FDA Approval - Yahoo Finance UK",
+        "source": "Yahoo Finance UK",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQOFd1SWJVM0ktUzZLc1hGR21rdEY2VlRyVzlDNzdVYlZadFh3ek5obm1UYjJQdGRNNi1ENTdxcGZGTk9EN3NVRVpMdnotSmdTamNRS0hldmIxdTRaMWtOc2pTTDNEZDdLMWVOejBEOXUtNUhIU2VaV0dBajRVOXg2UmVlYw?oc=5",
         "published_at": "2026-12-18T22:10:00+00:00",
         "area": "Farmaceutica e settori",
+        "classification": "NOTIZIA_SOCIETARIA_NON_VERIFICATA",
+        "verification_status": "INDICE_RSS_DA_VERIFICARE"
+      },
+      {
+        "title": "Stock Market Today, Dec. 18: Micron Stock Finds Its Footing After Post-Earnings Plunge Despite Record Results - Nasdaq",
+        "source": "Nasdaq",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQNnlWb2VVVHprTm91UVVOZUJnWUxvemJyeFgzb25VU012QlNLa0ZtUmtfX2FGNENPUVR0RVMtRnlIa2M2MUxacXZVYk1zUGZpaWFGZnJ2QjRFYjBlbXF5MDlnVkRHbC1xaXJYamJ3R1hmcGdVX2YyWjZmeDl1VUREY1FvbmRfME1jM01iZUxNSlQydVRERk1FUDExZmhpbmF5OTBtUVJJaGIyVkg4bVQ4eXRseWg4QQ?oc=5",
+        "published_at": "2026-12-18T22:06:00+00:00",
+        "area": "Titoli tech e AI",
         "classification": "NOTIZIA_SOCIETARIA_NON_VERIFICATA",
         "verification_status": "INDICE_RSS_DA_VERIFICARE"
       },
@@ -434,15 +326,6 @@
         "verification_status": "INDICE_RSS_DA_VERIFICARE"
       },
       {
-        "title": "Micron Just Beat Earnings, Yet Plunged Nearly 10%. If You're Tired of AI Chip Whiplash, These 3 Boring Dividend Stocks Pay Over 5.5% for 2027. - Nasdaq",
-        "source": "Nasdaq",
-        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQLWF3YXlja2lJSUFSTHlMU09MdGQ3ektWMkdveXVrWjNfRkNKV1V2N1llQzlrSEVWUEFNbWh0WnYteWJQQ1RDTWhKUnlNLVR5YzB2d0FFZ3pwYTJhNTI1ZVBIR0NpZ1Q0Rk82OVhPa0JBM2ozaDAtOW5teHppa3U1d2diM3RBeERmSElfZVk0YTMxY1lrVXdneGhZNXJ0a09ENE1hWGtnV2pjNFZmak91YWRSQnZpenFITVNJ?oc=5",
-        "published_at": "2026-12-18T19:35:00+00:00",
-        "area": "Titoli tech e AI",
-        "classification": "NOTIZIA_SOCIETARIA_NON_VERIFICATA",
-        "verification_status": "INDICE_RSS_DA_VERIFICARE"
-      },
-      {
         "title": "Micron reports record earnings, big profit, stock buyback — and its stock drops - BoiseDev",
         "source": "BoiseDev",
         "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOLTVKTjdKekVfLWdJU2hycEstVGVkR09xQnBBUVhFUmNuM29lMXRadE13M1BtamJPRmkzNFdhbUc5UVFtVjEyWktfcHpuSDZNQjBvVUV6MGJNS09WZ3U0LVRMWER3anlkeWRUWVd6Y3I2VHFUck9rX2pDWnREMHh2elBTQkZRS2poVlFTUUR0VnlXdUhyY3FBVDV2MUdlMjVmbFVnXzhMMTB0VGd4bEhJdHNXQQ?oc=5",
@@ -457,24 +340,6 @@
         "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNRWZ0U2MweUlBaDk3ejBhd25zZlM1MVBUaHZFUVAyekVndTJhVjlYZFR2aG82dnlYSzRjRE1LcTZFSkpmbTNJck1LZTBpck12LVU0OVREbFVYbTV5Yk53Y29nQVp0ejhtT3ZuTEM3VHQ0dWhfY3BNdlB6enVmc2pfMEFwTVFhZHdqQS1PcTFUOWE5eE1kZ0NpcGQ2bEx6VWxEYmw4MkhRalFpdjdBQzVF?oc=5",
         "published_at": "2026-12-18T18:30:03+00:00",
         "area": "Farmaceutica e settori",
-        "classification": "NOTIZIA_SOCIETARIA_NON_VERIFICATA",
-        "verification_status": "INDICE_RSS_DA_VERIFICARE"
-      },
-      {
-        "title": "Novo Nordisk Stocks Fall 3.95% Despite FDA Approval of Glemway - TradingView",
-        "source": "TradingView",
-        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPMW8xZURsVmhEeFdFVEJIMkpBR2EzZFFGSHJqdUhnZ2lJWXNvUUpIeks3RXFuc3BYSlk1b2JyanlnRFZ1MTM5N2JxSXcwMWU0am5yUnlRX2R4QWt5cnUyTkVmSXR5NHQzZDhJd3dGekFEa1dHbHBRQUlRbWZtbEs5b3dRajQ3SExWdVROT0VCLWFKWm9IZ0cwT2RwcWtuQUpRdFJiZmcweTVWOXRhNFZ4S3JLSzJ4ZmJzakpEYU93?oc=5",
-        "published_at": "2026-12-18T18:00:22+00:00",
-        "area": "Farmaceutica e settori",
-        "classification": "NOTIZIA_SOCIETARIA_NON_VERIFICATA",
-        "verification_status": "INDICE_RSS_DA_VERIFICARE"
-      },
-      {
-        "title": "Why Micron Stock’s Post-Earnings Tumble Is a Good Sign for AI - Barron's",
-        "source": "Barron's",
-        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPMlRTbTBPaUZramZKZjRJS2ZBVlFWS3A4QVU0OWdkWEZndU5vT0o4N25RcWdDblR4bk1KTTZUWDNWOFNlUFVpNm5CbnhaZEtPZWFCS2kxalpwWFdmSTVLWHJUX2d2bGVUT1ctRUZWdW8tSnR0MHE2MUNPWGZXWFJ5S21xQUxjU28?oc=5",
-        "published_at": "2026-12-18T17:16:00+00:00",
-        "area": "Titoli tech e AI",
         "classification": "NOTIZIA_SOCIETARIA_NON_VERIFICATA",
         "verification_status": "INDICE_RSS_DA_VERIFICARE"
       },
