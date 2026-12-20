@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T18:28:26.930407+00:00",
+  "generated_at": "2026-12-20T21:49:53.452378+00:00",
   "status": "ok",
   "monitoring_enabled": true,
   "macro": {
@@ -34,54 +34,276 @@
   "catalysts": [],
   "movers": [],
   "news_watch": {
-    "updated_at": "2026-12-20T18:25:34.676482+00:00",
+    "updated_at": "2026-12-20T21:49:43.119487+00:00",
     "open_market_required": false,
     "window_hours": 48,
-    "status": "SOURCE_ERRORS",
+    "status": "OK",
     "sources": [
       {
         "area": "Medio Oriente / energia",
-        "status": "ERROR",
-        "fetched": 0,
-        "recent": 0,
-        "accepted": 0,
-        "error_type": "HTTPError"
+        "status": "OK",
+        "fetched": 16,
+        "recent": 16,
+        "accepted": 15
       },
       {
         "area": "Russia / Ucraina",
-        "status": "ERROR",
-        "fetched": 0,
-        "recent": 0,
-        "accepted": 0,
-        "error_type": "HTTPError"
+        "status": "OK",
+        "fetched": 16,
+        "recent": 16,
+        "accepted": 16
       },
       {
         "area": "USA / Cina / Taiwan",
-        "status": "ERROR",
-        "fetched": 0,
-        "recent": 0,
-        "accepted": 0,
-        "error_type": "HTTPError"
+        "status": "OK",
+        "fetched": 16,
+        "recent": 16,
+        "accepted": 15
       },
       {
         "area": "Titoli tech e AI",
-        "status": "ERROR",
-        "fetched": 0,
-        "recent": 0,
-        "accepted": 0,
-        "error_type": "HTTPError"
+        "status": "OK",
+        "fetched": 16,
+        "recent": 16,
+        "accepted": 10
       },
       {
         "area": "Farmaceutica e settori",
-        "status": "ERROR",
-        "fetched": 0,
-        "recent": 0,
-        "accepted": 0,
-        "error_type": "HTTPError"
+        "status": "OK",
+        "fetched": 16,
+        "recent": 16,
+        "accepted": 12
       }
     ],
-    "geopolitics": [],
-    "corporate": [],
+    "geopolitics": [
+      {
+        "title": "Russia intercepts Ukrainian-modified S-200 ballistic missile targeting Moscow - TRT World",
+        "source": "TRT World",
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBaVlFqQ215djBDcjdYZVE4cU9JT05ZMGVDWW1BTTZEdHF4V3B1dW1CYXF0RTdwQ1pBaEtqa3NiU1kxaFVmOFFrRHpoUXN3anE1VFBHRkdiWEI?oc=5",
+        "published_at": "2026-12-20T21:34:08+00:00",
+        "area": "Russia / Ucraina",
+        "classification": "POSSIBILE_ESCALATION_DA_VERIFICARE",
+        "verification_status": "INDICE_RSS_DA_VERIFICARE"
+      },
+      {
+        "title": "Four oil tankers hit by explosions in Strait of Hormuz, Iran says - Qazinform",
+        "source": "Qazinform",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQeE5FNnA0S1VTdHlqMmxhVmpUand0YmNxMENSaHBtbHZRbGl4N3Q5Y0lDV2dUb29XelFYNG54UEZkWTMxZlQ5N3E3UW1nclM4OURNRHFmX09pNWpkSXJkaFFkZ3JVUktSTEtHQkU0RU52dEFWYUk0aW1kZHFSNlo0emg1eHd6dk9wSU0wOW91RlkyaEtFWEdzMHREWDVjdzDSAZ8BQVVfeXFMTi1yY0tDRUQ4eThCX0ZYRERiR2FrQzFUR0hodTBiQS1ubVZpdkp6Q25uQ0tNcnhZLWVyM0Q1S0pydG56R0o1WHpJa19LdWxocVJ5b1VpeFg2eHFIc0ZpREJjQUhwNWxaS0dwdkNBUGdtcjZnN3BwM2tSVm81Z1FvdmtxN09lZEU3RC1ublhPZDdlQk5oUjBtUEs5TnV3bnpJ?oc=5",
+        "published_at": "2026-12-20T21:23:55+00:00",
+        "area": "Medio Oriente / energia",
+        "classification": "CONTESTO_NON_CLASSIFICATO",
+        "verification_status": "INDICE_RSS_DA_VERIFICARE"
+      },
+      {
+        "title": "France talks friendship and sanctions relief as Israel continues killing Palestinians in Gaza - Middle East Eye",
+        "source": "Middle East Eye",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQNWZjOXpPZk5NUHlEMTRmajdpNVFGTVo2NzNTY0h2cDVvWUg3MlhvMGxUazNrcmo0bUkxR3NXNVp5SUpEVUFHM0NGS1hvRUR6aEFPYVlxdWtVTTJGSXloaksxTXR4TUF4NWRWNHBRaDZIUVp0UmlDRk9QVV9XeUlKQ1hhMHFrbm9NTV9UcHRfanNvaVNtWURlRGp6TnZUeDFUaGt3LUdkZFlwcVZFR3dHdF9EdVF1UjZTODJJQ1JKQQ?oc=5",
+        "published_at": "2026-12-20T20:53:00+00:00",
+        "area": "Medio Oriente / energia",
+        "classification": "POSSIBILE_ESCALATION_DA_VERIFICARE",
+        "verification_status": "INDICE_RSS_DA_VERIFICARE"
+      },
+      {
+        "title": "US lawmakers move to stop China getting advanced AI chips after Nvidia scandal - The Independent",
+        "source": "The Independent",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOZ25pYlFjQnZoZ0M2bmNxakpTUVk3OUdqamdGbEUtOE5xUUdlQlU5UExmX0R4MHVrOGc1NGxCVF9ibTZqMi01LTF1N3VVTWxoell2MEFPaF9BMDdUYlVMbUt1cUZDOUZTX3JUWWJsMk96OTgyblNPUkU5ZEpYalZfZmQ1UFFpdVVsajZLYmJTWGRqaldnaDY1OXIyRXUtdzVtMk5pR2JGU2hrbk1iRE1zbW9RRHROWFlWd1F1Vw?oc=5",
+        "published_at": "2026-12-20T20:27:00+00:00",
+        "area": "USA / Cina / Taiwan",
+        "classification": "CONTESTO_NON_CLASSIFICATO",
+        "verification_status": "INDICE_RSS_DA_VERIFICARE"
+      },
+      {
+        "title": "Congress rushes to tighten AI export controls in aftermath of Nvidia investigations - ABC News - Breaking News, Latest News and Videos",
+        "source": "ABC News - Breaking News, Latest News and Videos",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPX0RWbG1USlpBZnV4d29GMG52WDJtaVp6OTA1ajBOdmt3bFhEZmszeXZMcVJBamM0ZldvTF9ZMnRxOGZBSGpTLWc5MXhud3pvbHR4WDBGRENiQVNoaFZIb3lfS3hGclZtT0k5dzkwWkFoRTg5UmlVcXdzVUpsa3RIckxESnZQQUNkTl9kNm42OWtCbXpTX1Y2dEVqbXRjNWFnSWR4bUVENndTZVRHZ3pN0gG0AUFVX3lxTE5mSzVhM0hES0I4YzBGYVhubnJkRzJLbVNjY2djbWtFSGpHQmlma2JWS05VNEc4THNONzk4bnBmYXh2clNVVURNVzQzNmx5cVpZWjN4dnNlNldHbTJmXzFyaV9UczE2OUtKLTY3TnpjVDQtazU3bVluZDVEWnlBSnRlcXFIeXVNRkJKNzJsRVpmeG1QdWVsQ2lEdXpyeGZYVXVpMGpUNmcyTlZ3VUNHcklCcE03bw?oc=5",
+        "published_at": "2026-12-20T20:24:28+00:00",
+        "area": "USA / Cina / Taiwan",
+        "classification": "CONTESTO_NON_CLASSIFICATO",
+        "verification_status": "INDICE_RSS_DA_VERIFICARE"
+      },
+      {
+        "title": "Ukraine attempted 1st ballistic missile attack on Moscow, says Russian military official - Anadolu Ajansı",
+        "source": "Anadolu Ajansı",
+        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNaUZ6cUxwbVJubXFsbWpHbm9MWG5NNWN6Y2hMa3c1Y3ZGZ21GOERVUlE0d29nNEtlV0QzbmZsR1pYRWtTUTFuaGlXcVpyUmdaNlNsaFYwOVk2RU8zdVBPZDJoMTlhenlwR1MyaC1GWF9OVWZQYXlNQlY2YnhITElOWFpmOHlBS3Ytb0NDaEdaQWRuQzdrNkRZRzg1dmpCVnZFaFlSbjhEVFpWRllLbUVXTXVYUXE3OWJtUFR6UVFqdV9EQlJWeUhlcmN4R1ZBTWJnRXJ5Ni1HRQ?oc=5",
+        "published_at": "2026-12-20T20:21:08+00:00",
+        "area": "Russia / Ucraina",
+        "classification": "POSSIBILE_ESCALATION_DA_VERIFICARE",
+        "verification_status": "INDICE_RSS_DA_VERIFICARE"
+      },
+      {
+        "title": "Who is Iran’s new oil minister, Hamid Bovard? - Yahoo",
+        "source": "Yahoo",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQMms5RnF0czhsaDN1WkczSXpFTGl6SHhZMUFTeURuR0NCLTF0bjAyWG9JLTFjamhCdk5DYTVjWEYzMlpHTjM0TmJTdkhybzQyRXZSRkJhWHFBSHIyRFdHWXJad1VWQmtmREFUNlEzWkh6Skw1ZHZERUVscHJOY2NvS0w4Yy1oNjlQVkttbXExZWwyVjVa?oc=5",
+        "published_at": "2026-12-20T20:19:08+00:00",
+        "area": "Medio Oriente / energia",
+        "classification": "CONTESTO_NON_CLASSIFICATO",
+        "verification_status": "INDICE_RSS_DA_VERIFICARE"
+      },
+      {
+        "title": "Israel's shipping administration says new Zim proposal still fails to protect national interests - CTech",
+        "source": "CTech",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBjN19GUFZ5NFVmT2t0MHNrNlZNc0FyZjhHVE9YWnFsVmtJZG9qbDdqUmJkNE5XUHZWdm4xVjA1SE5qM2tVX0NwZHRKa3dWWWRVMnVPMm5hdHY1ZDQxVVJxQmUtVjhnUnM?oc=5",
+        "published_at": "2026-12-20T20:06:00+00:00",
+        "area": "Medio Oriente / energia",
+        "classification": "CONTESTO_NON_CLASSIFICATO",
+        "verification_status": "INDICE_RSS_DA_VERIFICARE"
+      },
+      {
+        "title": "Trade & Climate Tracker - China–ASEAN Protocol to Further Upgrade the Framework Agreement on Comprehensive Economic Co-operation and Certain Agreements Thereunder (CAFTA 3.0 Upgrade Protocol) - International Institute for Sustainable Development",
+        "source": "International Institute for Sustainable Development",
+        "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxOSHdYTTRGR2JnVXRoTFY4NU0xdEo2WWZCSUZWRDJGTmJ0ZlBlR3B6MFhkQi1oODNBaGpNUHJZM2JwbnZJMkxMclN0MGpOQnMwWGFuOExpcFNvUGNWZHJXSkdRSnFYdDhWUWZqZTI1blIzQndpdWFNRWthMXlQYnp2bnNyTEt5TWNfOTJVSzJ4WkdBOHVuT1ZQMnhObW03dUZDaVpEMXB1bkpvUVIzOWxNWHVfUVdza0lWVTc0M1drMV9hb1lCa3hxa2JTdnlhZEhyTms2eE1KZ2xGaGxDYnhxSlBkWFpSSDdyNVZqVkhFMEZQeTN5U3RvTUpVTVhqTWVFY1JuTXpBNU5JbUllci1HdmVJX2t5Z1FkdW1pUVp5STFBLVJ3cGd1NnBDQkEyWHRTU2NmMmtrdmt6ZVRKTE13azNB?oc=5",
+        "published_at": "2026-12-20T19:56:58+00:00",
+        "area": "USA / Cina / Taiwan",
+        "classification": "CONTESTO_NON_CLASSIFICATO",
+        "verification_status": "INDICE_RSS_DA_VERIFICARE"
+      },
+      {
+        "title": "France moves to end sanctions against Israel in diplomatic breakthrough - Ynetnews",
+        "source": "Ynetnews",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1HcHI4X1FBV0s0dzBWWFNpbmVNTmlsY2xTd05fNG9PLUVLd1BuMUlXM0RsYUxPbVdoUVRORUhUbFU5S1BjRGRVZ1ltbkxNUmN2dW5vdmVR?oc=5",
+        "published_at": "2026-12-20T19:53:56+00:00",
+        "area": "Medio Oriente / energia",
+        "classification": "POSSIBILE_ESCALATION_DA_VERIFICARE",
+        "verification_status": "INDICE_RSS_DA_VERIFICARE"
+      },
+      {
+        "title": "Romanian president blames Russia for drone strikes on three Black Sea ships - The Business Standard",
+        "source": "The Business Standard",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPRjlRTkNSOWZMVG5WelAxZGlPdWpyRkNSQ1BSYXFRSkdONE4wU3pueXlmM3FlRU9YN0x2RzFkQ0dzc21LV1VIY1Q1Z1dxNmhhNUx6R01SSHBNSXM5aXZvR2Y3MmNINk5MZXhWbldncklfS3F6Zk54QnRjcG1jaEREVDVOOGRLM2NjWUFRZlE5ZHR3MDV0dWpZdzJ6QWVNOVJiMkRJSHUtQlVkQQ?oc=5",
+        "published_at": "2026-12-20T19:47:24+00:00",
+        "area": "Russia / Ucraina",
+        "classification": "POSSIBILE_ESCALATION_DA_VERIFICARE",
+        "verification_status": "INDICE_RSS_DA_VERIFICARE"
+      },
+      {
+        "title": "Colombia seeks Ukraine’s drone defence help after attack on president - IntelliNews",
+        "source": "IntelliNews",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQd2dHV3B1cnNzVUNqMEtWT1YyRzZDOFFzRmdPSXJvME5haHFNc3E2Vm9xeTlmUDY0WnZyTi1HNVRxVUNsWnYyREVMMlFEQXZjdXJxYUM0MlFGT19nMHh5U1BUcHp1clk1TzQwRmltYl9nOFpla3NwUS1NNzVxUm04YktvVVFheGtWbExiSzdvWDJkWk9NcDkxOGpxRnR6Zw?oc=5",
+        "published_at": "2026-12-20T19:23:42+00:00",
+        "area": "Russia / Ucraina",
+        "classification": "POSSIBILE_ESCALATION_DA_VERIFICARE",
+        "verification_status": "INDICE_RSS_DA_VERIFICARE"
+      },
+      {
+        "title": "Ukraine's drone chief says Russia has quietly restarted forced mobilisation - Yahoo",
+        "source": "Yahoo",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOdm5RMlBLUTE1Z0dXYmxRU2VlR2pyck9OQWltWkJoTGYwU19IVi1kU1pOaFpkdTM4ZlhOSGVrb29tbEp2aGN6ekF2T192UVVTZUk0cUdKQ1ozZ0JQNXptcWdNOHgxT1oyaGQzUHVEbUpiSWg0MmNaTVU4d0dDSHFyQ3JaTERaajZwbVdTbzJyZk5sQm8?oc=5",
+        "published_at": "2026-12-20T19:21:24+00:00",
+        "area": "Russia / Ucraina",
+        "classification": "POSSIBILE_ESCALATION_DA_VERIFICARE",
+        "verification_status": "INDICE_RSS_DA_VERIFICARE"
+      },
+      {
+        "title": "Senate Passes Sweeping AI Chip Export Controls, House Vote Next - Newsweek",
+        "source": "Newsweek",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZUZHVk5nUktVUWZ0QWpyWV82cFphUEJZbldKM3lXUTVjakl4RFJKSnhiRHBVaHRvZ1llQVhZTzVPelhGWTlPSGRqbkdGTXdFRjdvdFJ3ZU92NHlFcWNETy1pcnZvd05LSGh3NVc0azUwSFB6QkxDVnpKek5QVTI0dEhGZlRJbjRz?oc=5",
+        "published_at": "2026-12-20T19:03:00+00:00",
+        "area": "USA / Cina / Taiwan",
+        "classification": "CONTESTO_NON_CLASSIFICATO",
+        "verification_status": "INDICE_RSS_DA_VERIFICARE"
+      },
+      {
+        "title": "US Senate passes bill to tighten chip export controls amid claims of diversion to China - Anadolu Ajansı",
+        "source": "Anadolu Ajansı",
+        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPYk8wVkNfR1V5VFlVOHdPREpzaV9WNDFtbVhHRndFUXlUZzVpWTR6Q2pTbkRHOS1XYmhxTHJQcWNGeVV5elFpRFN2ZjJWWkRwM3I4cWs3bDMtS2lNNmtIbXEwMmZmU242MWs0TlNFWjJwQV9CUlgweE5tbGg3Nl9CaWxiSE1ZY093aDFiVHJnYkRteVhQUVI2ZENqbTlDOVBUWFBEVk8xNU1iVms0cTFpVDU4V0dfamRwZnVXSmQ3ZGJsVlkxYWVMVw?oc=5",
+        "published_at": "2026-12-20T18:05:17+00:00",
+        "area": "USA / Cina / Taiwan",
+        "classification": "CONTESTO_NON_CLASSIFICATO",
+        "verification_status": "INDICE_RSS_DA_VERIFICARE"
+      }
+    ],
+    "corporate": [
+      {
+        "title": "Senate passes AI chip export controls amid Nvidia scandal - Quartz",
+        "source": "Quartz",
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNMDdOZG5PWWVaQmN2amtQVG5hajhoZGF0bmZfRUUtX3JIb1FxZTZBRXBFNXNNaDVNOEFfUzBRY29PR005RGlzV1RfR0ozSi1ILWZLcFMzZVE0anpPSUtyem40ZzRURUJ3cjhuRGhwbWV3QjU5UkFHc0NPYWZaLThRWg?oc=5",
+        "published_at": "2026-12-20T21:32:18+00:00",
+        "area": "Titoli tech e AI",
+        "classification": "NOTIZIA_SOCIETARIA_NON_VERIFICATA",
+        "verification_status": "INDICE_RSS_DA_VERIFICARE"
+      },
+      {
+        "title": "Nvidia (NVDA) Unveils AI Chip Revenue Sharing As Senate Passes Export Curbs - Yahoo Finance",
+        "source": "Yahoo Finance",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNV29pd1JSUmxXUHhtUThoTWVqVnZVMXJpSEdMRDRKTFlvSnY3cGtjSkp1V3NreTMxYy1iekRlb3lxcVJYaWlMMTNIVndkb21tbWpUblRTMkI5VGp2dWUxOFV0VjJ0azN2TFg5b2RpSWtEZlR2Z3NNWEpVN0liamNsUkxaTm9MRXRJWnZiOUhPWVhFVkU4THc?oc=5",
+        "published_at": "2026-12-20T21:07:03+00:00",
+        "area": "Titoli tech e AI",
+        "classification": "NOTIZIA_SOCIETARIA_NON_VERIFICATA",
+        "verification_status": "INDICE_RSS_DA_VERIFICARE"
+      },
+      {
+        "title": "Congress rushes to tighten AI export controls in aftermath of Nvidia investigations - cbs19.tv",
+        "source": "cbs19.tv",
+        "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPMGpuZmhoTUR0ZThIaFNkdEk4R19aQ3Q1Mkg3XzRWYjROZ1dObVhyZkdFZUg2NERCa1dhWDdtb2NDQmw4SmhyX0hOc3R5TXZiaFA1c0h3eGVLUDhFOERfV2tNcXFYRVZudjVRYy03UW1IZ2tWOWpmOFp1SWZKUkYwSHRZVEZWRm1rRFdQTnY3SUNVeTNldUJORUZpcTk3ZmplYXNsMUd0cWNBY1pKZFlGd1JpeHJZeHFJanoyNzlOY2c2NjdKOW9jNW13Ul9tRkVXOGhBal90SktRcjBfbEkwcw?oc=5",
+        "published_at": "2026-12-20T20:49:16+00:00",
+        "area": "Titoli tech e AI",
+        "classification": "NOTIZIA_SOCIETARIA_NON_VERIFICATA",
+        "verification_status": "INDICE_RSS_DA_VERIFICARE"
+      },
+      {
+        "title": "VALUE: After Hours: Micron Cheap or Are Earnings at the Peak? | John Buckingham - The Acquirer's Multiple",
+        "source": "The Acquirer's Multiple",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8wR3BTRTlnVzRaVWJjRUpZX0NSTkJkZXEwbXFhQmhaS1dxTG94dV9MZXRWTm92WkJad20tZHJFRlpfS0VxNDBVUEhVZlFlelc0aUJ5MnZfZjhVRExuNTVJRlBwaUV4di1zX1BBZUdmU3BqVGNq?oc=5",
+        "published_at": "2026-12-20T20:31:19+00:00",
+        "area": "Titoli tech e AI",
+        "classification": "NOTIZIA_SOCIETARIA_NON_VERIFICATA",
+        "verification_status": "INDICE_RSS_DA_VERIFICARE"
+      },
+      {
+        "title": "US lawmakers move to stop China getting advanced AI chips after Nvidia scandal - The Independent",
+        "source": "The Independent",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOZ25pYlFjQnZoZ0M2bmNxakpTUVk3OUdqamdGbEUtOE5xUUdlQlU5UExmX0R4MHVrOGc1NGxCVF9ibTZqMi01LTF1N3VVTWxoell2MEFPaF9BMDdUYlVMbUt1cUZDOUZTX3JUWWJsMk96OTgyblNPUkU5ZEpYalZfZmQ1UFFpdVVsajZLYmJTWGRqaldnaDY1OXIyRXUtdzVtMk5pR2JGU2hrbk1iRE1zbW9RRHROWFlWd1F1Vw?oc=5",
+        "published_at": "2026-12-20T20:27:00+00:00",
+        "area": "Titoli tech e AI",
+        "classification": "NOTIZIA_SOCIETARIA_NON_VERIFICATA",
+        "verification_status": "INDICE_RSS_DA_VERIFICARE"
+      },
+      {
+        "title": "Korean biotech AimedBio wins U.S. trial clearance for ROR1 ADC AMB303 - 더파마뉴스",
+        "source": "더파마뉴스",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTGt2ZXJmb0xFM3QxMTJZSGdEc1B3ZDd1TWI4YnhGVnpOWUZwelZCVGEzNzU2cnhfdUVpanhUOW9mZDMxd0hKSGZTcjRXSnMxb01qbWFueTNRWlN2Mk9EQWhnVi1BemlwdlZzQWtqRXRHbVI0Q1BDMjZPcVl4VXY0S1ktWU9vdnJDWjdsakpVQ1I?oc=5",
+        "published_at": "2026-12-20T17:02:00+00:00",
+        "area": "Farmaceutica e settori",
+        "classification": "NOTIZIA_SOCIETARIA_NON_VERIFICATA",
+        "verification_status": "INDICE_RSS_DA_VERIFICARE"
+      },
+      {
+        "title": "Moderna begins Phase 1 clinical trial of Ebola vaccine against strain behind DRC outbreak - ABC News - Breaking News, Latest News and Videos",
+        "source": "ABC News - Breaking News, Latest News and Videos",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPUHZVVU52ZV9BME5XeURYMmFnb0ZvWldaTFVwMWw5STBBRmx2MVVBVnpKZHk3WndvbUR5SEEtSkNMaE5naHE0c2pFaVMtdTU4NFo3N2ItR0FHUENZWE51M0RGT1R1QjNvSXBvbWRRWjhXdlBnRzJxZERFMFAyc1FmYlQ5WWxUOHdwNzhULTh4RG42TXpSMklHand2X196QdIBowFBVV95cUxPVXgzVUE1ZndSbTNFTTdHTXJvZkM0QnVHa2xMV1FJUzRsTkwtb0gyeXlyMjM2blVSXzVSaXNNb0x4RUZZWHBmM1ZxaTlFa0JZU0JLbVpJUTVMZ0lnd2NacnpDaDVJeGptTjNJZ3lTb3pzRjdscWw3UkpobHRXLTl0T1ZWaFgxb05HZHlvUDByamxmMEJfeGIzVVMyUzJ6RDkxalpN?oc=5",
+        "published_at": "2026-12-20T11:15:56+00:00",
+        "area": "Farmaceutica e settori",
+        "classification": "NOTIZIA_SOCIETARIA_NON_VERIFICATA",
+        "verification_status": "INDICE_RSS_DA_VERIFICARE"
+      },
+      {
+        "title": "SLS, PFE And NVO Face A Big Week After Biotech Selloff — 2 FDA Verdicts And Fresh Cancer Data In Focus - Stocktwits",
+        "source": "Stocktwits",
+        "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNTmZQUUNBWGVRZDNvRVotLVdTOUhPdnNOWVY3SG15VV8yZWpWcTZBWHR3elotc0M2T29wdG1kV19KbXFEalVvQVNrSk8wdUZ5R2ZSaDBzWmg1TVNicG1iY0FWV3FYTVNuUlFycTlfclBaaEZpazhUVF84czI4Z2lMblpLc0JmS2c1bFlZWEFEc0ZpM3U1cG93MTZUcXRwR2M2ajdNUlFKdUt0RkdRNGJpSDNMRmt3bEI1bGpUa1BKQUNhY0R1SC1zMUhxMl9Dd1NSS214RHpRbTZJS3lQ?oc=5",
+        "published_at": "2026-12-19T17:18:45+00:00",
+        "area": "Farmaceutica e settori",
+        "classification": "NOTIZIA_SOCIETARIA_NON_VERIFICATA",
+        "verification_status": "INDICE_RSS_DA_VERIFICARE"
+      },
+      {
+        "title": "FDA approves Moderna's mRNA seasonal flu vaccine - ABC News - Breaking News, Latest News and Videos",
+        "source": "ABC News - Breaking News, Latest News and Videos",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOU1BQaW1BVDVnZmczM0Z2LVJBR0RuZEFxc25uSW10QTIzSlhBX0VGQ282YU5EMWI2M3FoTnJmTGU0WGY2RVdFXzNoanREejdsUHVDWUZXMWdJUldzUHB0R1ZWYjUydHU1YTRfYnVqdnlZU0VsTXNjS203TG8zWDI4OHgtOFBqcXgxYUIzanBDU1h3WjFmdlhiUtIBngFBVV95cUxQbVdvZXgyUFJhSlVYU2c2UzlnTzJGY25ubnBHSlVLTGNWcnBzZm1rbktweEpjTURzRGIyQURmd2p4Q3V6eUthX3FBZnFRYmc0Mjk0NUlKaUZhRld1aVIyS01fNmJ1VVN3eE1PeS0wQmQtUnZ5LUJoMF9YZGt5TmV3MGc5UFJDQmRuRE42MkJ0TnhRUmZVYjJqbW5tM3RUdw?oc=5",
+        "published_at": "2026-12-19T15:46:03+00:00",
+        "area": "Farmaceutica e settori",
+        "classification": "NOTIZIA_SOCIETARIA_NON_VERIFICATA",
+        "verification_status": "INDICE_RSS_DA_VERIFICARE"
+      },
+      {
+        "title": "Roupen Odabashian: FDA Approval Marks a Major Step Forward in Multi-Cancer Early Detection - Oncodaily",
+        "source": "Oncodaily",
+        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5DVUJ5a2xpbXo4dk1FYjhMQTZ5WmVYMWtVSEVWelF6bGVxU0pBMzVtXzd2ZGFkbGVrSHBfTlF3VVZFT0Znb2ZQYzRFT0Z3NUxkZHhoaV94d0dfM2hQaktKcU9jSEQ1dldNQkJXZGVfWWo5Zw?oc=5",
+        "published_at": "2026-12-19T13:30:03+00:00",
+        "area": "Farmaceutica e settori",
+        "classification": "NOTIZIA_SOCIETARIA_NON_VERIFICATA",
+        "verification_status": "INDICE_RSS_DA_VERIFICARE"
+      }
+    ],
     "disclaimer": "RSS indicizzato, non notizia primaria verificata. Gli orari sono quelli degli articoli, non necessariamente dell'evento."
   },
   "archive_count": 439,
