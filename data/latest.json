@@ -1,40 +1,46 @@
 {
-  "generated_at": "2026-12-24T01:44:06.178816+00:00",
+  "generated_at": "2026-12-24T07:53:54.289594+00:00",
   "status": "ok",
   "monitoring_enabled": true,
   "macro": {
     "treasury_10y": 5.0279998779296875,
     "treasury_10y_change_bp": 1.699972152709936,
-    "wti": 81.38999938964844,
-    "wti_change_pct": -3.497743747134685,
-    "brent": 88.5,
-    "brent_change_pct": -5.750800253598143,
+    "wti": 80.83999633789062,
+    "wti_change_pct": -0.5535792502996073,
+    "brent": 87.79000091552734,
+    "brent_change_pct": -3.154992346619079,
     "nasdaq_level": 25028.962890625,
     "nasdaq_change_pct": 1.1435490391352943,
     "sox_level": 9831.2646484375,
     "sox_change_pct": 1.745123549415073,
     "vix": 15.680000305175781,
     "vix_change_pct": -9.625360458651922,
-    "dollar_index": 106.3280029296875,
+    "dollar_index": 106.26699829101562,
     "macro_score": 71.4,
     "tech_bias": "positive",
-    "summary": "Tech bias positive. Nasdaq +1.14%, SOX +1.75%, US10Y 5.03, WTI -3.50%.",
+    "summary": "Tech bias positive. Nasdaq +1.14%, SOX +1.75%, US10Y 5.03, WTI -0.55%. Geopolitica: Oil Steadies With Attacks on Middle Eastern Shipping in Focus - Bloomberg.com",
     "quote_times": {
       "treasury_10y": "2026-12-23T19:55:00+00:00",
-      "wti": "2026-12-24T01:30:00+00:00",
-      "brent": "2026-12-24T01:30:00+00:00",
+      "wti": "2026-12-24T04:55:00+00:00",
+      "brent": "2026-12-24T04:55:00+00:00",
       "nasdaq": "2026-12-23T21:00:00+00:00",
       "sox": "2026-12-23T21:00:00+00:00",
       "vix": "2026-12-23T21:15:00+00:00"
     },
-    "geopolitical_risk_score": null,
-    "geopolitical_risk_status": "UNKNOWN_NO_RECENT_VERIFIED_HEADLINES",
-    "geopolitical_headlines": []
+    "geopolitical_risk_score": 44,
+    "geopolitical_risk_status": "INDEXED_INDICATIVE",
+    "geopolitical_headlines": [
+      {
+        "title": "Oil Steadies With Attacks on Middle Eastern Shipping in Focus - Bloomberg.com",
+        "source": "Bloomberg.com",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOVGN4ZFdsbXRBdzJEc3o1MGstUUJUVmlOZzVBbEN2M3RrbjlyTWdUZnlSQkxoa0c5YlcxaXhVNm9qeldJNjY3U3RIVVpBR1Q3ZUVmV1JXNmdCTU53ZjdSV3F6MzVsX2JIUFY1UElIYWdTTkJuTWthZGlpc0dxMzItUTdNVW5xRTNVNjdWV2JjbUtzaGhXa2l0YTloOTMxQQ?oc=5"
+      }
+    ]
   },
   "catalysts": [],
   "movers": [],
   "news_watch": {
-    "updated_at": "2026-12-24T01:43:54.887796+00:00",
+    "updated_at": "2026-12-24T07:53:44.547867+00:00",
     "open_market_required": false,
     "window_hours": 48,
     "status": "OK",
@@ -77,38 +83,128 @@
     ],
     "geopolitics": [
       {
-        "title": "Iran Update, December 23, 2026 - Critical Threats",
-        "source": "Critical Threats",
-        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB6U3hiYi02a3RvNFR4Y2xzbDZZX3ludEhxV1lLdl8yU2Ytb3V1bm9NSUNudFdFc2VTS1RxdmhlSVQtQWxMLS00Z2hBLVN3dkJzazZySEwzb3FhYjJndDFoN1Fha1RlQUxRWGxEUU5yb2dic0lHMHpPZQ?oc=5",
-        "published_at": "2026-12-24T00:53:06+00:00",
+        "title": "Oil Prices: What Comes Next After Trump Holds Off on an Iran Strike - Around Prague",
+        "source": "Around Prague",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPSUZ5MlM5UjlQTGRpbHI3cTNXSVFYZmM3RkZFNXdjRklSRjFyYjVjN3llcUhQMnlNeFRHY0FCMGlteGp5MnFDVThBSjBkd09wYzNvZUE3bVFiejVZU0RyN1pKVUVBZndBQUJGLWE2b0o0NmFJQWZ5aldBNjdPa000Z0ZzWEh0d3FMMjY5SWtCRnZvOFdJU2t5MGFvcnRhV04zQzhn?oc=5",
+        "published_at": "2026-12-24T07:45:49+00:00",
         "area": "Medio Oriente / energia",
         "classification": "POSSIBILE_ESCALATION_DA_VERIFICARE",
         "verification_status": "INDICE_RSS_DA_VERIFICARE"
       },
       {
-        "title": "Christmas Ukraine-Russia Ceasefire Now In Effect, Says Trump - Newsweek",
-        "source": "Newsweek",
-        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOWEZNOGljbmtDNEZkbFRIdThQYTJma0M3NDBLNWROaGM2aDFVWHNqVzNtYkdIX3Nhcjc3RDNpR1dEOUkxbHhFc05sOGYxUHlOa2VKdU5CSzRDU2JRN2dtMllGckNycnlhM0lJSjQ3aFdiN1JLaUUxZmlNQUpwU2k3bGR4VGs5WjFlUkpvR2hlOXJmVEtVSGZOcw?oc=5",
-        "published_at": "2026-12-24T00:41:00+00:00",
-        "area": "Russia / Ucraina",
-        "classification": "CONTESTO_NON_CLASSIFICATO",
-        "verification_status": "INDICE_RSS_DA_VERIFICARE"
-      },
-      {
-        "title": "US, China to extend trade truce for six months despite chip tensions - Reuters",
-        "source": "Reuters",
-        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSU9ady1hTzdBNUE3cnp3SXNCd1JhV3BhX2g2RUg5ZG81RXZVTC13V0xTOElyMUNzcUp3bzhxUG8zYWVxX2JtUHU4UnllY3dEVXFMcHRHVEVKaGJjRTFJYlFXM0dINjVUdG0weTRPdE9ZVkp0M2VxTzBRTHBZSXlQOFFKTWJ1STBRS3FnVlpoV1ZUYVk5VXZ5WDJyZEJKZw?oc=5",
-        "published_at": "2026-12-24T00:17:14+00:00",
+        "title": "US and China extend trade truce by 6 months - Al Jazeera",
+        "source": "Al Jazeera",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNd0ZWUlFiWkFRc3d3RVBlbVJEbUxUeWtPX3Q4MWpIMkNuc2FiYi1DUTQ4MzNlb1BPWXkxZUhxQWZ1ZWVZUHctRzdDc2kxWmVXUk1Fb0lzSzczV3Z6WjJxdGhhb2F2cU1kUXVyTVRUOHI5Yk5icHhqUjQyVEpwUkJiRGlvVDU2MGZaTzV5OHo1ZWhiaVVsZFNON0szMTdQV2piZkF5MkFJcHowMXFqTExmMDJJNDnSAboBQVVfeXFMTnM5eFhqeUFSSnhBV2htMFp4bnV2alJBNFVuZTZTLWJEMzF1Y3FaUDFLc29aOGltcXB1ekIwbGFkZTM2Y3p0N1pfQ09JZk56R0V3TE5DRzZCaXJVUzk0RDFTZVNqVjNVMFA2YnhMV1ZkdFNQamJHZEwtMDVTYzhDTlVPRmpDQ25lb0F5SDhRZG9Gb0YwMVAyd091X24zZ1RjdEhlOGVoNC1ka3ByZlJ1eGtYUDRBUy1sYUtn?oc=5",
+        "published_at": "2026-12-24T07:30:00+00:00",
         "area": "USA / Cina / Taiwan",
         "classification": "CONTESTO_NON_CLASSIFICATO",
         "verification_status": "INDICE_RSS_DA_VERIFICARE"
       },
       {
-        "title": "Oil falls over 3% on Dec 23 as fears of strikes on Iran ease - Nation Thailand",
-        "source": "Nation Thailand",
-        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB0OXZNdi1xcnM3UURtaDV6YWlzX254Yml6aTU0czdtWkN1Zkx5M3NGYUE1aUtFV3hpQzdDRlJ0em5jM3gtUzdBS1dpVjJES3ZjX2IxNW1jbW92Tnl3ZE1V?oc=5",
-        "published_at": "2026-12-24T00:02:00+00:00",
+        "title": "Trump administration extends China trade truce - The Washington Post",
+        "source": "The Washington Post",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPX1RwWXBOUGluZUpicThsSmJZLUE4YkV1Qm5NOS1xbEF1ekpjQlZTMVo2Z1A4alRacU55bWJVbzRSRERER3dTLUxjWG5MX3o4STM0OUxhSDlvTXpuS0xwWVhkbzNNSENqYV9pTEM5QjdTVmFCNFU1TDJDSXdaalVjZHVtenl4VERFSTBjMzBIa0FaeE1paTJ1UVNKRHNmUlU?oc=5",
+        "published_at": "2026-12-24T07:11:04+00:00",
+        "area": "USA / Cina / Taiwan",
+        "classification": "CONTESTO_NON_CLASSIFICATO",
+        "verification_status": "INDICE_RSS_DA_VERIFICARE"
+      },
+      {
+        "title": "Why Israel postponed its strike on Iran - Israel Hayom",
+        "source": "Israel Hayom",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOaGswbVJZUFMyaVk5QkJsSjZkb1E2dDA3Zm9NUXpZX3pmTG5XTzgwRHVPYjlzOVphYVMyQVZiRnBaUG9zNVJfQVBkU0pZY0lRcW5UcXRBY25aWjNFTE81cTlZRDcwU3J5WEl3OGhhS0lTdnFvZ2hLeDJtMGY4RnlyS0lsOWVNUQ?oc=5",
+        "published_at": "2026-12-24T07:11:03+00:00",
         "area": "Medio Oriente / energia",
+        "classification": "POSSIBILE_ESCALATION_DA_VERIFICARE",
+        "verification_status": "INDICE_RSS_DA_VERIFICARE"
+      },
+      {
+        "title": "U.S. and China Extend Trade Truce to July - The New York Times",
+        "source": "The New York Times",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPWkF6dC1aQXVRWldhcXRMemJzZ3VSTEllLTZzakdPNWVpb1ZhR1J0dGdSbmttUHRMNjRnQzBSczNla0Q5SmtzamdpelV6dGtuR1dVc1hYejBzbFkyOEhZZ0gteUFlWVJJSGNZQlNHbEFLN29yU1ZlbUZ1RDlmclNTc2lIRW0taVVYQWRLaW9Jdw?oc=5",
+        "published_at": "2026-12-24T06:37:00+00:00",
+        "area": "USA / Cina / Taiwan",
+        "classification": "CONTESTO_NON_CLASSIFICATO",
+        "verification_status": "INDICE_RSS_DA_VERIFICARE"
+      },
+      {
+        "title": "US, China agree to extend trade truce for six months despite chip tensions - Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSU9ady1hTzdBNUE3cnp3SXNCd1JhV3BhX2g2RUg5ZG81RXZVTC13V0xTOElyMUNzcUp3bzhxUG8zYWVxX2JtUHU4UnllY3dEVXFMcHRHVEVKaGJjRTFJYlFXM0dINjVUdG0weTRPdE9ZVkp0M2VxTzBRTHBZSXlQOFFKTWJ1STBRS3FnVlpoV1ZUYVk5VXZ5WDJyZEJKZw?oc=5",
+        "published_at": "2026-12-24T06:36:16+00:00",
+        "area": "USA / Cina / Taiwan",
+        "classification": "CONTESTO_NON_CLASSIFICATO",
+        "verification_status": "INDICE_RSS_DA_VERIFICARE"
+      },
+      {
+        "title": "SpaceX acknowledges limiting Starlink in Ukraine, cites unauthorized drone use - The Washington Post",
+        "source": "The Washington Post",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNdHdQVnpGdVhNOUZVQXpvbWNCTGVKNHNWYWxEREVxVTBwRU56a1h2SE93NTZvYWZqdzFSSm51Ym9wZDRSSVlYODRXS3M0VlFkTDFZaTctWURQY1hvbUNmckF4MzNabHdGdW9hbndXTUNQdEs2ODRhcW5fRDhwNWhuTzJpSkJpaGNjWGJIWW1LRjRYZHRuWmc1cnU2UnlsRExqNWx0ZmhDbjZPMm5MOEh6YWU3cUx4SF9Gb3BqM3NYdmw?oc=5",
+        "published_at": "2026-12-24T06:22:10+00:00",
+        "area": "Russia / Ucraina",
+        "classification": "POSSIBILE_ESCALATION_DA_VERIFICARE",
+        "verification_status": "INDICE_RSS_DA_VERIFICARE"
+      },
+      {
+        "title": "Iran says 4 more oil tankers caught fire after striking sea mines near Strait of Hormuz - Anadolu Ajansı",
+        "source": "Anadolu Ajansı",
+        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxORHpJb3VHNzNGVU1WQmdsOXBXaGpuQzdidG1WZFRWUnlZQi11Q010NlZKNzhsRWI4VnQ3NVB4Um5kVlJqSU5lZXZocGN1c2t5RGdSSUsybnFrVFFaZFZTQkIzNmh6U0pMZFozQUdxbG93UFpXZVRjMUZoTURpTkZxaGdxc2FjaENXRzM2Ul9mR0FtVVY5M2V5VFg0WWVscXQtaVNzV19lQXBORWN4TjZYX2N0NVQyR2Z5QkRGcFdQZUJIN3JfT2d3LWVqM1E?oc=5",
+        "published_at": "2026-12-24T06:06:51+00:00",
+        "area": "Medio Oriente / energia",
+        "classification": "CONTESTO_NON_CLASSIFICATO",
+        "verification_status": "INDICE_RSS_DA_VERIFICARE"
+      },
+      {
+        "title": "Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment - BBC",
+        "source": "BBC",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ld2NtWTdFekRWQV9ZMVhmVk16ZGstQkxBWlJlYlN0dkRZc1FVVUtEWWZrM3NsMWUxYVQ4SnJENkZiNkNjd2QzSnFwOTB5NUFjRkV3WXd4WWZoQ28?oc=5",
+        "published_at": "2026-12-24T05:21:40+00:00",
+        "area": "Russia / Ucraina",
+        "classification": "POSSIBILE_ESCALATION_DA_VERIFICARE",
+        "verification_status": "INDICE_RSS_DA_VERIFICARE"
+      },
+      {
+        "title": "US and China agree to extend their trade truce for 6 months until July - AP News",
+        "source": "AP News",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPbW11dGdaMVZWZWx5bmdBUHFwZnFuMTE0MEpvd3B2OVVPNVh4TTdYdGdaSnpKVlNTSVQzMzhpUzYzZGtYVEo3dmxjUUhaVTZQcDNxb1JKcldJeGk3TFBObkFzUVptdjQ5Qk8zZ0JlZTJWdzZsR3BPdGt4MHRiUHFGTzNDR1ZrTS1hdmJiaTBraw?oc=5",
+        "published_at": "2026-12-24T05:05:00+00:00",
+        "area": "USA / Cina / Taiwan",
+        "classification": "CONTESTO_NON_CLASSIFICATO",
+        "verification_status": "INDICE_RSS_DA_VERIFICARE"
+      },
+      {
+        "title": "Oil Steadies With Attacks on Middle Eastern Shipping in Focus - Bloomberg.com",
+        "source": "Bloomberg.com",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOVGN4ZFdsbXRBdzJEc3o1MGstUUJUVmlOZzVBbEN2M3RrbjlyTWdUZnlSQkxoa0c5YlcxaXhVNm9qeldJNjY3U3RIVVpBR1Q3ZUVmV1JXNmdCTU53ZjdSV3F6MzVsX2JIUFY1UElIYWdTTkJuTWthZGlpc0dxMzItUTdNVW5xRTNVNjdWV2JjbUtzaGhXa2l0YTloOTMxQQ?oc=5",
+        "published_at": "2026-12-24T05:01:00+00:00",
+        "area": "Medio Oriente / energia",
+        "classification": "POSSIBILE_ESCALATION_DA_VERIFICARE",
+        "verification_status": "INDICE_RSS_DA_VERIFICARE"
+      },
+      {
+        "title": "Iran claims all four killed in reported US strike in Iraq were Iranians targeted for nationality - The Jerusalem Post",
+        "source": "The Jerusalem Post",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9GSWdIX3ZWcjBRMWRpVVFQZW9UWVR3Zld2cThuMTV1bUw1aEtyS3hrTVRlOVAwWUw0clNSUEFWZnRmN20zN2haZHBlWFVtSmF0c1kxWEpMMnl5OW5hcVVaVnJoUXpjVlBCMUE?oc=5",
+        "published_at": "2026-12-24T04:24:57+00:00",
+        "area": "Medio Oriente / energia",
+        "classification": "POSSIBILE_ESCALATION_DA_VERIFICARE",
+        "verification_status": "INDICE_RSS_DA_VERIFICARE"
+      },
+      {
+        "title": "Trump, Kushner, Witkoff commemorate start of first Russia-Ukraine holiday ceasefire - The Hill",
+        "source": "The Hill",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNbWFLU2lFeUNYOTh0NldzUmxUZ0xtbjFwcnJnd3pGQkFGd182d1JEQmV4MUVwVm5FQm1qNkFJQk91RlBWQVJHQnlWTWxaRmxITUd3Y1o2QXR5M21qT2F4U2VLWThDZnVFWi1MOGkxb01uZzJLZHBTcFEtUTJMQ0VoZlNLSnZyZVN5N3hOLU5pU0JDcHRWb05z0gGcAUFVX3lxTE9ZR2IwSl93N0xmQ054U2xScEI4MTlsQktTLVh4eFFnOTJJY1ZUak1LdTM0LUlSbUFvR3g0M1U5a2g5cjhOZ00zWEZfelgzdHFMOFR3UmV0UGhVd2RBczhMb01vdWhXZWxTVzlsLVVYMzFhUlBpb0stTk1LT1lyenJhMWQtTjlfdzdJNUE0NVhUMHJJTVZGMWxvb21wbQ?oc=5",
+        "published_at": "2026-12-24T03:59:00+00:00",
+        "area": "Russia / Ucraina",
+        "classification": "CONTESTO_NON_CLASSIFICATO",
+        "verification_status": "INDICE_RSS_DA_VERIFICARE"
+      },
+      {
+        "title": "SpaceX defends Starlink speed restrictions in Ukraine, claims unauthorized drone use - The Kyiv Independent",
+        "source": "The Kyiv Independent",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZnBlWHAwVktGNk9ZMEx6TXZnNV8tVk41bi1Ib2c5ampvWFBqOVhjYUE2c3E1NjZBeWdlbTF0SXlqMUwyRWJkVVlfSkpvWGhhb2wzbkZRSjctWTdIeHBVOEdvYWJYcE5HSlczMmFCY3lfLUFZWWN2ZHhyNjY4TUJXMDlUNms0Z1JoRXkzSDB6Z3BZdkhkVHh4dFNkSmRONWhlc2FBdk54eDdIbkZmeHNLT1FB?oc=5",
+        "published_at": "2026-12-24T03:30:42+00:00",
+        "area": "Russia / Ucraina",
         "classification": "POSSIBILE_ESCALATION_DA_VERIFICARE",
         "verification_status": "INDICE_RSS_DA_VERIFICARE"
       },
@@ -116,108 +212,54 @@
         "title": "Russian missile attacks on Ukraine kill at least 20 people, hours before Christmas ceasefire - Reuters",
         "source": "Reuters",
         "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPelVOcUJIZU1CdndDc0kweGRNUkxSUWdFUjZrUWUzUFpYekhMSEdxa3Mta0NLLTdvQmpGdWUwNks5d3p4MHZJME1KZHl1Z1dadzJ4Y1VmVW5JLXo0V0h5STJ1Mk5LbVVYTGJWNjhQbElRSjF6QW1FS2RTQW5sdHl6LXlweVdCa1lPSW5NREI3Nmd4NHRUZFllT3VMeXdMYXFmZE1udXpCMmlNdDBkY1AwSVBoQ201N2lDaWZZeUZ3N09VSjB6?oc=5",
-        "published_at": "2026-12-24T00:00:28+00:00",
+        "published_at": "2026-12-24T03:08:34+00:00",
         "area": "Russia / Ucraina",
         "classification": "POSSIBILE_ESCALATION_DA_VERIFICARE",
-        "verification_status": "INDICE_RSS_DA_VERIFICARE"
-      },
-      {
-        "title": "Russia bombards Ukraine ahead of Christmas ceasefire - PBS",
-        "source": "PBS",
-        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNRkltdm9YY3M0bmNEX2xydlpKZWdseUFGS0NTNGdiTXRiYlh2S2ZfNDJPanFLUkJFUjltbGJhSmI2YzdVNTdUalktSUZCSkNBZXQ5TTlFNXI3X0RUZEpxRHNqZEM4a3dCWTJGV2Faa2hjelQxNVRBZDh2dDhzTmVfUE5mbllrZmxVb01mYzdGbw?oc=5",
-        "published_at": "2026-12-23T23:50:00+00:00",
-        "area": "Russia / Ucraina",
-        "classification": "POSSIBILE_ESCALATION_DA_VERIFICARE",
-        "verification_status": "INDICE_RSS_DA_VERIFICARE"
-      },
-      {
-        "title": "US-China trade truce extended by six months, Bessent says - BBC",
-        "source": "BBC",
-        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB1X3l4NWdPQUNGU1MyLUw0cHRnNl9SME9HYzVMQ1owekxxOUM2X0lDWVI5bllqUWdjOEozN1hYaWlpeEgwQ0UxWmVLd1BkdVBTTXV4VmpBZFkxSjQ?oc=5",
-        "published_at": "2026-12-23T23:38:51+00:00",
-        "area": "USA / Cina / Taiwan",
-        "classification": "CONTESTO_NON_CLASSIFICATO",
-        "verification_status": "INDICE_RSS_DA_VERIFICARE"
-      },
-      {
-        "title": "Trump administration says the US and China agree to extend their trade truce for 6 months - AP News",
-        "source": "AP News",
-        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPbW11dGdaMVZWZWx5bmdBUHFwZnFuMTE0MEpvd3B2OVVPNVh4TTdYdGdaSnpKVlNTSVQzMzhpUzYzZGtYVEo3dmxjUUhaVTZQcDNxb1JKcldJeGk3TFBObkFzUVptdjQ5Qk8zZ0JlZTJWdzZsR3BPdGt4MHRiUHFGTzNDR1ZrTS1hdmJiaTBraw?oc=5",
-        "published_at": "2026-12-23T23:34:00+00:00",
-        "area": "USA / Cina / Taiwan",
-        "classification": "CONTESTO_NON_CLASSIFICATO",
-        "verification_status": "INDICE_RSS_DA_VERIFICARE"
-      },
-      {
-        "title": "Two-day Christmas ceasefire between Ukraine and Russia begins - BBC",
-        "source": "BBC",
-        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ld2NtWTdFekRWQV9ZMVhmVk16ZGstQkxBWlJlYlN0dkRZc1FVVUtEWWZrM3NsMWUxYVQ4SnJENkZiNkNjd2QzSnFwOTB5NUFjRkV3WXd4WWZoQ28?oc=5",
-        "published_at": "2026-12-23T23:27:13+00:00",
-        "area": "Russia / Ucraina",
-        "classification": "CONTESTO_NON_CLASSIFICATO",
-        "verification_status": "INDICE_RSS_DA_VERIFICARE"
-      },
-      {
-        "title": "US and China agree to extend trade truce for another six months - The Guardian",
-        "source": "The Guardian",
-        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPeUROLVp6OUFwU2pSenAtVkRvUG1DcXkwZ1JQdlpnZjFDWFZTSHNfWkt3VC1zVWhRUXg0Q19HRnNlT1IyZEpMMW82UWxnRG9WVndVLVBaU0FCUWRLX2lXT0h0LTBkVEhqSWItOHpPNWRpU1dLbUQ1SnR1SXVrRF9FZw?oc=5",
-        "published_at": "2026-12-23T22:48:00+00:00",
-        "area": "USA / Cina / Taiwan",
-        "classification": "CONTESTO_NON_CLASSIFICATO",
-        "verification_status": "INDICE_RSS_DA_VERIFICARE"
-      },
-      {
-        "title": "U.S. and China Extend Trade Truce to July - The New York Times",
-        "source": "The New York Times",
-        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPWkF6dC1aQXVRWldhcXRMemJzZ3VSTEllLTZzakdPNWVpb1ZhR1J0dGdSbmttUHRMNjRnQzBSczNla0Q5SmtzamdpelV6dGtuR1dVc1hYejBzbFkyOEhZZ0gteUFlWVJJSGNZQlNHbEFLN29yU1ZlbUZ1RDlmclNTc2lIRW0taVVYQWRLaW9Jdw?oc=5",
-        "published_at": "2026-12-23T22:40:21+00:00",
-        "area": "USA / Cina / Taiwan",
-        "classification": "CONTESTO_NON_CLASSIFICATO",
-        "verification_status": "INDICE_RSS_DA_VERIFICARE"
-      },
-      {
-        "title": "Russian strikes kill at least 20 across Ukraine before Christmas ceasefire - Al Jazeera",
-        "source": "Al Jazeera",
-        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUDF5Um1lWmFIYVlpTFVIUVNZbk4tenduX2VFWnRxa1U1RklDcnZzeXF2aXFjbklaa1hyMmVfOE9tcGwyLVJyUU9ITkduSDN2R2xhajk3MGwtM0EwVXJZTEtnT3pLRm9pMzRveVZkckx6ZzFKU0JZQXpWUmV5N3B6eDBPVFpwWUx6bGN2ZkIwMU9INWl2Y2llMEFUN2EyVmVuYWp6MllDRFdxa0ROdHdTUDdjQnfSAboBQVVfeXFMTVB4cDlTX1JFeWV2S0U1VG16VDVyTTg4d25CSkdKdnEwZzJUX2RiTllFQ3RfS3NGTTRvbzZzQVlyRGpWMVdWcnhBUWNGQ1RqMENrVl9YLTg2MzF3MXNHNk9sdDY4cmVzSjJvSzN0Z1VmT0ZleEhQOEFqa0VxQVhPZGRIZV9yRHBxTTM4d3VmbXByczNQNFVLMmF1d0RXd3E1MEFOUEVVVVBWR3V4WkJWQzlQUTR1ZU9kVkV3?oc=5",
-        "published_at": "2026-12-23T22:38:37+00:00",
-        "area": "Russia / Ucraina",
-        "classification": "POSSIBILE_ESCALATION_DA_VERIFICARE",
-        "verification_status": "INDICE_RSS_DA_VERIFICARE"
-      },
-      {
-        "title": "Oil Falls as Trump Eases Iran Strike Fears - Rigzone",
-        "source": "Rigzone",
-        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOMGt2b3R5eURNV29Galg4aG9NSDNNbENuZkhfUFNBMExyRmpwajdxQklHVG5rcDBKaHJwdFlJazlBNDNIVmZuN1B0bzJwbnlOODY0ejl2QThXdVhMWDI0cnNFUlUycnN3UUc0c0V1OUlQUXptS0JZNWRheXdIQ3hvU0lTQlRnNHdKVXFSanpGZmY4dFRKSWpaTUJfMDl5QVRsNTlqOXJaVQ?oc=5",
-        "published_at": "2026-12-23T21:42:00+00:00",
-        "area": "Medio Oriente / energia",
-        "classification": "POSSIBILE_ESCALATION_DA_VERIFICARE",
-        "verification_status": "INDICE_RSS_DA_VERIFICARE"
-      },
-      {
-        "title": "Live - Multiple oil tankers attacked off Iraq as threats to shipping spread across the region - Iran International",
-        "source": "Iran International",
-        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBQbkRZNmNpNGdaTUNid24yWFNUQWRZRlh5Zkk1YXRKaFNMM3VKczJaUGt6N3k0SkZHRkdhcmlKSEtVcEZISk1qQzBKbkNPM0x1bUZSNDViZ2pHNzlRSnc?oc=5",
-        "published_at": "2026-12-23T21:13:18+00:00",
-        "area": "Medio Oriente / energia",
-        "classification": "POSSIBILE_ESCALATION_DA_VERIFICARE",
-        "verification_status": "INDICE_RSS_DA_VERIFICARE"
-      },
-      {
-        "title": "Oil prices settle 3% lower after Trump rules out immediate military action against Iran - Reuters",
-        "source": "Reuters",
-        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSm03RGZUdlRybC1fcC0tMmJPMzc4eTBkN1o5NFFWMlpXUHZKdncxQXdCcDRXWldyM2NkNmJjMFVPcmVCU0hhV1B5N09FNTFlOFpZZWtDcVFVTElDRGx4WGVaajZwcFFhYld3VG92TEVWblFfM2xNMUw1VURsVVQyYTNBc2p1ZmViMHlFY0ZCbXMzajZuNl9fU0lPWlFwQzNJaVdFMzkwc2xxbEN3d0JYRGE5dw?oc=5",
-        "published_at": "2026-12-23T20:20:57+00:00",
-        "area": "Medio Oriente / energia",
-        "classification": "CONTESTO_NON_CLASSIFICATO",
         "verification_status": "INDICE_RSS_DA_VERIFICARE"
       }
     ],
     "corporate": [
       {
+        "title": "Micron: Priced For A Memory Cycle Peak While Earnings Remain Locked In (NASDAQ:MU) - Seeking Alpha",
+        "source": "Seeking Alpha",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQRHlEbnYtZmlIMGNVYjNXUl93Yzk3VURjWkxEUzBkY0FJWFU5ZDh5NGt4V0JReGxickV2am41bi11QnNFMDkzaXJrZzcySXliRXBnM0otc1A1bzdONUtybG03Y0MxTUpZN0xEVFIzdTlteGVwRjRHSG1vbXVQekRqLURIeENZYUgzWGIxQzlNS1BUcEp5aGNaSDJqaXgyWmNPcUlqQWtLeTRiOFNLSUg0?oc=5",
+        "published_at": "2026-12-24T06:59:33+00:00",
+        "area": "Titoli tech e AI",
+        "classification": "NOTIZIA_SOCIETARIA_NON_VERIFICATA",
+        "verification_status": "INDICE_RSS_DA_VERIFICARE"
+      },
+      {
+        "title": "Chinese Firms Signed $512M for Banned Nvidia Chips: Report - NVIDIA (NASDAQ:NVDA) - Benzinga",
+        "source": "Benzinga",
+        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPTk94cE1CdkFiWjQ2dk9UWENZUnJrdW00SVdxelpBSmNkZzNVRlZrQmNPdWpuRGdKMVNzcnRxdDVEblVKaUJabW51U3pqMjhwemVaeGpoYmdPYTk0MGxuWEM4WXExR1c0N25wbUV1X0lLa1djSER2RlFhNXl5bmpVT2htQTRPU2g5WmwwMjJGejJHbXlkTklacHROMkkxeTlkeG5UZ19RVUtKRE52aDNHZTIzaDRnNkFzZFRTMXRESmctcWU5SFNWeDUtTHo?oc=5",
+        "published_at": "2026-12-24T06:17:15+00:00",
+        "area": "Titoli tech e AI",
+        "classification": "NOTIZIA_SOCIETARIA_NON_VERIFICATA",
+        "verification_status": "INDICE_RSS_DA_VERIFICARE"
+      },
+      {
+        "title": "Chinese Tech Giants Reportedly Committed to Buy Over 2 Million of Intel's New Chips. Here's What I Think of the Stock Now. - The Motley Fool",
+        "source": "The Motley Fool",
+        "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOWHlFUUVSS3V6d3psUGVHUUVXSmVOTlR5elQzM093dzFqTDNpLTQ5WklVUDR5X3ppbkZQMTRESGNBZ1JXZDBIc05PLXJVWG5sajFtOE43NlRISVdTX0lpSVphN3BlaXlLeHU0aTVJMmhRNUtZcmNIUkZza1NHbkdDcG9tVFhENzdzRG1fY2dJUGxjbDBoSHlUUmhvakZmYzJQMmJET1ZWQkRNVWNkajM1Q0tSYXpXckdrYk1YMzBPTmVCS1BhbUpjYnhDTFM1S0g0MW9ETVE4WnJfOHE2bERpaDczcGNzRjA0MlZoMTV2cmRFQVNnTEE?oc=5",
+        "published_at": "2026-12-24T04:34:00+00:00",
+        "area": "Titoli tech e AI",
+        "classification": "NOTIZIA_SOCIETARIA_NON_VERIFICATA",
+        "verification_status": "INDICE_RSS_DA_VERIFICARE"
+      },
+      {
         "title": "Lorundrostat’s Clinical Evidence and FDA Approval, With Luke Laffin, MD - HCP Live",
         "source": "HCP Live",
         "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOY2tQNXhuOXFLYkFyZ2p4Y19WQ0hXNnYwMkMtMWZWTEdOTk1fazgtSXI2RWppMGdBZGJMN2wtUDdOS21reFFQWDNDRHBfdXQ0SVlEUTBnREwyX280Yk95Y3ZNdHNlLVhnMjBkX0dYbE1MM2pVZE9qYTlGSXlNZEwyVXFHVjVPM1daejNmRWVZSzZsaVFVX2V6eGFZVWZuQVk?oc=5",
         "published_at": "2026-12-24T00:02:17+00:00",
+        "area": "Farmaceutica e settori",
+        "classification": "NOTIZIA_SOCIETARIA_NON_VERIFICATA",
+        "verification_status": "INDICE_RSS_DA_VERIFICARE"
+      },
+      {
+        "title": "Psychedelics Are Nearing FDA Approval, but Strict Limits Could Remain - Blank Rome LLP",
+        "source": "Blank Rome LLP",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQNnV0NWh4QUtKT0hFS2dxOTNWaXlPTTZWN3RhZW9sNDNzWDZJcG1MdWEwOTdINHBFMk85djUzWXpUTGxJMEthODNWUWF1eU9pb3lhSEw1ODM3ZWJEZ0lfZEVoVzdYa1Y5T180VU9jamtqeGZWN0VKaUpBcEZtdmVZcVo3eUhOV0J2eFJUTmxMbExNOWNoLW1YUzI3LUdlTUFxNHJhRUZOQS0xcndONWZscQ?oc=5",
+        "published_at": "2026-12-23T23:16:50+00:00",
         "area": "Farmaceutica e settori",
         "classification": "NOTIZIA_SOCIETARIA_NON_VERIFICATA",
         "verification_status": "INDICE_RSS_DA_VERIFICARE"
@@ -252,17 +294,8 @@
       {
         "title": "Iranian drones targeting US forces in Middle East contained Nvidia chips: Report - The Hill",
         "source": "The Hill",
-        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOYUlCQXhNa2xNNE1oWUFBQ3FYUnVoeGtuVzR4UEMwZ0pNRWptR0VIYm1XUldYUldUcUJoS25EWmdwOVJlX09sTjJHSVRLVlBPNExvdXRZSXF4bVZiRzZQcldvamVOcFRNVjBBVFNkMG9uZ0k1Z0w1YmpaQTZBNDZmWUdHQWlRS1o4Y05ETjJn?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOYUlCQXhNa2xNNE1oWUFBQ3FYUnVoeGtuVzR4UEMwZ0pNRWptR0VIYm1XUldYUldUcUJoS25EWmdwOVJlX09sTjJHSVRLVlBPNExvdXRZSXF4bVZiRzZQcldvamVOcFRNVjBBVFNkMG9uZ0k1Z0w1YmpaQTZBNDZmWUdHQWlRS1o4Y05ETjJn0gGTAUFVX3lxTFA4Q1h3TmI4S19WZldTczRFY1BCWFQ2aU1oXzhJNGR0NFR3Z3ZpM0JYNWZwemVjT1pxVTNnSWdiTnNta3hZcDBJZ1k0N1NtNF9EWVl3eGFRWnR5LWphWkZOdHY3SFNJV0hHN0VBVE9GWEFqVksxRTdmd2RBSGpvNG91OWxpaXBtNHVUX2FFb2ZnQ3lpQQ?oc=5",
         "published_at": "2026-12-23T19:56:00+00:00",
-        "area": "Titoli tech e AI",
-        "classification": "NOTIZIA_SOCIETARIA_NON_VERIFICATA",
-        "verification_status": "INDICE_RSS_DA_VERIFICARE"
-      },
-      {
-        "title": "Nvidia to retain ownership of some AI chips, Huang says - Euronews.com",
-        "source": "Euronews.com",
-        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPOEQ3UGVEaG9fWS1zMXBUM3F3a245aFZUbnUzcS16ZWdKUFFVOWc1aVI1MkpJQXdzN2wtNGR2UjVsNzEyVmp5SWRXRy03OFpEdW1sZV9CT0ViQUxJUzdkNEpXYV9CUGRNMXd1RUZkRVhESEU5cFRQNWtRYmNydURlWlJJZ1UzN0tXanpaZHo0Znd3WFJWVFZEY2toNkY1azlpVWJR?oc=5",
-        "published_at": "2026-12-23T19:55:27+00:00",
         "area": "Titoli tech e AI",
         "classification": "NOTIZIA_SOCIETARIA_NON_VERIFICATA",
         "verification_status": "INDICE_RSS_DA_VERIFICARE"
@@ -272,33 +305,6 @@
         "source": "GeekWire",
         "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQazczMXRtY0E4TF9oaDVwam1tQkFrRmdCdTEzaHQ4ZjVkWXFqTzhwdmo2Y3dwRjlSTW10WENROEFGUzVJZGtuZlZYNXVqU21pLVctR2ZmazJ1aURVMFJ1YWk5SjM0Uk1FTXM3YU4xWVY0azZsaEhPTXhwWGhHVU5RbGpXckhfU3hfNGlGWHh2czVlZDZDSWktRU9hc3Jfa0ZaSzdqaUx1dzQ0d0ZCQXFMczJUWm5pT1dvYzR6TWU1SQ?oc=5",
         "published_at": "2026-12-23T18:31:00+00:00",
-        "area": "Farmaceutica e settori",
-        "classification": "NOTIZIA_SOCIETARIA_NON_VERIFICATA",
-        "verification_status": "INDICE_RSS_DA_VERIFICARE"
-      },
-      {
-        "title": "Cancelled Nvidia orders spark glut in secondhand AI chip market - The Guardian",
-        "source": "The Guardian",
-        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPRGdSTVY2NGhVS3BnYUFNSnpPT3dfY3hRUU5JcVRCWFB1OVZtd2JCbGVmN1lOUWhiXy0yLTN3Rnd3eV80eFJrdU1sMGNRNURNSVVkdll5R2tua3F6V3h3N0xvbFZtXzZMSG8xQ3BJUzJsQnk4LU1QMWRfN3p0cDdaR2NVNlctamZ1RHBxTExIVnlSTzJva1lyY3Z6WjZ3UXRqQXp2Sk9TcC0zYkxCYXNKYWlSUVQ?oc=5",
-        "published_at": "2026-12-23T18:28:00+00:00",
-        "area": "Titoli tech e AI",
-        "classification": "NOTIZIA_SOCIETARIA_NON_VERIFICATA",
-        "verification_status": "INDICE_RSS_DA_VERIFICARE"
-      },
-      {
-        "title": "'I made the deal': Trump says he 'convinced' Nvidia board to reinstate Jensen Huang - ABC News - Breaking News, Latest News and Videos",
-        "source": "ABC News - Breaking News, Latest News and Videos",
-        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQV1BycWdUdWhjNlNFMEs0YlM3NWQ0WnFoSXg3bXFwMW45cUQtNnVzNFZ3Y2pEV2RYMVVzN2JUbXI4ZTFLa2cwc3NMWHlxbXN3NXFGa1dfOGpvR09rRjFqaHZucDVvWFFhOERZbTFCWXVrNGxQUmphWFNrdnRkbFN1OWtNQUdtdWxyODZhZlluUk1aSUtFRUViQ09mZ2h6Xy1FQmZUVTVn?oc=5",
-        "published_at": "2026-12-23T18:08:03+00:00",
-        "area": "Titoli tech e AI",
-        "classification": "NOTIZIA_SOCIETARIA_NON_VERIFICATA",
-        "verification_status": "INDICE_RSS_DA_VERIFICARE"
-      },
-      {
-        "title": "Merck, Moderna cancer vaccine lands FDA priority review - NJBIZ",
-        "source": "NJBIZ",
-        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1DeW9yRndpUFJHc09ZZURmMkFzb1VzUVJmZ2lGZG9FVk1HMk5scjFVSll5b1pKekk2emdiQmQzV0lXSVRJS2dfdWFBRnptcEJVdXVMZlE2SWZlVjkxNl9OSDN5NVl3NGR4LVBEblNIanNHVk9KYXc?oc=5",
-        "published_at": "2026-12-23T17:57:33+00:00",
         "area": "Farmaceutica e settori",
         "classification": "NOTIZIA_SOCIETARIA_NON_VERIFICATA",
         "verification_status": "INDICE_RSS_DA_VERIFICARE"
