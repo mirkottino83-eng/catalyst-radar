@@ -1,243 +1,83 @@
 {
-  "generated_at": "2026-12-24T15:12:23.542184+00:00",
+  "generated_at": "2026-12-24T20:39:13.114877+00:00",
   "status": "ok",
   "monitoring_enabled": true,
   "macro": {
-    "treasury_10y": 5.0279998779296875,
-    "treasury_10y_change_bp": 0.0,
-    "wti": 80.61000061035156,
-    "wti_change_pct": -0.8365116219919866,
+    "treasury_10y": 5.029999732971191,
+    "treasury_10y_change_bp": 0.19998550415036748,
+    "wti": 80.58000183105469,
+    "wti_change_pct": -0.8734150282646125,
     "brent": 87.77999877929688,
     "brent_change_pct": -3.16602614260596,
-    "nasdaq_level": 25229.994140625,
-    "nasdaq_change_pct": 0.803202352774468,
-    "sox_level": 9855.1044921875,
-    "sox_change_pct": 0.24244031619453654,
-    "vix": 15.270000457763672,
-    "vix_change_pct": -2.614794894339212,
-    "dollar_index": 106.02200317382812,
-    "macro_score": 58.4,
-    "tech_bias": "positive",
-    "summary": "Tech bias positive. Nasdaq +0.80%, SOX +0.24%, US10Y 5.03, WTI -0.84%. Geopolitica: Oil steadies as Trump eases Iran fears amid tanker attacks - Reuters",
+    "nasdaq_level": 25187.150390625,
+    "nasdaq_change_pct": 0.6320256502857502,
+    "sox_level": 9743.2529296875,
+    "sox_change_pct": -0.8952719817387544,
+    "vix": 14.819999694824219,
+    "vix_change_pct": -5.484697663352001,
+    "dollar_index": 106.06400299072266,
+    "macro_score": 47.7,
+    "tech_bias": "neutral",
+    "summary": "Tech bias neutral. Nasdaq +0.63%, SOX -0.90%, US10Y 5.03, WTI -0.87%.",
     "quote_times": {
-      "treasury_10y": "2026-12-23T19:55:00+00:00",
-      "wti": "2026-12-24T15:00:00+00:00",
-      "brent": "2026-12-24T15:00:00+00:00",
-      "nasdaq": "2026-12-24T15:10:00+00:00",
-      "sox": "2026-12-24T15:10:00+00:00",
-      "vix": "2026-12-24T14:55:00+00:00"
+      "treasury_10y": "2026-12-24T19:00:00+00:00",
+      "wti": "2026-12-24T18:00:00+00:00",
+      "brent": "2026-12-24T18:00:00+00:00",
+      "nasdaq": "2026-12-24T18:00:00+00:00",
+      "sox": "2026-12-24T18:00:00+00:00",
+      "vix": "2026-12-24T18:15:00+00:00"
     },
-    "geopolitical_risk_score": 44,
-    "geopolitical_risk_status": "INDEXED_INDICATIVE",
-    "geopolitical_headlines": [
-      {
-        "title": "Oil steadies as Trump eases Iran fears amid tanker attacks - Reuters",
-        "source": "Reuters",
-        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNRGNNWTJFb0VDQUZrQTJmYjJoQ0RGMUJSbU5ZQzliQXowcnpnMlRlWVk5dXhNaVEzaUluWkw2OExTSFdsVm91Tm0zZmx5dy1Valpxb1JzLWNQWVVQNk42M3JQTW41cjdveUg1ajJNb3hTRmxqc1YxRG1sU2ZJYnFxQnJEdTVJdU53UlhDbnNmZ1hNbTJDRXY1ZnM3U3daOWkyYUFoUTNOazhycDhhX2V5ZmRna1oySTUtc09XMVlDWDE1cF9oNlVKbnBpaw?oc=5"
-      }
-    ]
+    "geopolitical_risk_score": null,
+    "geopolitical_risk_status": "UNKNOWN_NO_RECENT_VERIFIED_HEADLINES",
+    "geopolitical_headlines": []
   },
-  "catalysts": [],
-  "movers": [
+  "catalysts": [
     {
-      "ticker": "NVDA",
-      "company": "NVIDIA",
-      "category": "Semiconductors / AI",
+      "id": "d5b8af9c2461",
+      "ticker": "MRNA",
+      "company": "Moderna",
+      "category": "Biotech",
       "priority": "critical",
       "satispay_status": "check",
-      "current_change_pct": 1.27,
-      "short_term_change_pct": 1.6,
-      "relative_volume": 2.17,
-      "quote_at": "2026-12-24T15:10:00+00:00",
-      "early_move": true,
-      "status": "ANOMALY_NOT_A_CATALYST",
-      "tradingview_symbol": "NVDA"
-    },
-    {
-      "ticker": "META",
-      "company": "Meta Platforms",
-      "category": "Megacap Tech / AI",
-      "priority": "high",
-      "satispay_status": "check",
-      "current_change_pct": 1.35,
-      "short_term_change_pct": 1.2,
-      "relative_volume": 1.26,
-      "quote_at": "2026-12-24T15:10:00+00:00",
-      "early_move": true,
-      "status": "ANOMALY_NOT_A_CATALYST",
-      "tradingview_symbol": "META"
-    },
-    {
-      "ticker": "AMD",
-      "company": "Advanced Micro Devices",
-      "category": "Semiconductors / AI",
-      "priority": "critical",
-      "satispay_status": "check",
-      "current_change_pct": 0.44,
-      "short_term_change_pct": 0.88,
-      "relative_volume": 0.89,
-      "quote_at": "2026-12-24T15:10:00+00:00",
-      "early_move": false,
-      "status": "ANOMALY_NOT_A_CATALYST",
-      "tradingview_symbol": "AMD"
-    },
-    {
-      "ticker": "NBIS",
-      "company": "Nebius Group",
-      "category": "AI / Cloud",
-      "priority": "critical",
-      "satispay_status": "check",
-      "current_change_pct": 1.67,
-      "short_term_change_pct": 1.48,
-      "relative_volume": 0.83,
-      "quote_at": "2026-12-24T15:10:00+00:00",
-      "early_move": false,
-      "status": "ANOMALY_NOT_A_CATALYST",
-      "tradingview_symbol": "NBIS"
-    },
-    {
-      "ticker": "SHOP",
-      "company": "Shopify",
-      "category": "E-commerce / Software",
-      "priority": "normal",
-      "satispay_status": "check",
-      "current_change_pct": 2.47,
-      "short_term_change_pct": 1.89,
-      "relative_volume": 2.72,
-      "quote_at": "2026-12-24T15:10:00+00:00",
-      "early_move": false,
-      "status": "ANOMALY_NOT_A_CATALYST",
-      "tradingview_symbol": "SHOP"
-    },
-    {
-      "ticker": "APP",
-      "company": "AppLovin",
-      "category": "Software / Adtech",
-      "priority": "normal",
-      "satispay_status": "check",
-      "current_change_pct": 1.8,
-      "short_term_change_pct": 1.09,
-      "relative_volume": 1.7,
-      "quote_at": "2026-12-24T15:10:00+00:00",
-      "early_move": false,
-      "status": "ANOMALY_NOT_A_CATALYST",
-      "tradingview_symbol": "APP"
-    },
-    {
-      "ticker": "COIN",
-      "company": "Coinbase",
-      "category": "Crypto / Fintech",
-      "priority": "normal",
-      "satispay_status": "check",
-      "current_change_pct": 4.46,
-      "short_term_change_pct": 1.02,
-      "relative_volume": 1.34,
-      "quote_at": "2026-12-24T15:10:00+00:00",
-      "early_move": false,
-      "status": "ANOMALY_NOT_A_CATALYST",
-      "tradingview_symbol": "COIN"
-    },
-    {
-      "ticker": "CRWV",
-      "company": "CoreWeave",
-      "category": "AI / Cloud",
-      "priority": "high",
-      "satispay_status": "unavailable",
-      "current_change_pct": 1.96,
-      "short_term_change_pct": 1.85,
-      "relative_volume": 1.07,
-      "quote_at": "2026-12-24T15:10:00+00:00",
-      "early_move": false,
-      "status": "ANOMALY_NOT_A_CATALYST",
-      "tradingview_symbol": "CRWV"
-    },
-    {
-      "ticker": "MSTR",
-      "company": "Strategy",
-      "category": "Bitcoin / Software",
-      "priority": "normal",
-      "satispay_status": "check",
-      "current_change_pct": 7.3,
-      "short_term_change_pct": 2.92,
-      "relative_volume": 1.05,
-      "quote_at": "2026-12-24T15:10:00+00:00",
-      "early_move": false,
-      "status": "ANOMALY_NOT_A_CATALYST",
-      "tradingview_symbol": "MSTR"
-    },
-    {
-      "ticker": "SMCI",
-      "company": "Super Micro Computer",
-      "category": "AI Infrastructure",
-      "priority": "high",
-      "satispay_status": "check",
-      "current_change_pct": 2.54,
-      "short_term_change_pct": 2.54,
-      "relative_volume": 0.97,
-      "quote_at": "2026-12-24T15:10:00+00:00",
-      "early_move": false,
-      "status": "ANOMALY_NOT_A_CATALYST",
-      "tradingview_symbol": "SMCI"
-    },
-    {
-      "ticker": "DELL",
-      "company": "Dell Technologies",
-      "category": "AI Infrastructure",
-      "priority": "high",
-      "satispay_status": "check",
-      "current_change_pct": 3.04,
-      "short_term_change_pct": 2.98,
-      "relative_volume": 0.91,
-      "quote_at": "2026-12-24T15:10:00+00:00",
-      "early_move": false,
-      "status": "ANOMALY_NOT_A_CATALYST",
-      "tradingview_symbol": "DELL"
-    },
-    {
-      "ticker": "MU",
-      "company": "Micron Technology",
-      "category": "Semiconductors / Memory",
-      "priority": "high",
-      "satispay_status": "check",
-      "current_change_pct": 0.68,
-      "short_term_change_pct": 1.11,
-      "relative_volume": 0.85,
-      "quote_at": "2026-12-24T15:10:00+00:00",
-      "early_move": false,
-      "status": "ANOMALY_NOT_A_CATALYST",
-      "tradingview_symbol": "MU"
-    },
-    {
-      "ticker": "NVO",
-      "company": "Novo Nordisk",
-      "category": "Pharma",
-      "priority": "normal",
-      "satispay_status": "check",
-      "current_change_pct": 0.89,
-      "short_term_change_pct": 0.97,
-      "relative_volume": 0.55,
-      "quote_at": "2026-12-24T15:10:00+00:00",
-      "early_move": false,
-      "status": "ANOMALY_NOT_A_CATALYST",
-      "tradingview_symbol": "NVO"
-    },
-    {
-      "ticker": "QCOM",
-      "company": "Qualcomm",
-      "category": "Semiconductors",
-      "priority": "high",
-      "satispay_status": "check",
-      "current_change_pct": 0.88,
-      "short_term_change_pct": 0.91,
-      "relative_volume": 0.38,
-      "quote_at": "2026-12-24T15:10:00+00:00",
-      "early_move": false,
-      "status": "ANOMALY_NOT_A_CATALYST",
-      "tradingview_symbol": "QCOM"
+      "headline": "Moderna releases topline results from pivotal study of mRNA-3927 for rare metabolic disorder - Seeking Alpha",
+      "reason": "Possibile evento trial success indicizzato da Google News. La data e quella della pubblicazione: verificare fonte primaria e data dell'evento prima di considerarlo un catalyst nuovo.",
+      "source": "Seeking Alpha",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQN3B0elkzMHFTM0IxUnBoNDhfOUJvam55MmVNcmtVRkZIVjk5RGJOR25obllOX2tucGc0SU0ycFNkaXpINklHMC1CV0U4ZTNCV3lMclNuNXdaYXlNZFA2V3RsVG5vM01YRERmUV9mMkdRM0pYLWhCNURlSUNxQ1pHbUJCVjRySW01OVp2Wk1YbGdSMGNNTF92ZHA5N0FjOUFrSzliSDYtQkRHeXQxZE5NeTR5bmxJakdDZWc?oc=5",
+      "published_at": "2026-12-24T19:58:43+00:00",
+      "age_label": "40 min fa",
+      "catalyst_type": "trial_success",
+      "current_change_pct": -0.98,
+      "short_term_change_pct": -0.19,
+      "relative_volume": null,
+      "volume_metric": "1h vs previous NY trading session same clock window",
+      "quote_at": "2026-12-24T20:15:00+00:00",
+      "quote_status": "STALE",
+      "quote_age_minutes": 24.2,
+      "early_signal": false,
+      "signal_status": "NEWS_TO_VERIFY",
+      "estimated_impact_pct": null,
+      "confidence_score": 50.0,
+      "source_verified": false,
+      "verification_status": "RSS_INDICIZZATO_DA_VERIFICARE",
+      "headline_published_at": "2026-12-24T19:58:43+00:00",
+      "event_occurred_at": null,
+      "tradingview_symbol": "MRNA",
+      "risk_flags": "Quotazione non aggiornata: non trattare il momentum come live.",
+      "factors": {
+        "source_quality": 68,
+        "catalyst_strength": 92,
+        "freshness": 90,
+        "volume": 28,
+        "momentum": 48,
+        "macro": 48,
+        "extension_penalty": 0,
+        "stale_quote_penalty": 18
+      }
     }
   ],
+  "movers": [],
   "news_watch": {
-    "updated_at": "2026-12-24T15:12:13.717061+00:00",
+    "updated_at": "2026-12-24T20:39:01.517426+00:00",
     "open_market_required": false,
     "window_hours": 48,
     "status": "OK",
@@ -247,14 +87,14 @@
         "status": "OK",
         "fetched": 16,
         "recent": 16,
-        "accepted": 16
+        "accepted": 14
       },
       {
         "area": "Russia / Ucraina",
         "status": "OK",
         "fetched": 16,
         "recent": 16,
-        "accepted": 16
+        "accepted": 15
       },
       {
         "area": "USA / Cina / Taiwan",
@@ -268,41 +108,122 @@
         "status": "OK",
         "fetched": 16,
         "recent": 16,
-        "accepted": 9
+        "accepted": 10
       },
       {
         "area": "Farmaceutica e settori",
         "status": "OK",
         "fetched": 16,
         "recent": 16,
-        "accepted": 15
+        "accepted": 16
       }
     ],
     "geopolitics": [
       {
-        "title": "SNAPSHOT Wall St opens higher as US-China trade truce brings Christmas cheer - Reuters",
-        "source": "Reuters",
-        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOR3ZJV0FWVFd5VzAtN3EtRV8tTllKZkNSTmF5OHFMbkp4eVc5bUJLNGhLTWlzNVh1UXNXbUZsM0R3VEd2NTZ1SlNtMlZZN0FsNi11M2JyZjJoT21sZ1F0OXJTSVJ3MDE3MFd6S09fczFXa0c3dGxVeEN0bjhhYTQ2dUItczU3a0FvTUlJckFSR09GRUFIZ3J3Q2dhRk9xU1VKZnJWRjlETENIbzBCYXZlR2JPbw?oc=5",
-        "published_at": "2026-12-24T14:32:06+00:00",
-        "area": "USA / Cina / Taiwan",
-        "classification": "CONTESTO_NON_CLASSIFICATO",
-        "verification_status": "INDICE_RSS_DA_VERIFICARE"
-      },
-      {
-        "title": "Benjamin Netanyahu ordered IDF to prepare Iran strike a day before leaving office - The Jerusalem Post",
-        "source": "The Jerusalem Post",
-        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5IZU43ek0teXNZMUY1WnhfUkNNdG9lY21zcU81cEZod0ZZcEJwanRmRDRzUmIyNm5fR0dpbklqREpRTVV1YmZTV0lYYS1IdlRBQTMyWUloZmphUHd1?oc=5",
-        "published_at": "2026-12-24T14:25:59+00:00",
+        "title": "Trump says there's no plan to strike Iran after meeting with new Israeli prime minister - The National Desk",
+        "source": "The National Desk",
+        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPaFRfQmNDdG16ZmE1SlUxT3pFaFFRQ1ZRdWJtWFZwWGVoZVhlb1hzQ0ZEdDItRzl6TjV5bl8yUUdueU9lUU5IRHE2UW1lenFabldzOVNJODloakJ2a1hsM1hmczlqNGlCekJhdzRBUV9UWUNrSHlLZXZlTUZzdjVrOXN6OHZBVkdEYUh1YVFLUGZUMlZidTU1QkRLMGI1cXJIWW1kSDk5T1haOEJ3b0Y3N0JWT0U0ZUljRTNMdWlWbVRsU09OcmJyV3gxZlVoYzB6WDFB?oc=5",
+        "published_at": "2026-12-24T19:45:11+00:00",
         "area": "Medio Oriente / energia",
         "classification": "POSSIBILE_ESCALATION_DA_VERIFICARE",
         "verification_status": "INDICE_RSS_DA_VERIFICARE"
       },
       {
-        "title": "President Trump announces six-month extension of U.S.-China trade truce: What you need to know - CNBC",
-        "source": "CNBC",
-        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNMmhvd2xVSG9iZlVzQVF3R2pmSlNhNDFvbGViRXVSbVQ3VFFGQWhESm9xSDJBNHpYOVJ4Z19pWWU2b2pmVnpNOXBNMml1WmVnZWlZVHBIOTJ1Q1BDY2J6eUFNQlRIWGF4Z1ZiX3h4ZUc0VnFjSlhIOXhXTzNzQS1VWkM3UkV6ZnV5UEYyVEUyMlU2NXg4VmpEZWZWbFpPbnl4MVBVc3JIN0VlZUdGVjl2Y1A5OUI?oc=5",
-        "published_at": "2026-12-24T14:17:43+00:00",
+        "title": "Wall Street higher, dollar dips as Trump to sign chip crackdown - Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5xUTFCaXFpbEhvRjl1TjE1MGR3c2tRVm5IeFlIaVctanoxbk1rYlBsVXYtcnUyWnBwbGJrUXlVb1hmMnU5MUZ2UWlJRXl3d0lDYWFTQXNaeDVqY2d2RTlyWDAwV0Y0aDlrYUJPWHZfeWRsbGptRzJzUy1pWQ?oc=5",
+        "published_at": "2026-12-24T19:41:31+00:00",
         "area": "USA / Cina / Taiwan",
+        "classification": "CONTESTO_NON_CLASSIFICATO",
+        "verification_status": "INDICE_RSS_DA_VERIFICARE"
+      },
+      {
+        "title": "U.S. and China Extend Trade Truce to July - The New York Times",
+        "source": "The New York Times",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPWkF6dC1aQXVRWldhcXRMemJzZ3VSTEllLTZzakdPNWVpb1ZhR1J0dGdSbmttUHRMNjRnQzBSczNla0Q5SmtzamdpelV6dGtuR1dVc1hYejBzbFkyOEhZZ0gteUFlWVJJSGNZQlNHbEFLN29yU1ZlbUZ1RDlmclNTc2lIRW0taVVYQWRLaW9Jdw?oc=5",
+        "published_at": "2026-12-24T19:32:00+00:00",
+        "area": "USA / Cina / Taiwan",
+        "classification": "CONTESTO_NON_CLASSIFICATO",
+        "verification_status": "INDICE_RSS_DA_VERIFICARE"
+      },
+      {
+        "title": "Stocks Supported by US-China Trade Truce Extension - Nasdaq",
+        "source": "Nasdaq",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOZUtBY213TEZJTlF2d0xlazV1Z2l1VkNOM2s0b05LRmQ3TUJfcGdaM3E1R3JwWkR0Z1BERFBpMVBRNzN2c290YjR4eS1YeF9FTkYxNkQ0RnpLanZpTGlhTkM1QWo0aDFWaF9wS3RKSnh5Sk1feXl4bHQyRjZRb0lBUnJoVzc2Zw?oc=5",
+        "published_at": "2026-12-24T19:26:00+00:00",
+        "area": "USA / Cina / Taiwan",
+        "classification": "CONTESTO_NON_CLASSIFICATO",
+        "verification_status": "INDICE_RSS_DA_VERIFICARE"
+      },
+      {
+        "title": "US, China extend trade truce but Trump says he'll let controls on computer chip exports become law - AP News",
+        "source": "AP News",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPbW11dGdaMVZWZWx5bmdBUHFwZnFuMTE0MEpvd3B2OVVPNVh4TTdYdGdaSnpKVlNTSVQzMzhpUzYzZGtYVEo3dmxjUUhaVTZQcDNxb1JKcldJeGk3TFBObkFzUVptdjQ5Qk8zZ0JlZTJWdzZsR3BPdGt4MHRiUHFGTzNDR1ZrTS1hdmJiaTBraw?oc=5",
+        "published_at": "2026-12-24T19:02:00+00:00",
+        "area": "USA / Cina / Taiwan",
+        "classification": "CONTESTO_NON_CLASSIFICATO",
+        "verification_status": "INDICE_RSS_DA_VERIFICARE"
+      },
+      {
+        "title": "Rare-Earth Stocks Retreat After US-China Trade Truce Extension - Bloomberg.com",
+        "source": "Bloomberg.com",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQOGJQRmV4VjJRMEJrZnB6ektia09mR0lnOGVWZ2tPNk1mR3I5QzYxdGppbmdCbV9GV1VnTVYtYVkxNmhvSmI3Q2Z4NnFWYTNXUDRzN3lmZDQ3anJqdnRfQUo4bjZ2RjhTbzRyUWNBYTNLTWpXMUF1eGxfaFRjWVBVc0s1TUpHLU0tMjB2ZDlTZFQtNWRRT09ucDZVQ0k2Y1JtdHBUUXVjclE1SVp0dmlJaXZaQQ?oc=5",
+        "published_at": "2026-12-24T18:47:09+00:00",
+        "area": "USA / Cina / Taiwan",
+        "classification": "CONTESTO_NON_CLASSIFICATO",
+        "verification_status": "INDICE_RSS_DA_VERIFICARE"
+      },
+      {
+        "title": "Russia and Ukraine begin Christmas ceasefire after deadly wave of Russian strikes - WPDE",
+        "source": "WPDE",
+        "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNVmcyUGhoUmk1T2NZVUx2WnljbnNPRkJYMHhSLV85dTRJSHExRkJDVTJpeEpIRFdtTVpBRXdGMXlSM0lXdGE4VEVfSnVvRjhfdVk2YzN4SDBmelRRMWpDQmhiMERERm45YXlzRmhhQlFmb1FnREdxRE9MVno3eXhpeGJMY2U0TThfTG4tTktieTk2b0VzNURJUFJTcS1GQXc2c29ZSnNZTUtrNmlnT1pUZi1SNl9kQmVHMGRWam9tM3luc00xelZzMnppa0p1N3NON0Z2TzZ4TUM3YWFueUhaSi1ncG1aY3dKMS1EU2xIYlRLVFVjbDljTzR1ZjZ6ekEwaUhia2ctX2Q?oc=5",
+        "published_at": "2026-12-24T18:36:05+00:00",
+        "area": "Russia / Ucraina",
+        "classification": "POSSIBILE_ESCALATION_DA_VERIFICARE",
+        "verification_status": "INDICE_RSS_DA_VERIFICARE"
+      },
+      {
+        "title": "Former intelligence officer: Benjamin Netanyahu Iran strike directive 'political theater' - The Jerusalem Post",
+        "source": "The Jerusalem Post",
+        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBKSjZ3ekFUSjJkQ2d1T1JhTmZ1WTZSVmdSWmtGbEtsY240SXlrVGxwZWd3RlF6RW1Xdmg4ejBoaUs4eW81cWZPMFVsMGJBNEt2VFk4czlrUQ?oc=5",
+        "published_at": "2026-12-24T17:30:51+00:00",
+        "area": "Medio Oriente / energia",
+        "classification": "POSSIBILE_ESCALATION_DA_VERIFICARE",
+        "verification_status": "INDICE_RSS_DA_VERIFICARE"
+      },
+      {
+        "title": "Ukraine and Russia observe a Christmas ceasefire - WBUR",
+        "source": "WBUR",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNN3lyZnFDVGFhVUc3aXJRazZnMU82VG4xQ29OYkhSVW52ZVVaZEgzRnZaSVlzekJWeENpejI2OHJhdENTa1VZX0N6TE1rcHpWcDhIT3pyOEtVTmQ5bi1oRHFjZS1yaXYyaE1yRXh5OWk1TncxZFF4YlZQMkNWcHphLU9Ibw?oc=5",
+        "published_at": "2026-12-24T16:58:28+00:00",
+        "area": "Russia / Ucraina",
+        "classification": "CONTESTO_NON_CLASSIFICATO",
+        "verification_status": "INDICE_RSS_DA_VERIFICARE"
+      },
+      {
+        "title": "Zelensky says Russia violated Christmas ceasefire, but most parts are ‘calm’ - The Hill",
+        "source": "The Hill",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOTkdUYk9VS1VZUHRKVkt4aUJkczhUbHUzYzlHRXUwazJuSkUtUW9aMHQwOUQzQlRVS0lBWXVnbTJFTEx5TlRXWlZFcm45cmdFTHNQWC1lQUw4RG9IMlBwQmFNRDNUaFdPU0Uxal9xdDdwbGVfUW1WRE1YcTh1Y2x6OHR6ajZKV2hNMTJ5eThmZHkwN0pBUkh6Y1BIVDdPZ9IBowFBVV95cUxObU53VkFqTW1LbWRfSk14UElJYjN6bkt6OTRCZHpCbDQ5RzFTNkFTNEhCWXgxd29qcDlCWllHNXNnVm1KSnJPWVpLUjRXWWtYMkV0ajBMTFB4cW1IQURJWlFPRnU0dzJ0S1FMNk5qeVUxeXAycXUxQTQ5Y3cwTkpKUXVTdklndnhHQ3pnaHAtb3hwdUhRWVZXV3B6MmVUc2lIZ3pR?oc=5",
+        "published_at": "2026-12-24T16:22:00+00:00",
+        "area": "Russia / Ucraina",
+        "classification": "CONTESTO_NON_CLASSIFICATO",
+        "verification_status": "INDICE_RSS_DA_VERIFICARE"
+      },
+      {
+        "title": "Inside Netanyahu's final hours as PM: The last-minute order for a strike on Iran - The Jerusalem Post",
+        "source": "The Jerusalem Post",
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5IZU43ek0teXNZMUY1WnhfUkNNdG9lY21zcU81cEZod0ZZcEJwanRmRDRzUmIyNm5fR0dpbklqREpRTVV1YmZTV0lYYS1IdlRBQTMyWUloZmphUHd1?oc=5",
+        "published_at": "2026-12-24T15:08:09+00:00",
+        "area": "Medio Oriente / energia",
+        "classification": "POSSIBILE_ESCALATION_DA_VERIFICARE",
+        "verification_status": "INDICE_RSS_DA_VERIFICARE"
+      },
+      {
+        "title": "Russia and Ukraine accuse each other of violating Christmas ceasefire - NPR",
+        "source": "NPR",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQLUNZTG5UeVFMNFZIa1ZqN25lOFJDZ01KRUVBN3ZpS0c3VGpDYk5TemhZZTBubWpWWVlXV3dJSEU2RXhMLU54SVBjS05kdGd1SDVETzFPWW9zRFNIVUViRlhfNnp0SVpBaW1lVVJiYXdGNmdIU2ZsclM5cnpxVmdUR295QXNXbi10Z2E5SW9UWXU5TEJwUWstbjVsMjRVc3l1SXpHdjZPcFhRR1p1eXVyV1ZucS0?oc=5",
+        "published_at": "2026-12-24T14:40:34+00:00",
+        "area": "Russia / Ucraina",
         "classification": "CONTESTO_NON_CLASSIFICATO",
         "verification_status": "INDICE_RSS_DA_VERIFICARE"
       },
@@ -316,139 +237,85 @@
         "verification_status": "INDICE_RSS_DA_VERIFICARE"
       },
       {
-        "title": "Ukraine, Russia both allege Christmas ceasefire violations as truce begins - ABC News - Breaking News, Latest News and Videos",
-        "source": "ABC News - Breaking News, Latest News and Videos",
-        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQbmJRR1FicFRaZU5KNUR1eV92UGRHNnNZX1A4Qjgtc2FrLTIzRXRaanV2Q29NMEYtOFoxaWRYVmlTcmdoR0pUdHRUNTExUGV5T3p1YkRNNUF1clBFQkhaSjhBZjExcWJBeHhnN2NzdUFsbnEyNHBZTFRfMEFUd1ZmamtFdmhVVThSbGVZVXg1Y2MyWEEtblFZNm42dmZJT0YxaDRPc3d3N3pfYkE4M01kXzY0RWNyZTlYYlHSAb8BQVVfeXFMTi1Rd2l6SEJnOFFwR2VpVkdpR1ZQc01JbVBGOVNjNk9Ca2IwRkZ1QU03eGhfdTcyTV9EbF9fRWxEbTBTNWJ1ZUkyOXo0SUg4cEpkdWlDOXFhVmFMeDV2ak5aemxLeDE0M19Dd1dYZkUxaVJSY1V2RmFJVnBOb0RVVW5OeHpHYWE5eWQ1QWtwSDFSb2FQVU04NDlhVC1DX2RXcEdzMFdFOGE0cU8yd0VlVEpYd2FER0VheHc5YjBhNFk?oc=5",
-        "published_at": "2026-12-24T14:01:49+00:00",
+        "title": "Zelenskyy reports ‘violations by the Russian side’ as Trump-brokered Ukraine ceasefire goes into effect - Fox News",
+        "source": "Fox News",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPLThueGVyLU0wMmNKNm5WN3g5eGZXU1oycXdyY2VlUDRHNGU5VHQ0WUE2dF9xaFdBeUNCOGdyWHE3dXdJSjlwbnlIVklIbzVJeTNKTGVTYXI4Q09vN2l4dXdiYXRaaUZZalZUWWVCMktvUGlfMzQwcG5fM0tKVGM4cERja1gyVFZ2Q3VNZmdlWUxBRkFQQTN2VzFZdWRNSHV6YU9Pc01CVW9QUWg5eHFDZko1NDZLSlnSAbwBQVVfeXFMTkpoZHpROEctanZ5bm9wS056eUJPVThnTU9NY0FQMlRMWU1LdE96ZWlIZHRoSU8tM3hzTlNoS2ZadmFlTDlHa2FsaGpDd3QtbV9mdmFOTGJ3SXY3Z25ha2NqcHJoOVlhMV9YRG9LcmZ1TTF1cWszSnktTU54SHozTnpoWVpsTmI5VWFjWWh1NzFWeExfYlRNYnRfamZjUG9RTGN2bFBqamJNQjdndVppd1UxWEp0eVVVdVZFOFA?oc=5",
+        "published_at": "2026-12-24T14:12:42+00:00",
         "area": "Russia / Ucraina",
         "classification": "CONTESTO_NON_CLASSIFICATO",
         "verification_status": "INDICE_RSS_DA_VERIFICARE"
       },
       {
-        "title": "Exclusive | How the US-China trade truce came close to unravelling - South China Morning Post",
-        "source": "South China Morning Post",
-        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQRzl1VUhjaE9sc3FOUjhzM2dSMHkxY0d5RTMwXzhzWnduc0RIT21qMl9MeGpVY3VrcFZaVjhnUWhta1dwOWJfTU14YkUyY3Vhckhmdm9mVFFFVDMxYmVQNHFFemRnOWdBQWw1REFPUlJWTG81ZW5MR2t1Z3RPUGNna2RKUFdTbTJ3cmZxNHJuNmxqMXh4ZXFxNTNZWV91Mk9fc01sa2pQNUlSQ0g4N1J3SDZFdVRCd2xxWnV0M0hlYVVDbm82TFHSAcYBQVVfeXFMT1A1emk3VVFMUWh4X2ZubjEyRkF6MUNfeXg4RHJ6dHZYbVEwcU9rWjBKcm9JWWpXSlhpZkswY2cyclQzNVBOcFN5MWJ6MTdBLXBNc0NVYmxhQmRGTXN6ajgxRmg4aGlyb0hGOFVHZldTUnMyVE9CNVFSVVAxTFVScmxmbWVjQnJ0UEZpbHQ1TURkd0wxUHZLTkw5ZEZSYm9JWTdud2Q0T1N0QUlkLU5wemtrbDV5dklaLUZVMEhBaTRTUWtKRVNR?oc=5",
-        "published_at": "2026-12-24T13:59:06+00:00",
-        "area": "USA / Cina / Taiwan",
-        "classification": "CONTESTO_NON_CLASSIFICATO",
-        "verification_status": "INDICE_RSS_DA_VERIFICARE"
-      },
-      {
-        "title": "Trump's Christmas ceasefire faces 1st-day violations as Ukraine reports Russian attacks - The Kyiv Independent",
-        "source": "The Kyiv Independent",
-        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOYzMwZzROUHpKZWxfeGRhcVQzenc1akdhdDA3RkZZMWRFcVo5ZVJYODNiUkFOWGZDaFNyb3d5b0dKXzBYb2NONjAwZ19jaHJYVk80NUZPeXFQWFFLTXF0MllmTDJaQTQxTHA5bXFON19lRVVQcE1CVEJxd0hFMnA4X1BIMXItY2g5ak1rS2NUWnpDYzhPc05FVlZSVmMyVXlkTWNyZFJvbE9UNFFGa2RxNVA5RTB5dw?oc=5",
-        "published_at": "2026-12-24T13:59:03+00:00",
-        "area": "Russia / Ucraina",
-        "classification": "POSSIBILE_ESCALATION_DA_VERIFICARE",
-        "verification_status": "INDICE_RSS_DA_VERIFICARE"
-      },
-      {
-        "title": "US-China trade ‘truce’ extended amid chip law tension | First Thing - The Guardian",
-        "source": "The Guardian",
-        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPV3NKVk41Ul9qMUUwdC01THEyQnpkMFlySkpId0hLaUdTLTQ0YThDdVlwWm5zVzdYTUVicHdyQU1NV0I3NjBDanltaVFqaHFpSklQbTlNZWRfY2dBUk1qRlFnOXlwY240ejVZa21DSHFBQ0ZfeG1COUNWbkpqRlRFOVItRTVPRWk3MkQyMjNRV3pDWGNGaVNoVVFkSTBzOGZidHNvU0JpMUhfN1JTRHFHODZ3?oc=5",
-        "published_at": "2026-12-24T13:38:00+00:00",
-        "area": "USA / Cina / Taiwan",
-        "classification": "CONTESTO_NON_CLASSIFICATO",
-        "verification_status": "INDICE_RSS_DA_VERIFICARE"
-      },
-      {
-        "title": "Russia and Ukraine begin Christmas ceasefire after deadly wave of Russian strikes - WPDE",
-        "source": "WPDE",
-        "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNVmcyUGhoUmk1T2NZVUx2WnljbnNPRkJYMHhSLV85dTRJSHExRkJDVTJpeEpIRFdtTVpBRXdGMXlSM0lXdGE4VEVfSnVvRjhfdVk2YzN4SDBmelRRMWpDQmhiMERERm45YXlzRmhhQlFmb1FnREdxRE9MVno3eXhpeGJMY2U0TThfTG4tTktieTk2b0VzNURJUFJTcS1GQXc2c29ZSnNZTUtrNmlnT1pUZi1SNl9kQmVHMGRWam9tM3luc00xelZzMnppa0p1N3NON0Z2TzZ4TUM3YWFueUhaSi1ncG1aY3dKMS1EU2xIYlRLVFVjbDljTzR1ZjZ6ekEwaUhia2ctX2Q?oc=5",
-        "published_at": "2026-12-24T13:25:32+00:00",
-        "area": "Russia / Ucraina",
-        "classification": "POSSIBILE_ESCALATION_DA_VERIFICARE",
-        "verification_status": "INDICE_RSS_DA_VERIFICARE"
-      },
-      {
-        "title": "Oil Steadies With Attacks on Middle Eastern Shipping in Focus - Bloomberg.com",
-        "source": "Bloomberg.com",
-        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOVGN4ZFdsbXRBdzJEc3o1MGstUUJUVmlOZzVBbEN2M3RrbjlyTWdUZnlSQkxoa0c5YlcxaXhVNm9qeldJNjY3U3RIVVpBR1Q3ZUVmV1JXNmdCTU53ZjdSV3F6MzVsX2JIUFY1UElIYWdTTkJuTWthZGlpc0dxMzItUTdNVW5xRTNVNjdWV2JjbUtzaGhXa2l0YTloOTMxQQ?oc=5",
-        "published_at": "2026-12-24T13:03:33+00:00",
+        "title": "Israeli defense minister to seek prosecution of Netanyahu over ‘last-minute’ Iran strike order: Report - Anadolu Ajansı",
+        "source": "Anadolu Ajansı",
+        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPQlVrbVJ3TTJ3ZXBPbkwwdWVEM2Q2UEM3ZWFKNEdhZWw1ZUJINHlORTNPTW9ncjUxZUpKc3JZQllSMXZkekdfYUlaLVBNMW5lRks1aElCQk5lWURxeXJCLVRuaDNjUDdIUTB6bXZoMjIwUG1CUFQ3UzNDQWNkTk1WZE44ZVJTLVhBbmhEWXdIcjhtVTJsZHVUTXpIZkl4em5MVG1MNUx1YzVhQ2I1QU1SYVFPTUhfeFkzaktrVU1UTFNBNG0xX0ZlTnBDWFBtMTdjOVRJNHlUWQ?oc=5",
+        "published_at": "2026-12-24T13:50:57+00:00",
         "area": "Medio Oriente / energia",
         "classification": "POSSIBILE_ESCALATION_DA_VERIFICARE",
-        "verification_status": "INDICE_RSS_DA_VERIFICARE"
-      },
-      {
-        "title": "U.S. pushes Iraq to curb Iranian oil smuggling as Tehran imposes nationwide power cuts - International Business Times",
-        "source": "International Business Times",
-        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQMlMwR1FYclVFeW1Dbk5YTVJpMy1SeXNVbkdxSzIyYldsQjVEcFQ0SUdtOTUtbS1RbmdHeG9qUm9xX1U5ckNMVnFpcXUyZ0RwNmhEMFhXQm02RkpwRDhWQzJ0YU5TSUsxZHNhWjRUaDFaN2gydGs3RWdNQW5yVmkxMmV3?oc=5",
-        "published_at": "2026-12-24T13:00:14+00:00",
-        "area": "Medio Oriente / energia",
-        "classification": "CONTESTO_NON_CLASSIFICATO",
-        "verification_status": "INDICE_RSS_DA_VERIFICARE"
-      },
-      {
-        "title": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare - BBC",
-        "source": "BBC",
-        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA5VVBhT21nN2paU2lsNHQ5QV9MN3UxVENLaGhzbERObUs2R3JGR21RaHlCbktTMG1VenBRbUZ0ZHlPZjlJZ19MT2NCOWpaTWV1UzNyUVpsZVNKTzg?oc=5",
-        "published_at": "2026-12-24T12:52:12+00:00",
-        "area": "Russia / Ucraina",
-        "classification": "POSSIBILE_ESCALATION_DA_VERIFICARE",
-        "verification_status": "INDICE_RSS_DA_VERIFICARE"
-      },
-      {
-        "title": "US, China agree to extend trade truce for six months despite chip tensions - Reuters",
-        "source": "Reuters",
-        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSU9ady1hTzdBNUE3cnp3SXNCd1JhV3BhX2g2RUg5ZG81RXZVTC13V0xTOElyMUNzcUp3bzhxUG8zYWVxX2JtUHU4UnllY3dEVXFMcHRHVEVKaGJjRTFJYlFXM0dINjVUdG0weTRPdE9ZVkp0M2VxTzBRTHBZSXlQOFFKTWJ1STBRS3FnVlpoV1ZUYVk5VXZ5WDJyZEJKZw?oc=5",
-        "published_at": "2026-12-24T12:42:36+00:00",
-        "area": "USA / Cina / Taiwan",
-        "classification": "CONTESTO_NON_CLASSIFICATO",
-        "verification_status": "INDICE_RSS_DA_VERIFICARE"
-      },
-      {
-        "title": "Russian strikes on Ukraine kill dozens hours before Christmas ceasefire - Semafor",
-        "source": "Semafor",
-        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQeU9FaVRuMlJPVDlpam1vX2s2LXBQRUZLQWY1cDJGdm9BOU9MVGsxSEI3RndzVWs5bkdnOG5PMmlkZFFDX2gwdmQ4bXU5eVQtOUNCUXhZdF9CNVFRYUNVT0xjc2R6RTdRWnVGRzg4bTlrU1ljQmwzQXd0SXIzeFRmQ2V3SERHb2FGMU9SaHN6Y19UOU05OGNCUHNRbElPRFZXOE1UZGxBV1Q4STA0WXdNdlpaX3B0UGc?oc=5",
-        "published_at": "2026-12-24T11:58:00+00:00",
-        "area": "Russia / Ucraina",
-        "classification": "POSSIBILE_ESCALATION_DA_VERIFICARE",
-        "verification_status": "INDICE_RSS_DA_VERIFICARE"
-      },
-      {
-        "title": "CHARTED: Oil Trade Through the Strait of Hormuz by Country – Visual Capitalist - EnergyNow.com",
-        "source": "EnergyNow.com",
-        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQeU1tdWFDbEwyc2R5ZEFYN3Y4Q3czZEZKX2ZMWUZWUjVDaHljOVZXY1dTX1h1LXFMSlNJcGtad1VURWhBaHFPWm5nNmY5YzJDX1B1RU1ISDFKWEs1US1TNkptS3lIYXVyWUZsdUM4OTFzRk8zOU1abWE5M3IwV0dtX2VqWlhBUW5mbERvOVVoU2EyR25PQk5qbk9PNXBfbmZ3NTFlR1hXVVZNUQ?oc=5",
-        "published_at": "2026-12-24T11:49:34+00:00",
-        "area": "Medio Oriente / energia",
-        "classification": "CONTESTO_NON_CLASSIFICATO",
         "verification_status": "INDICE_RSS_DA_VERIFICARE"
       }
     ],
     "corporate": [
+      {
+        "title": "Trump to sign China AI chip crackdown bill despite retaliation threat - Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVGUzaHMzTlBpejdiQzZQU1VYUUZWdUpPTDdpR0U4ZmpvLUlxb3lxY2VYV2F5WmdmZDNDcGMtaURZUFpqVkFLOXgtRTBHaF9JQkh4ZWN0aHQ4eThKZ3VOZjA5NlM0cjhqb0NFNXAxbkVyT1IyWmZNTzZpU3FYMDFaSnM3OTktYU1pOEpoUWhJcWtlTExleGxhaWxSekZ3enlwZVBDcGNoWQ?oc=5",
+        "published_at": "2026-12-24T19:32:33+00:00",
+        "area": "Titoli tech e AI",
+        "classification": "NOTIZIA_SOCIETARIA_NON_VERIFICATA",
+        "verification_status": "INDICE_RSS_DA_VERIFICARE"
+      },
+      {
+        "title": "Not Nvidia. Not Alphabet. Why Micron May Be the Cheapest Artificial Intelligence (AI) Chip Stock Right Now - Nasdaq",
+        "source": "Nasdaq",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNcFZkcVhMWmx5SUl3Q1R1V0tnc2RUYVlvY1lqcjBldENrdDFkblRQVWdGWml2Y09sZ1B5SmJrU2U2SUU4V0lfckFtWlFRelBpY3cxR0hramd6ZUNodnctWXJzblZZQVQtQWM3M0RsUDcwVUNuR0VDU2dwLUV6aWF6WUFQY1NxdEdCeURQRHdPeUFqUHZWVzM0V0F0OTFVa2JFcmlMTWQ2TWo0TjVlOFl0cmp5Z1pabkFpRXZ4YQ?oc=5",
+        "published_at": "2026-12-24T19:05:00+00:00",
+        "area": "Titoli tech e AI",
+        "classification": "NOTIZIA_SOCIETARIA_NON_VERIFICATA",
+        "verification_status": "INDICE_RSS_DA_VERIFICARE"
+      },
+      {
+        "title": "Singapore to charge Megaspeed, cloud firm at centre of Nvidia chip-smuggling scandal - Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQbjZaT19aUWotZWlvS2QtUlNGamt5YVJsWkpHUUE2T3RUY3ZuNUVlcXhRSURFNkhqNXBVeVYtUzBSUFc0Uk5HaUticm5jbVpwOTF1bkZXd0FuRFJDTC1kWkFWNTAwa0JRN0JoREQ2eFZ3SGZ4a2ZZMW5hcGFRbHRjX3FXZElmX0NIN1dEZncwUmZrTzAzUFJYV2ZobnM1Qmo3SDVlX0s1eWctX25TcHZrTmR3?oc=5",
+        "published_at": "2026-12-24T17:06:54+00:00",
+        "area": "Titoli tech e AI",
+        "classification": "NOTIZIA_SOCIETARIA_NON_VERIFICATA",
+        "verification_status": "INDICE_RSS_DA_VERIFICARE"
+      },
+      {
+        "title": "Merck and Moderna Advance mRNA-4157 and Keytruda Combination Trial After Meeting Phase II Criteria - GeneOnline",
+        "source": "GeneOnline",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNMnVwYnlBMFFtUHUtYUY5QjFrNkk3UVBZRVFuSUpxRFdyNHpsVWNMWlhnNlJnMlRQQmh4eTBqNzFVMHBJSnI2UUlIQWhLRFd1X2oxVkhucFo2TmZwWnRsTWhqUTN3c2dYeFdKZzZLeEJldWl3X3BWcDVqMWNMNC1GdkhBaTVMbENDazJuSWhQQ3VpRWkxclJmRU5ZTnZZLURYWjI2ak51ZWpTNFlQV09yV25vU19xOFRKLWlyQ1pVVndMRDI0?oc=5",
+        "published_at": "2026-12-24T16:55:08+00:00",
+        "area": "Farmaceutica e settori",
+        "classification": "NOTIZIA_SOCIETARIA_NON_VERIFICATA",
+        "verification_status": "INDICE_RSS_DA_VERIFICARE"
+      },
+      {
+        "title": "SpaceX Could Spend $250 Billion on Nvidia Chips in 2027, More Than Nvidia’s Entire Revenue Last Year - Yahoo Finance",
+        "source": "Yahoo Finance",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOaDRFUFhYNXNrMVpnUU1pZGlFUnQ2LXhFajZfQjdKeGFaWEZhMW9iWXpNUkp2d240Q2c4MloyX1lOTC1yUkVyM3BKdHlKWWxlTVpWYTlZQW94QUVRaTBBMWtodFJFeTR5ZEdXNmdLRDhyRVdxVkpKMk15RGh5SE1paGt6dHJDTFlHS1lPT1ZLbWg5bkFteXE4S1RPZw?oc=5",
+        "published_at": "2026-12-24T16:42:30+00:00",
+        "area": "Titoli tech e AI",
+        "classification": "NOTIZIA_SOCIETARIA_NON_VERIFICATA",
+        "verification_status": "INDICE_RSS_DA_VERIFICARE"
+      },
+      {
+        "title": "SpaceX Could Spend $250 Billion on Nvidia Chips in 2027, More Than Nvidia's Entire Revenue Last Year - 24/7 Wall St.",
+        "source": "24/7 Wall St.",
+        "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOcHYyUkJoYV9fSmlfMGRlVUxJakxVRUxNcnRaYTh1LXJkS0N0WkptWWwyc2JIY3lPMWdoREhla0xaSm5nMERQdGdkenpsUDlBMmJWeDJEb2tUN1Vham8wV3JIM2FXTEdESFY2S2hGbHpBZFZsTFZEOFc1aFd3cndqYXhpVi1yNXUtVktyeTJwaVFTSThZZ0xJaWN0bHJBZUQ2ZHRPSDY3YVBhSm9NRW5WYWFWdE9rZjE1d2xmMjlUbW9neG13T0FHc1VZVDZlRlB2a24wWENHd0s?oc=5",
+        "published_at": "2026-12-24T16:42:00+00:00",
+        "area": "Titoli tech e AI",
+        "classification": "NOTIZIA_SOCIETARIA_NON_VERIFICATA",
+        "verification_status": "INDICE_RSS_DA_VERIFICARE"
+      },
       {
         "title": "First multi-cancer blood test wins FDA approval, but doctors urge caution - CT Insider",
         "source": "CT Insider",
         "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOX0xVU0VvMnAyUEhvR0toem10QVV3dlZDbXhRWE84aTQ1b2xLazFNQUJxb1JuZzlHak5DcW9Cck5HaW9NdmZLZEdCRWc3S3hYWi1YTW50WGtHWmhGLTNNN0F5dEFrVzVuZzgzSzlrZ1V6NFY3UnUzeGhESE1PRGRlXzFOOUlfejA?oc=5",
         "published_at": "2026-12-24T15:00:04+00:00",
         "area": "Farmaceutica e settori",
-        "classification": "NOTIZIA_SOCIETARIA_NON_VERIFICATA",
-        "verification_status": "INDICE_RSS_DA_VERIFICARE"
-      },
-      {
-        "title": "Dan Ives Says Google Is Turning Its AI Chips Into ‘Merchant Silicon.’ Nvidia Should Pay Attention - Benzinga",
-        "source": "Benzinga",
-        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPdFFFWTAtOTVjb1owRmxMOEtHbDR0SHIwMkxhakc2SHpJMzl4NS1ia2psd0Y0RlctUGRWeXA0dzVGUE5WSE53TDhjZzFGNWFpRVdjTTM5MTNubXJWMERGOFE4UzBKNzBtRE5weVA1WHk4ZERtZkV2dmk0d2VfYWRBeHNfampsWmJyblRxSmpzSi1mc0hqVG5xZ0tlbTFHdw?oc=5",
-        "published_at": "2026-12-24T14:19:26+00:00",
-        "area": "Titoli tech e AI",
-        "classification": "NOTIZIA_SOCIETARIA_NON_VERIFICATA",
-        "verification_status": "INDICE_RSS_DA_VERIFICARE"
-      },
-      {
-        "title": "Micron’s Wolfspeed Deal Bolsters Its AI Central Banker Ambitions - Barron's",
-        "source": "Barron's",
-        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPXzNNM1FnNlRXaU43YU9KUWw0QVBZdlVmemQzMzV3R1Y1YWFTOWUtY2ZXV1VkaHdxdUpVQkdjajVNMkhoTHduOGNhSFJnOUF3NU16ZXdJMGhOTUxyblVIX1lfczhIbmR1eW11ZWFLLUJCZmQ3S2RJcEVOcEVNdWpFRmtn?oc=5",
-        "published_at": "2026-12-24T14:10:00+00:00",
-        "area": "Titoli tech e AI",
-        "classification": "NOTIZIA_SOCIETARIA_NON_VERIFICATA",
-        "verification_status": "INDICE_RSS_DA_VERIFICARE"
-      },
-      {
-        "title": "Micron Stock: The Market Is Pricing In An Earnings Collapse (NASDAQ:MU) - Seeking Alpha",
-        "source": "Seeking Alpha",
-        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPWjJMc2xlb2lhVW1kc0w0NVp3SGRXTlpJU3UxWHU1cF91T3g3QjJqNDF3bUxxMEkzMnpCRTBtN3FiS20yWmFfeGV4OC14cTZfbVM5aktfSTloRlVwYll5MWhfSlRFQXRnM1ZvMHBjZlR1M2E3SEpuMHU5VGc2S1d2dHJEWXNYYlNwNktSRExQY3ZCbDZfa25GWEJuMjNOVkk2?oc=5",
-        "published_at": "2026-12-24T14:09:33+00:00",
-        "area": "Titoli tech e AI",
         "classification": "NOTIZIA_SOCIETARIA_NON_VERIFICATA",
         "verification_status": "INDICE_RSS_DA_VERIFICARE"
       },
@@ -471,15 +338,6 @@
         "verification_status": "INDICE_RSS_DA_VERIFICARE"
       },
       {
-        "title": "How Super Micro, Nvidia’s Oldest Ally, Became a Back Door For Chinese Chip Smuggling - The New York Times",
-        "source": "The New York Times",
-        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZk1fZXVzanMyQnI0aVVrMEIzTUwtVmE1VWpYVzVXdjBSQzFMd1NRQ0pRb0wyRUJaMlRlV3hneS14d0NEOUIwQTRvV3ZsamJBSTBSY0g1Tl96R0txZWJ0UHQ1akxUU0NIUlc3X1FrYmxTNjcxZzd4RlRkSkN2VmVwTGlfZ2g5cElfbTAw?oc=5",
-        "published_at": "2026-12-24T10:01:14+00:00",
-        "area": "Titoli tech e AI",
-        "classification": "NOTIZIA_SOCIETARIA_NON_VERIFICATA",
-        "verification_status": "INDICE_RSS_DA_VERIFICARE"
-      },
-      {
         "title": "Biotech Stocks Facing FDA Decision In January 2027 - Nasdaq",
         "source": "Nasdaq",
         "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNOE9KMHU4VEh4ZzBwWFNPV2tlQWtHeTBvVUU3dWFWSTIzT2ZyUlF2UVUtWDhZbHRYdFRtdkV6OFMwRnhRZ1hSeUZpWmN4elBWOWpSN09rSzl4SkNnZGdtdGFrcHhaNkJObTJTbnlvN0NLcW52Ui1CdmxIelNaYjQxbDVDVHlaUQ?oc=5",
@@ -487,29 +345,11 @@
         "area": "Farmaceutica e settori",
         "classification": "NOTIZIA_SOCIETARIA_NON_VERIFICATA",
         "verification_status": "INDICE_RSS_DA_VERIFICARE"
-      },
-      {
-        "title": "Nebius Stock Slips Despite $778M Israel AI Deal - shattered.io",
-        "source": "shattered.io",
-        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQNWhxekRzcWJDS19oUFZVeGM1TTF6akE5bnEwbzhVenVWLW5CeW9fNVFUVzJad180TXY2T0pnYU1VaWNVV3lmaE84TkV6ZHhuOEx4UjdnWnBWb01PTzJaZVRfV2hzaXM4YjgtUGFUNVhOem9HRXgySl9iT1BmWHY2TURkc25GQQ?oc=5",
-        "published_at": "2026-12-24T06:18:30+00:00",
-        "area": "Titoli tech e AI",
-        "classification": "NOTIZIA_SOCIETARIA_NON_VERIFICATA",
-        "verification_status": "INDICE_RSS_DA_VERIFICARE"
-      },
-      {
-        "title": "Lorundrostat’s Clinical Evidence and FDA Approval, With Luke Laffin, MD - HCP Live",
-        "source": "HCP Live",
-        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOY2tQNXhuOXFLYkFyZ2p4Y19WQ0hXNnYwMkMtMWZWTEdOTk1fazgtSXI2RWppMGdBZGJMN2wtUDdOS21reFFQWDNDRHBfdXQ0SVlEUTBnREwyX280Yk95Y3ZNdHNlLVhnMjBkX0dYbE1MM2pVZE9qYTlGSXlNZEwyVXFHVjVPM1daejNmRWVZSzZsaVFVX2V6eGFZVWZuQVk?oc=5",
-        "published_at": "2026-12-24T00:02:17+00:00",
-        "area": "Farmaceutica e settori",
-        "classification": "NOTIZIA_SOCIETARIA_NON_VERIFICATA",
-        "verification_status": "INDICE_RSS_DA_VERIFICARE"
       }
     ],
     "disclaimer": "RSS indicizzato, non notizia primaria verificata. Gli orari sono quelli degli articoli, non necessariamente dell'evento."
   },
-  "archive_count": 486,
+  "archive_count": 487,
   "background_schedule_minutes": 5,
   "push_configured": true,
   "fcm_configured": false,
