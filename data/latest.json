@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T09:41:06.220909+00:00",
+  "generated_at": "2026-12-27T16:38:14.468479+00:00",
   "status": "ok",
   "monitoring_enabled": true,
   "macro": {
@@ -18,7 +18,7 @@
     "dollar_index": 106.05999755859375,
     "macro_score": 47.7,
     "tech_bias": "neutral",
-    "summary": "Tech bias neutral. Nasdaq +0.63%, SOX -0.90%, US10Y 5.03, WTI -0.87%.",
+    "summary": "Tech bias neutral. Nasdaq +0.63%, SOX -0.90%, US10Y 5.03, WTI -0.87%. Geopolitica: Most Gulf markets fall as tanker attacks, Saudi-Houthi hostilities and Iran risks weigh - Reuters",
     "quote_times": {
       "treasury_10y": "2026-12-24T19:00:00+00:00",
       "wti": "2026-12-24T18:00:00+00:00",
@@ -27,14 +27,20 @@
       "sox": "2026-12-24T18:00:00+00:00",
       "vix": "2026-12-24T18:15:00+00:00"
     },
-    "geopolitical_risk_score": null,
-    "geopolitical_risk_status": "UNKNOWN_NO_RECENT_VERIFIED_HEADLINES",
-    "geopolitical_headlines": []
+    "geopolitical_risk_score": 44,
+    "geopolitical_risk_status": "INDEXED_INDICATIVE",
+    "geopolitical_headlines": [
+      {
+        "title": "Most Gulf markets fall as tanker attacks, Saudi-Houthi hostilities and Iran risks weigh - Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNOThPeGxocHB4a3l6czRudTgxNW9UN1NpTXJBWW9HREQ2MkxuTUwyRTJ0cURoRTdEY044Z2ktQWRteEwxd1poUGQ2M05FUW9yTWJEM3pKR0dYWHBvaEV2QkJmdVM2Z0pLbGtVaGI4MUtOVlhqOUZ2d2kxX21rMlJnNXhQOFF3SHZDTnl6Q0RwNDFLaWtjOWRYLXVVMWV6cG5XQWdsN1Znd3BDM2lSMVE3cmNzWFpDNWZYRE1qYnhVQnM3a0ozUEV1NExIYmhHZw?oc=5"
+      }
+    ]
   },
   "catalysts": [],
   "movers": [],
   "news_watch": {
-    "updated_at": "2026-12-27T09:40:56.717934+00:00",
+    "updated_at": "2026-12-27T16:38:04.667874+00:00",
     "open_market_required": false,
     "window_hours": 48,
     "status": "OK",
@@ -44,7 +50,7 @@
         "status": "OK",
         "fetched": 16,
         "recent": 16,
-        "accepted": 14
+        "accepted": 15
       },
       {
         "area": "Russia / Ucraina",
@@ -77,184 +83,202 @@
     ],
     "geopolitics": [
       {
-        "title": "Ukraine Strikes the Factory Behind Russia’s Iskanders With Its Own FP-7 Ballistic Missile - UNITED24 Media",
-        "source": "UNITED24 Media",
-        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOZEVNQTR6bVV5TUFPYWF0cGFWamR1N1JXNFFBeUhzOEFXX2FibWktdzNjQU5SRHdHdEItMm1MM1VELS10TU8zUzZmYkJBUzJ4TUZaWDZuRndBam15LWhHOTNJaHBoZTNYdll2MUJCbHlDNUVnTnlzVndta3JwZlVlR1JIVzdlRi1FUVFjRFB5UFh4cEFPV0tIVWZIT05sRUtyMjJwNklyQTRzMVM2bHhuM3JKdUZwTUNVZHZHUWpVNVpoZUc5ZXNrSFktaHVQajFn?oc=5",
-        "published_at": "2026-12-27T09:28:31+00:00",
+        "title": "Russian attacks kill 12 in Ukraine as European nations report drone crashes and incursions - Ottumwa Courier",
+        "source": "Ottumwa Courier",
+        "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPUmlNMzhCc2Zvckg5aF81d2xFQ3ZDTW9HOEE1azdoQXJpMjdFMU1MR3dZcU5ULXl0blVJZlpqMDRFLXctSEJ6X3FZY0M0c1JXRUxkbVFrN2NvQXZyd0NManNXZWdmMV8wZ0F3QTB3cVBpWkZ1MXhDZGRlWVUtNXlXZi1yb3lVRVFjNUQxOTFnUWJWdW5MWk52YjZDc21uOF80RmFqbUNGX2tsVG9RNjhlcGpBZWpxb0M5VmhpbnNwOUxaMGlDS0ZGV1VfbFJHeUYzOGFRTnZuNC15c1ZiQ011ZHpDRjNuTERHNzRROUxnNXVTcXNBaUV5QU9LT1JGYTNmZHVsRXRyWUNvdVlUU0pFcEZHbnRXTlBxSnc?oc=5",
+        "published_at": "2026-12-27T16:13:52+00:00",
         "area": "Russia / Ucraina",
         "classification": "POSSIBILE_ESCALATION_DA_VERIFICARE",
         "verification_status": "INDICE_RSS_DA_VERIFICARE"
       },
       {
-        "title": "Congress Cracks Down on U.S. AI Chips to China: What You Need to Know - WSJ",
-        "source": "WSJ",
-        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQT0REX1AyNWNPUDlCUzJYNU5TTm1wZ1VWWTIxaWpNeVB6R1NTWUF3WUNaTExXek9TeTVvZDBySVpMejBscXZPQTEwa1dNb3ZhYXBoT1QtVTJXendvRTZrY0o4aTc1NnY5d04tWXZQNXpaLTR1V1lJN0tHeEFKdUdQNA?oc=5",
-        "published_at": "2026-12-27T08:33:10+00:00",
+        "title": "China concludes probes on US trade barriers - NewsNation",
+        "source": "NewsNation",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1MNW52ejBBLTVTMF9iaXJ6cld2VzNoY1BxenYzN2Y4U2hTNm5wbm5lS2lzQm1RT3NTclRxXzdtaUcyVXk0LUNqNlJhRlVxT0YzWUs3dlJGdG5fYk5CZXVqMEk5ZWNOZ3kzbW5zc0VQWGRUYlNZal94SkdUS01oanfSAYQBQVVfeXFMTXNDVVNJM1EwWW5kRHlVREJGNVFILVl0ZjBfSHRtaVpvZGFCY3dKTXAxeXpMbmNLajhfY0FaX3QzM3JRb3BId0d1RjdSVHUwVk9ENkJZU0FmcExHRzdCaFRiTGdEcV9nUzd1RHc5XzdKT1FzZklYbWg3Uk01UWN6UkFVSTVO?oc=5",
+        "published_at": "2026-12-27T16:03:16+00:00",
         "area": "USA / Cina / Taiwan",
         "classification": "CONTESTO_NON_CLASSIFICATO",
         "verification_status": "INDICE_RSS_DA_VERIFICARE"
       },
       {
-        "title": "Ukraine war briefing: Zelenskyy warns Russia planning ‘massive’ attacks before next ceasefire - The Guardian",
-        "source": "The Guardian",
-        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOVkNLM2pjNW82cXc0Y3BvUHo4TlpWbEpHUi1ZVFNwV1FleVB5VU9mSnppUGU1UnNwbWxPNE5XNS00QXFnY2JpUTVjZHBMWUdfWUhKVWN2dzBxYm12eDZrZmh6akFtM3FGaHh4b051S3h6Q251OU9yMmtaLXZXaGR5bGowU3R3c3ZjbVdWUTRiVTRSUmFMWk5Wbk5zeE0zSFNJbGVKVmtNaVl5VjZzRnprOVZ5eG4?oc=5",
-        "published_at": "2026-12-27T07:59:00+00:00",
+        "title": "Zelensky: Ukraine Uses 4 Homegrown Missile Types in First Strike on Russian Military Plant - Kyiv Post",
+        "source": "Kyiv Post",
+        "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9mcDV1ejJSU2NDeUhVc2NOZm01RjBsYVc4OTJwVlJUalRxY3IybDQ1SmVBT05sb1diVkRCTHFieUU2OEFyc1ZvdTRaZw?oc=5",
+        "published_at": "2026-12-27T16:01:44+00:00",
         "area": "Russia / Ucraina",
         "classification": "POSSIBILE_ESCALATION_DA_VERIFICARE",
         "verification_status": "INDICE_RSS_DA_VERIFICARE"
       },
       {
-        "title": "Iran says 2 oil tankers catch fire after striking sea mine near Strait of Hormuz - Anadolu Ajansı",
-        "source": "Anadolu Ajansı",
-        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPbnJoVVM5Smd2RnJKWnM0QXM1SzhFRXF1bjF5R0dEZXU2dUN0c2txRjZxUjQ4bE1OSjdNOEgwNjdFRmRlMks2dmFBMEt4UEdxM0NLYTdTTXptSHpLZFY0RG1QbkN3RTNhWUNOQjZrVWJmZlVRclcyMFFDWTVCNWRoTVhQN2RlNlJGSVNWMzBFZE5EbTRYZ01jSUZVekxIcHo5LWNrZlZNTUlUNXlIV09zYmhoWi1oUjRoNmo1LWdn?oc=5",
-        "published_at": "2026-12-27T07:30:28+00:00",
+        "title": "Ukraine Strikes Russian Arms Plant Using Domestic Missile, Zelensky Says - The Moscow Times",
+        "source": "The Moscow Times",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQeC0wRkJ5TkN6Z0JnMUJDRy1GaDAzdTAyS19DMGVNeTJpVFYzSUw0V2YyV0Z6TTdPSTQ5dzFaZS1EX1lJMERkenNzUUtqOGk0NlBXMVdmcXVXUkdOTmhGTXZpaGg2eWtkdzBqY1dTVDFsVDZvY0VRLW01TkpYMjZlZ3ZZdVlmSTVJVGNwZEtEWTcwNE1Jc25jNmR2TzZTOEhpYUZBT1I0bDcwd21pcjZ4d1ZiNGxKcUFMVDUyeUtR?oc=5",
+        "published_at": "2026-12-27T15:26:12+00:00",
+        "area": "Russia / Ucraina",
+        "classification": "POSSIBILE_ESCALATION_DA_VERIFICARE",
+        "verification_status": "INDICE_RSS_DA_VERIFICARE"
+      },
+      {
+        "title": "Sailors killed and oil spills mount as Iran war engulfs Hormuz - Al Jazeera",
+        "source": "Al Jazeera",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQa2VaODFOR3VfNnl0SUtJRTRGRjNZakVwUEIwRGxyWm91MEtwT2dHNklqcnd2aFVBdFRBLXFGTmFnSXNGa2dEdGtGaFBLZEN4aU5wOXFmZVBZOXBBczlSTUwzRjdIc3hLRi1lNE5yd0M4RG1Ld1g3MHQ3X0xYcWNTLTRJeExuU0UxbndYckhhRFkwQXNaWldtY3F3alNIS2NuMGdwYTJsQzI4V3FVUzIxOFNGSVXSAboBQVVfeXFMUDNGdDBmWXJFZGdwNlp4S3ctQWJsNmdPdmt1N0kzemtlUldGRmN5eno3cmE3TTQ1b093S21wdVBsTlkwMHh4UTVQa1BDMGE3bENaR2tPUjhhZkJmck5LLWQxd25nVDg5ay1lLUlJLTUxV3BwWnl5RVBBcFowb1pQSkJPNldBVE41WjZhbFZfMkJWUGFEaWdEakxuM3JnaEhuQWYyNE9WNi1MckxQVVZJMUhOQ0RSbVlPSDhB?oc=5",
+        "published_at": "2026-12-27T15:25:10+00:00",
         "area": "Medio Oriente / energia",
+        "classification": "POSSIBILE_ESCALATION_DA_VERIFICARE",
+        "verification_status": "INDICE_RSS_DA_VERIFICARE"
+      },
+      {
+        "title": "Why Russia wouldn’t extend the Christmas ceasefire - The Spectator",
+        "source": "The Spectator",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOMDh3T2Vrb0ZwbHhhd1VkOFhuZjNiYXhCaDQwcHlMMm43LTctNzNRelVPU2VReXNhTUJpa0VFTjBETmdyUGViZWdUVW9IM05hV1hLdF9qT01kQTZYendMMWgyaTJ2ODZ3ZVQyajJsWk95eE0yNEo3eGZ2WXNuNnNkU1JaNmhZZHM?oc=5",
+        "published_at": "2026-12-27T15:20:56+00:00",
+        "area": "Russia / Ucraina",
         "classification": "CONTESTO_NON_CLASSIFICATO",
         "verification_status": "INDICE_RSS_DA_VERIFICARE"
       },
       {
-        "title": "Ukraine War, Day 1,767: Zelensky Warns of Russia's \"Massive Attack\" Before New Year's Ceasefire - EA WorldView",
-        "source": "EA WorldView",
-        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNbkNBMktwMXQyQTA5aXlsLXREMy00MExTN1dicHhZTnhtVTBramNzcjdadnZVZGNjdW84SGE3TVpMRnMwZGU2ZnFOcnZzMG5na1hwbng2MXFLRUVtdXl2WWZmUmpHdldJSUJ6clZpVktBNndIT3FDOXhlM1NoZU5qNW9WRk9NV3YwaXFqUk5CelJOdy1BOG1DZUFaVlhFc09HXzAtaU82YjAwYkRKWjJ3cHBR?oc=5",
-        "published_at": "2026-12-27T07:27:30+00:00",
+        "title": "Eleven killed in Saudi strike in Yemen, Houthi-run TV reports - Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxObGxjcDlMYnJsLTZya2ZhSjlfMTdiT3hpdUZudmdmR1JYclFDVmhual9sQklSN3lFQ2lLRW0ybm5QU3BTZ1ZMMUZoV2VCSWltWDBmNTBmcG9EUWtrNzRYQ0VLYTR1dDA5ZDJCekZWTVI4Tl9pQThHcTItZXlOUHVDRFlaRFl6Uld1WlJza24yNzA5Q0ZzLVoyalpBMnlpWUs1ckQ0QjhxdzlTanRB?oc=5",
+        "published_at": "2026-12-27T15:10:14+00:00",
+        "area": "Medio Oriente / energia",
+        "classification": "POSSIBILE_ESCALATION_DA_VERIFICARE",
+        "verification_status": "INDICE_RSS_DA_VERIFICARE"
+      },
+      {
+        "title": "Ukraine strikes Russia using only domestic missiles for first time, Zelenskiy says - Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNMVVYX0FNTTlGM3JBTGxqYk04c0xVVHFISG13N3NOa0MyVXNCOXBQV2FmMXpRNU8tOTBZRExVRTRFM21wUW9sRGFsVzBHd2ZibEgyXzVXSGJfRVNVUmViZDV1QlozMWZXNEpHNGlCYmVuNHpBZ3lXRDNsMVdwcEJoSU1GTC1iVzhsTkk0dGpLVFFvMUFtNUEzOGtRYWZMZzAwcnJFTEh1cmRmRUNDZTUybDk5N2tHc05ZVmVzSjRBSEd1UzhFR3dZZlk1b2hnbmFEQVFtZXV5VQ?oc=5",
+        "published_at": "2026-12-27T15:05:16+00:00",
         "area": "Russia / Ucraina",
         "classification": "POSSIBILE_ESCALATION_DA_VERIFICARE",
+        "verification_status": "INDICE_RSS_DA_VERIFICARE"
+      },
+      {
+        "title": "House passes bill to tighten AI export controls in aftermath of Nvidia hearings - WHEC.com",
+        "source": "WHEC.com",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQX1p5bGllbEZLUUNaeGVoYWtxU2UxWm9WaV9xbE4wMVNzMGNheWtQVGtCUDRvUGQ3R3VOa0xQSl83RnYzT0pWTDItS201d0pOOHd5dHBIRDhPSUFFdHY2bzlDZVk2b01aLXR6cmVSZlJOa19FbEhnNTZPTUJpaHdYaWdXT3VuU2liclgwZUYwbXQ0azRkSFhydHhqeGw2OThOZDZYUDZzN3gyNFVPblAyMTJpWQ?oc=5",
+        "published_at": "2026-12-27T15:04:28+00:00",
+        "area": "USA / Cina / Taiwan",
+        "classification": "CONTESTO_NON_CLASSIFICATO",
+        "verification_status": "INDICE_RSS_DA_VERIFICARE"
+      },
+      {
+        "title": "China completes US trade investigations - MedyaPress",
+        "source": "MedyaPress",
+        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9McnBiRzZDcTR6dERrQlBkNWtQSTc1bVZLLU1xTG9RZUdWTmphVi1CX1NUV0hMdTdPY3BBVHVOYzZKZFpabUJEak4xcWlCM0kwR0hzTzFDallWdU01Tjl4aWNzZV9LbFdaZzVibDNB?oc=5",
+        "published_at": "2026-12-27T14:53:31+00:00",
+        "area": "USA / Cina / Taiwan",
+        "classification": "CONTESTO_NON_CLASSIFICATO",
         "verification_status": "INDICE_RSS_DA_VERIFICARE"
       },
       {
         "title": "Houthi Missile Attack Kills Two People, Injures Dozens in Riyadh - Bloomberg.com",
         "source": "Bloomberg.com",
         "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOOVpkNEJtVHdCdzd4bFZmSWRKMG54blJWQXlCUFlrOGVZMjIwUjFna0ZDVjI2eTlLckRfQ0FGeDdxT3ZXeXZIVU9jWm1QQzNkLU8tUHpMamNyNURqc19JdlhabG1COERvR3QweXhhUmNYVFJXVjNWR1hVcUd3eTBZNkJNOVlNZWZva3hoWThka0FnYVJxWU81WVNaWUZIaVRqdHdoZFNkSWJxclQ3cFpxckl0cFQ?oc=5",
-        "published_at": "2026-12-27T07:09:00+00:00",
+        "published_at": "2026-12-27T14:50:03+00:00",
         "area": "Medio Oriente / energia",
         "classification": "POSSIBILE_ESCALATION_DA_VERIFICARE",
         "verification_status": "INDICE_RSS_DA_VERIFICARE"
       },
       {
-        "title": "Hezbollah's top military commander killed in Israeli air strike - BBC",
-        "source": "BBC",
-        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1MaXJsR2JiV01mZUJBUkUzQVJsVVd0eFdVWmFtRmNHbVJSbERJNkY5YXN5cUVJRFZaZW5kQnY5b0hYWk1zUXpKVWFnbDFpSTFEd2hRYWVqUTJRZUk?oc=5",
-        "published_at": "2026-12-27T06:48:17+00:00",
+        "title": "Taiwan Finds Suspected Chinese Underwater Drone on Penghu Shore, Alerts Military - The Defense Post",
+        "source": "The Defense Post",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQbHEtTnJwSzRJQzVxSF9oelRmSVhxUWljLUQ0ZWo2cVZLbmhqOWtoNkVXSVBuUzFKQVh4X0gyQWlITUJIaDVCRFlMWG5GNjFRVGtRZWxhTXlSME1wRVVvenlSMmpZdlRaS05yeEZDdkFTU1pUb0U1UEt6YlBIZ0VLcDlXSFdjc2duZl9mcHFCTm5SVDNyZ1NFdFdCSENyajFxeXFHQnRDa0d3eWJObWhRdGkycFVjSjhpeHc?oc=5",
+        "published_at": "2026-12-27T14:32:02+00:00",
+        "area": "USA / Cina / Taiwan",
+        "classification": "POSSIBILE_ESCALATION_DA_VERIFICARE",
+        "verification_status": "INDICE_RSS_DA_VERIFICARE"
+      },
+      {
+        "title": "Israel launches wave of strikes on eastern Lebanon, after killing Hezbollah military commander - Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQbVVkOEJIM1lSakhoWjBfUzhJVnh4UHVnVEZSRjlRc01DVlBCTTdPOTNIXzZuckJiQUxwMVk4WnpMUjhkYXJzbThsbGZQOXEwVTIxazktVnB3TFdNY29NVUtkX2haeUdtSjV5SmZEY18zZmRKVzJha2xUd1BtRVFyU2M2ZVZpeXUtVzFRZm1mQmdSMjZld2RFbHNDNWIyR3dNRWIxTm4tNE05ak5kN2VBcW0zTm5TcGh5TUZ2Y3phbUt4TXRfQ3c?oc=5",
+        "published_at": "2026-12-27T14:27:56+00:00",
         "area": "Medio Oriente / energia",
         "classification": "POSSIBILE_ESCALATION_DA_VERIFICARE",
         "verification_status": "INDICE_RSS_DA_VERIFICARE"
       },
       {
-        "title": "China threatens retaliation over US AI chip export bill - NewsNation",
-        "source": "NewsNation",
-        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNa1hNaDUwYzFCaWg5cXR1LXhEdGNmLWxWcnRJYWNZNUx2a2pKbUxnMFNsUVNEVFZSWFlaajVmLThmYXg4RUhnWm1xZmh2MkNpSmlyX0N4SThabURvbGRkTUlyajdNTEFsOXBfa004WjQwWEIyWUc1WGs4dXFkZlZUMkw1Qzl0SEd5LTRWeDdrM3ZqMnhRZG9UYTJkX01TTDjSAaQBQVVfeXFMUFRGdHJCSk5KdlJ4TC1rTXc3NVNleG9VamJ4MGhNanRMc1lMUjN6QklqdUtoS0Jqc25VNVpqZGNEN0NZdm1kY1Z4NlBBZDhlTHpmU1FPaGFWT2VDODdrXzMxcGtyeFhaVTlvRVFpVUFHdkVwVWJfMkxxbFRLd2xKQzdxWkY3LWo5T0d3a0UyX1dvb2l4eWNmdkt4TEpRMXZwNFJjbkE?oc=5",
-        "published_at": "2026-12-27T06:46:05+00:00",
+        "title": "Why Taiwan matters to America's national security as experts weigh threats from China - Fox News",
+        "source": "Fox News",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUnZZdUs2eDhycDFKMGdmaTd5U2p4Q2pUcGpMSE5PUzE2WC1GYUtwSk9qOGliX2Roak11VExmSVRrb0JDNGxTZ0tTcXZVUWhDQTkxRlJIOXNTbHk4NHNVQUVjX2hWMW5wQ1ExeDF3aXFRZG45U1R2akNRRTF6RHNmRDVhTW5xUDE3bU1KcmFJbmNETzZMNE5wMDh1UDJJXzQ4bEdYN1FkcGFBZVNp0gGyAUFVX3lxTE1EZlZ3a3NLNkxSc1F2c2J5aGthSkVZX3VfX0doT29MZHVtQTRab3UyNWJFYVVjM0VOTS1xM3IzQ1VySWVEN0ZJckhrUm16Rk16WE1ONXg3V1JnbXpkS3RIRG15SEVJd1RjclVKazc3WXZUU1I5bzZGZ1ROa3ZWZW9rRjZPUExRS1pUSnViOTRCakFHWF9MSXBGeVVJcXJMZHVZZ2hVbTg2d2pTbTMxNHNYWkE?oc=5",
+        "published_at": "2026-12-27T14:08:00+00:00",
         "area": "USA / Cina / Taiwan",
         "classification": "POSSIBILE_ESCALATION_DA_VERIFICARE",
         "verification_status": "INDICE_RSS_DA_VERIFICARE"
       },
       {
-        "title": "Targeted Israeli strike kills Hezbollah’s chief of staff near Beirut - Al Jazeera",
-        "source": "Al Jazeera",
-        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQVnJ6ZG1RUUhJMUxSU0RqZ2FHanFDV2ZlUGsycUNraUxKR3RvVk5VQWNlRVFiYTZxcl9MYnhuT1BUWV9PbTcyMFFibGtWajJkMDhFQm5tTmlLd2dLc25seUM5ZjFiQ3ExeXpsUVlwQ0FGc1Mwc0dCR1NMWmJJV1FSc0Npdkw2R0hNc29TeFo0cmpyaWpBdjNhRUpaenhkck5SMkRpckRhV0FDd0JodEtB0gG0AUFVX3lxTE9fRlRXaVNhLVJ5WW5wRXlMZDB1VjhMUFVaU0ZKQ04tNHhVY1BBQWtxbnY0ODJLbHo4dFZzZnhONmF2Mlc5MHUwY3EzVTFfSTdfdDJ5MUx2dWtKX1VBLU1LYnp2dTdvdEpXZkdPTVdITTlibVhzaHl3QkdQY2d5RUhsRGpWMXBoTUE2NUI3R045Y1d0dzhad29oZGRkYWRtcGtQYUxkd2hQeUZSaWZ6Y1UwUWctTg?oc=5",
-        "published_at": "2026-12-27T06:32:49+00:00",
+        "title": "Israeli military says it will strike Hezbollah in Bekaa after killing group's commander - Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTVZPdlpqOEhIWTVOcWEtaGw1SmxFSlBjeEtHZFctNUdETGdiVkJMaF9HTWlnMnBPeGNyNWhkWXhBeTVjNFJkdmZXY1hOQ0kxZEdidEJlaGZmWTV2NHlyRjBqWEY5RTAxT3ViNkdyWXA3TEw1M1kyZWprM0pGRnBhTlU3S09RbWpDalVBZW8zR0FKY0sxUC1waU5pOUlPNHg2OV95RUoxNHpUSEFWbHc?oc=5",
+        "published_at": "2026-12-27T12:59:24+00:00",
         "area": "Medio Oriente / energia",
-        "classification": "POSSIBILE_ESCALATION_DA_VERIFICARE",
-        "verification_status": "INDICE_RSS_DA_VERIFICARE"
-      },
-      {
-        "title": "Israel targets senior Hezbollah commander in strike on Beirut suburb - The Washington Post",
-        "source": "The Washington Post",
-        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdHhMZFFEUWdBWlowdTNudGZuLUVnUFVsVG56X0Y0T0M1TlFoUnR3UEVSbVVjV1B1MXFIX2VwclZjbUNleU80MmRIeXhnNTQ3aTMzc1otRXJaTVUyRzkwX2ViSUhUU0w0OHNvT0hSQ0JudHY2N2JnaXNxUXFRMmptSnZLQU9yMW1OaUkwd2RfVzVuWkFieUhwQlJ5UE0yYVRLNmxiVFhGYXFwaVJOdFRBeg?oc=5",
-        "published_at": "2026-12-27T06:24:46+00:00",
-        "area": "Medio Oriente / energia",
-        "classification": "POSSIBILE_ESCALATION_DA_VERIFICARE",
-        "verification_status": "INDICE_RSS_DA_VERIFICARE"
-      },
-      {
-        "title": "Nvidia Chips to China: Timeline of What Trump Administration Officials Knew, and When They Knew It - Just Security",
-        "source": "Just Security",
-        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOMXhkb1RhY0dCWUV0c2VzWTlfcXE1NEtnRXMtSDRLcmsyLUtoTjZDN3Rla0c5NHNrU3BvRUU4ZmhPeVFjamxCbnlZdmlfWnhYRjNaZ1BuRDJiME8wWFZYXzlKUHM1cElpNW1Bdy1WSkdaNGx1Zk1xcnlBSzZJbDhqeXlNaw?oc=5",
-        "published_at": "2026-12-27T05:58:48+00:00",
-        "area": "USA / Cina / Taiwan",
-        "classification": "CONTESTO_NON_CLASSIFICATO",
-        "verification_status": "INDICE_RSS_DA_VERIFICARE"
-      },
-      {
-        "title": "How China’s navy is teaming manned patrol planes with drones to hunt submarines - South China Morning Post",
-        "source": "South China Morning Post",
-        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOZk9oa2ROVmJxa1p6aktwRDR3R3h1SS1lWWVLSXk0VS1nNUpfWFBoOG9lNHBQOU1pNlBOMWpqVGpiSFdNVzBGU0N5NWJ2b2ttSG4wWnhrMk1DTW55Z25xeUVwNUVBVDg5YjV6OUc4QnozS2FKbVhnZnpXbWRSdTljMTBmbVU4REJyNnNGZGxpbDZSZ3hadTJHSEFJZ0dacVczcHA3WGItWXZnTFV5VUc0RC1NSWVkSHZ6WUFwOEJZQ0RhUdIBwgFBVV95cUxNbWowdTRQb0ZHekZNN3BZYXM0enJtQWZPUnM4a2hXOFZ2YjB0UUxaSlFMd1pWWHFibEZuTThIMXpiSURKRW9PejlnRkd1c0Q0a0s3MXhvem4ydlR3Unh1NmtoVW9Xd19GZXhJU1lHdVI5VEFyOHhaOTl3WDJOZUJzbHA2WHBfT1ZrMzl1MXQwbXQ4ZlZMSDJJTDlsUDdjMGhXeF9KMWpUV21PRHJBcDNqUFpDNXJ6NzlzX0hITGlZdjBoQQ?oc=5",
-        "published_at": "2026-12-27T04:00:07+00:00",
-        "area": "USA / Cina / Taiwan",
-        "classification": "POSSIBILE_ESCALATION_DA_VERIFICARE",
-        "verification_status": "INDICE_RSS_DA_VERIFICARE"
-      },
-      {
-        "title": "Commentary: China's trade built on mutual benefits, not zero-sum games - People's Daily Online",
-        "source": "People's Daily Online",
-        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9kX3RYNkZIVXBJMEFtYmtlYWtyMS1CZk5JQTdaTExaaHc3NVFLNFdNU3ljc3NnSWUxcFQ5S0ZLaDh0Sy1nWXhVdjlSRTlnTlBEZktUUTVfVTdvT3VpcnYzZDBwc1U?oc=5",
-        "published_at": "2026-12-27T02:18:00+00:00",
-        "area": "USA / Cina / Taiwan",
-        "classification": "CONTESTO_NON_CLASSIFICATO",
-        "verification_status": "INDICE_RSS_DA_VERIFICARE"
-      },
-      {
-        "title": "Deadly Russian strikes hit Kyiv hours after Christmas ceasefire ends - KATV",
-        "source": "KATV",
-        "url": "https://news.google.com/rss/articles/CBMi6gJBVV95cUxOOWFDeW55T3AzcG52dEtJY0p2R3YzN2lNUHphdDVZb1RBVDYweTdVc01FY0E4UWJFdmpPaUJDX0RiOFZaTzBDd28ybmpUR0F0WWRKQkdTRlgzZ1ZGWnkycVlJWWdYLWFXcUVTd1hjNzBXellqdlBteTF6TllUTGZsZGtaSWlBNmZ0b1NzWld2ZGdzc2pNeVlKZXF0RXBzd3ZLbW90VGtCNm5JMkJ3LUpBVTktWnc3ZDVkdTBzNXZHV2h1ZmVodk8yUU9VWm5GbEk2WGFLY3F5cVJLcWlNZzhQWGJOUjlBRjlTNnRRM3YwRFU3UERMRXRTLVZsSmdqZlJBeVZaY0dLbGE3UUlpeXlVaXEwWUdnaWRZTWVhUzdBSkFYNHZSTEEwWW1xakVMa3BBeEhmd24za25CZXlwWHBGQUNSWElLTEctVUtrUlR5MHZ0em93WmVOMWhSNzRscmZmQTdheW5kZFQ3UQ?oc=5",
-        "published_at": "2026-12-27T02:14:12+00:00",
-        "area": "Russia / Ucraina",
-        "classification": "POSSIBILE_ESCALATION_DA_VERIFICARE",
-        "verification_status": "INDICE_RSS_DA_VERIFICARE"
-      },
-      {
-        "title": "Russian strikes pummel Ukraine as Christmas ceasefire expires - NBC News",
-        "source": "NBC News",
-        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPTWVkdjZmNEJXQ25QUVd6N21idGV2MmI1SjlzTlhnWGdIOWNNUV9sNi13c1ozR2pDUGQ1a0Q0MUlURTdOUXFDTUtzOFIxYl9Sd25EWTM1RHNwaW5zWGx6MzlVU29UNmJ1aDdOcm4xVnFSeW5VbnBRdGs1ZDFjTGlicHo1Z2RveUo3cEZUU3hmWTZ3bm56cXIyUVZzSTlGc08xRlA0WmRoald2c2FVeTlBMmNKY3J6cVhE?oc=5",
-        "published_at": "2026-12-26T23:46:34+00:00",
-        "area": "Russia / Ucraina",
         "classification": "POSSIBILE_ESCALATION_DA_VERIFICARE",
         "verification_status": "INDICE_RSS_DA_VERIFICARE"
       }
     ],
     "corporate": [
       {
-        "title": "Nvidia’s $115.8B Quarter Meets Export-Control Scrutiny - shattered.io",
-        "source": "shattered.io",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNRktjZjZrSjlPR0xmZ3R0Y3ZsYy1UYUt3RG5xbWxHYU11ZndCRjhVQlZlMFY0QkdDVE83aFNaRDc2NHBUcmxMMTZBNDlvVVZjZnIyVDBVcXBDU1VQWGxObW5jcHFPemxPUVVpZFpmR05JLUdCay12WHpDVWZlS3JVc3lQaW5NbDlDWENoSnNkSU5iaFkz?oc=5",
-        "published_at": "2026-12-27T08:22:51+00:00",
+        "title": "China's DeepSeek, Moonshoot AI adopt Huawei chips to cut Nvidia reliance - Nikkei Asia",
+        "source": "Nikkei Asia",
+        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOOC1oUlhCUmI5TVlMbTFNZWNqSTF0aHVsc3JYbmpqVm4zUUJSanBKbTczakNlMkNmckFGRTAzVldXUWNzNTlPTDQ5a0pwVU8wR0JhNDlIa0JZOV9HbXhSNkpaRTY3ZXJydUREc0NhZVdzVnZtUTl4bnozZ09YZjctU09kUEdHeG5PMVJYWl96aUdLTGgwekpkUkJiMjlRbEdOQzhoaGpmc0ZiRGMxTElzTnprMDFsbWt5S0FhbHhRZDZJWGJYcGt4Q2lJVXk2UDRuVUhuLXd3?oc=5",
+        "published_at": "2026-12-27T16:17:00+00:00",
         "area": "Titoli tech e AI",
         "classification": "NOTIZIA_SOCIETARIA_NON_VERIFICATA",
         "verification_status": "INDICE_RSS_DA_VERIFICARE"
       },
       {
-        "title": "The Art of One Deal at a Time - Keen On America",
-        "source": "Keen On America",
-        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBTX1VVaGFYcDFJbjdHa29tMEV6VWszaFk1UlhlQkJPZWpwVmIwWGhBR0ZDRGlEQ2dtdGNRWGJZVEY5M0JVbW9hS1hrcXdJd2gxUTVnQkQyeE11Y09UYm9VS0hoRThiem9PbEU4?oc=5",
-        "published_at": "2026-12-27T07:56:27+00:00",
+        "title": "AI Coding Agents Spend “Very Different Machine Time” on Intel and AMD Chips, per SemiAnalysis. That’s Bad News for Intel - Yahoo Finance",
+        "source": "Yahoo Finance",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQcF9fdXNxem9TbzB3dVRMZFdQZGtOd3B1R0VhNGdsTXNxTTNZZW1LTk9iWFAwZmtMUnlyeTJoaER2alpWbDhWWVpFb2dnNXlvNEFEUEEzeFRjSmJ0Z3hGVl8tSWVoTVlIQzN6c0piTGw4Sm9TV0R2dEpDY3RRbjlTaGhnSk5iaHNWM1pDOWtDLUJoTjZyMGs0?oc=5",
+        "published_at": "2026-12-27T15:06:37+00:00",
         "area": "Titoli tech e AI",
         "classification": "NOTIZIA_SOCIETARIA_NON_VERIFICATA",
         "verification_status": "INDICE_RSS_DA_VERIFICARE"
       },
       {
-        "title": "China threatens retaliation over US AI chip export bill - NewsNation",
-        "source": "NewsNation",
-        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNa1hNaDUwYzFCaWg5cXR1LXhEdGNmLWxWcnRJYWNZNUx2a2pKbUxnMFNsUVNEVFZSWFlaajVmLThmYXg4RUhnWm1xZmh2MkNpSmlyX0N4SThabURvbGRkTUlyajdNTEFsOXBfa004WjQwWEIyWUc1WGs4dXFkZlZUMkw1Qzl0SEd5LTRWeDdrM3ZqMnhRZG9UYTJkX01TTDjSAaQBQVVfeXFMUFRGdHJCSk5KdlJ4TC1rTXc3NVNleG9VamJ4MGhNanRMc1lMUjN6QklqdUtoS0Jqc25VNVpqZGNEN0NZdm1kY1Z4NlBBZDhlTHpmU1FPaGFWT2VDODdrXzMxcGtyeFhaVTlvRVFpVUFHdkVwVWJfMkxxbFRLd2xKQzdxWkY3LWo5T0d3a0UyX1dvb2l4eWNmdkt4TEpRMXZwNFJjbkE?oc=5",
-        "published_at": "2026-12-27T06:46:05+00:00",
+        "title": "House passes bill to tighten AI export controls in aftermath of Nvidia hearings - WHEC.com",
+        "source": "WHEC.com",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQX1p5bGllbEZLUUNaeGVoYWtxU2UxWm9WaV9xbE4wMVNzMGNheWtQVGtCUDRvUGQ3R3VOa0xQSl83RnYzT0pWTDItS201d0pOOHd5dHBIRDhPSUFFdHY2bzlDZVk2b01aLXR6cmVSZlJOa19FbEhnNTZPTUJpaHdYaWdXT3VuU2liclgwZUYwbXQ0azRkSFhydHhqeGw2OThOZDZYUDZzN3gyNFVPblAyMTJpWQ?oc=5",
+        "published_at": "2026-12-27T15:04:28+00:00",
         "area": "Titoli tech e AI",
         "classification": "NOTIZIA_SOCIETARIA_NON_VERIFICATA",
         "verification_status": "INDICE_RSS_DA_VERIFICARE"
       },
       {
-        "title": "Nvidia Chips to China: Timeline of What Trump Administration Officials Knew, and When They Knew It - Just Security",
-        "source": "Just Security",
-        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOMXhkb1RhY0dCWUV0c2VzWTlfcXE1NEtnRXMtSDRLcmsyLUtoTjZDN3Rla0c5NHNrU3BvRUU4ZmhPeVFjamxCbnlZdmlfWnhYRjNaZ1BuRDJiME8wWFZYXzlKUHM1cElpNW1Bdy1WSkdaNGx1Zk1xcnlBSzZJbDhqeXlNaw?oc=5",
-        "published_at": "2026-12-27T05:58:48+00:00",
+        "title": "Is GRAIL (GRAL) Undervalued Following FDA Approval For Galleri? - Simply Wall St",
+        "source": "Simply Wall St",
+        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOWjlyMlJVUDVOUHZhbVViT01Ib2hkM1h6WHVpd0EzcDZ5b0g5V2k1ZVB2UWdxYk1MTUVzMnctalFHbmx1NXBUN2o3bFhTdWJXYWF0ckloUkdLVTFmejBOakF3YUpsRDhHcjh4NHhFUGg0M1ljZ2xkTWdHSlUtbF9ab2dPZHNrZEFxVWhucFlJU1U4S3hhZ0V1Q3lBNDN1cVd3UHcwbTg4ZkVfbXY1bFVBdFBaRlgyNVBna043c0RVaS12OTdMcjV1c0VIdUVUZHlmU2ZoZ1Rn0gHbAUFVX3lxTE8xSS0ySDZkcWh5bld1NVA5Yl9URXRZdWNpLXFhVm9mVE9SQWYtSUx3X083YjZhYlo3SGJCRzhEZXRibkdDTTdaUDlocjlhVnBQbEthZk40bkN6aEdfeEZjSzlLSDl4NllHcUt2TWc1QWw4VzhNdE53V2xoTENVaDdwM3Jrc2F2dkpXeHV6Z0pmam84LUk3eTd0ZndoOW96aUxLTVNMbkw3eXdDVnh4WTQyNy1BWDJUVWhNejBkUmlrS0dUYllaZ3VrS185eUJRYWxKRFQ1S25QUy1FQQ?oc=5",
+        "published_at": "2026-12-27T14:08:03+00:00",
+        "area": "Farmaceutica e settori",
+        "classification": "NOTIZIA_SOCIETARIA_NON_VERIFICATA",
+        "verification_status": "INDICE_RSS_DA_VERIFICARE"
+      },
+      {
+        "title": "Nvidia plans to become a frontier model company, will rent out AI hardware and monitor chips for decades — Jensen Huang eyes massive recurring revenue while rivaling top customers - Tom's Hardware",
+        "source": "Tom's Hardware",
+        "url": "https://news.google.com/rss/articles/CBMi4AJBVV95cUxNUGp2R0tST1BlOXg3YWQzVkc2b3JSY2JKQ3ZPaXY5ZEhXMDFEZjIyRllDWWVmVGtFTWtuVUpuQzB0c3l2cGJ6bHZBQkRoUnRRS29XT3lDLTJ5enc1MnJ1LUl4YlZMNVczbjI5Y0dRUml2MnBSNHZNalN3cEN6SGtBUmpydk1lWWR3N18tWHlYZmxlbEp6TkpCRHA1Nm83OVVsbklieHo5cm1GTDdEaF9fZG91eXVMdlNlcWdvTlVndGk5QVhESXdLeURaY3R2NFU3MUR4akMzazc0ak5LSUJYV0tPTEFfeHhaREdadTZaV04tUmlweDFsaWpDUHNfMEZ3N0F3U0xxenJsZDRsU1piSHh5RXR3MXRnRWtoR1lSMkpKUzZqYjdraG9mbXEwSTNqOU9MNmM5UElseTBTVHN1X2NnX2V4dE9idElpSktfU2xuRXFQdURpbjh0VTQ4T3g5?oc=5",
+        "published_at": "2026-12-27T14:00:00+00:00",
         "area": "Titoli tech e AI",
         "classification": "NOTIZIA_SOCIETARIA_NON_VERIFICATA",
         "verification_status": "INDICE_RSS_DA_VERIFICARE"
       },
       {
-        "title": "SpaceX on Track for $250B in Nvidia Chips in 2027: NYT - The Defiant",
-        "source": "The Defiant",
-        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQUHY2alJ5djZmem01bkt0eU44d1Q2TVg5dGZrcXVwYVQwdjMyRDJBcHBhUW5fNTRzeFhFVEd3YTByLWRpWnk4QmRIdjJlNHNyLXVJYXZWRkJkRWhrVEJKRmtpX2ozNFNwYWJWUHRPVm9SbGxXSHk3aGFaZEdOd2RyT0FwYzVQZHc5NVpKMTNyYw?oc=5",
-        "published_at": "2026-12-27T01:49:10+00:00",
+        "title": "Nvidia subpoenaed by Justice Department in alleged AI chip smuggling probe: Sources - ABC News - Breaking News, Latest News and Videos",
+        "source": "ABC News - Breaking News, Latest News and Videos",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPc1p3Y2Q3UUxyN0Z6MmpHUmdwMzFpaG5GZ0N1T2F1QURzOWlKSVJEQkN5NjI2WlNaaEhGcWw4SVFSZXN0VmVNUDY1ZGtGTklaOEZwemtvcE1Dd3VGZnd4SG9Bc2FwaGgxeTctUWlmQW0tME0wYjhaaFQtdWQ3dnRLOWVaUVZDRW5IMDdORUM1NHdMZmtjUnNqTmMxZlJkblZUcjBQRWM3a3R3VXlzLWRnQTA1SVkzX2xV0gG-AUFVX3lxTE5yN3hWa0NmR2pLLW55U1BKZThiUHN3Wjk5Y3hMMHdkT1VscExCUjNJYUZ3VVB5Mmtnc3VWc0FZelcySWp5MEZpSFpfejRlT0U2bGJJOE5qODQ2SThCX2djdXcteExSLWcwYU5SYmJzZHVwTl90UHZLZXlkRmthQjhGMUx5ZGotYjJUOUpyaEZHc1AwN3FfeGRuZkhTTllvTHdQakJabGNscm01VDZkb296R1RwM0dydzdINnZwQ0E?oc=5",
+        "published_at": "2026-12-27T13:06:10+00:00",
         "area": "Titoli tech e AI",
+        "classification": "NOTIZIA_SOCIETARIA_NON_VERIFICATA",
+        "verification_status": "INDICE_RSS_DA_VERIFICARE"
+      },
+      {
+        "title": "New data in late-stage trial highlights success for Otsuka’s ALS drug - Drug Discovery News",
+        "source": "Drug Discovery News",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRFlpSWJPLXFwU09OOFpwOV9IdEJLZm1MRzFabzRJYjJuLXVTOHExLWVwcXlOVGNzOVIySFFNX0lfWUU2c3lTeThvN0YxLUF1ZGhIQlBNNlNCbWdDMFdrMWdhOGpuRTFJY0ZEaXlhWm44R2hETDNub09jcWQ2VWhZQ3VEczlDRm5tQTBwMGRNT3BaTkhXd3FNQW9tbVV2RW9vR202aWFTU295anNuUVE?oc=5",
+        "published_at": "2026-12-27T11:54:03+00:00",
+        "area": "Farmaceutica e settori",
         "classification": "NOTIZIA_SOCIETARIA_NON_VERIFICATA",
         "verification_status": "INDICE_RSS_DA_VERIFICARE"
       },
@@ -281,24 +305,6 @@
         "source": "TIKR.com",
         "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOWWpqWTJENkxQMXhCT1k4Sy1MTWhvQkptaVhSal8xd2lVcXRUeXdqSDZLZU0tbWVnSldSUlhpZnc1M21WNC1SV2NpVTNOQ2d3M3d6bFEyQmxaU3ZpQ3RKVjVKY3FJMzVXazM3UXh2SUxXSDJnTTJLZ2R4WkszbmZiY3MtQzV6bGlka0xYanZEb0pGMWlKck5pb2ZpZHM5bWg3eTh1WmlCMjBCQldt?oc=5",
         "published_at": "2026-12-26T17:47:20+00:00",
-        "area": "Farmaceutica e settori",
-        "classification": "NOTIZIA_SOCIETARIA_NON_VERIFICATA",
-        "verification_status": "INDICE_RSS_DA_VERIFICARE"
-      },
-      {
-        "title": "Pfizer forecasts 2027 revenue and earnings belo... - Pluang",
-        "source": "Pluang",
-        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPc1JaNmR0RllkVDdpMmRtQndWRTBCbFZLQ0V6VE5YOEMwYWNKVVd5NzFHdWR5Zm5NaTdTY1NHRVFrcEhNUndGc3o2Tm9vakMxUVotV2pQTmEybUhWdUFpTEVydWlnVU1yM3gyZlk5RG85SWN0UUxjZGVlWHhqUVFFdE1qYmhreXM?oc=5",
-        "published_at": "2026-12-26T16:35:31+00:00",
-        "area": "Farmaceutica e settori",
-        "classification": "NOTIZIA_SOCIETARIA_NON_VERIFICATA",
-        "verification_status": "INDICE_RSS_DA_VERIFICARE"
-      },
-      {
-        "title": "Psychedelics are nearing FDA approval, but strict limits could remain - Louisville Public Media",
-        "source": "Louisville Public Media",
-        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPdklZaXVnVWZtSDBPdUs0OXdnTC1xR0p3bkpTa2xYQ1RqcE5Ob0haNUQyZURfXzlDYl83ZFdXSFFMZ05XWmpLTThJSXFYY2RMS1Njc2Rneks1VXpaRU8xVXlOc2VyV0ZLRDRDUmUyZWtLSm92Tjk0Q1ZaVUN2Q2c1LVg3SmJKb1JfTzZtMlYxcEpyUnVRS0dCaS1rcnhJelFmSWdfVXM5cw?oc=5",
-        "published_at": "2026-12-26T13:00:00+00:00",
         "area": "Farmaceutica e settori",
         "classification": "NOTIZIA_SOCIETARIA_NON_VERIFICATA",
         "verification_status": "INDICE_RSS_DA_VERIFICARE"
