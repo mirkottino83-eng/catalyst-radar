@@ -1,51 +1,154 @@
 {
-  "generated_at": "2026-12-29T08:51:15.563318+00:00",
+  "generated_at": "2026-12-29T16:49:41.143419+00:00",
   "status": "ok",
   "monitoring_enabled": true,
   "macro": {
-    "treasury_10y": 5.0360002517700195,
-    "treasury_10y_change_bp": 0.8000373840331565,
-    "wti": 80.62999725341797,
-    "wti_change_pct": 0.9262709593478968,
-    "brent": 88.5,
-    "brent_change_pct": -1.8302845235174448,
-    "nasdaq_level": 25090.630859375,
-    "nasdaq_change_pct": -0.38320941334405445,
-    "sox_level": 9825.07421875,
-    "sox_change_pct": 0.8398041592897698,
-    "vix": 15.529999732971191,
-    "vix_change_pct": 0.6480844187790824,
-    "dollar_index": 106.36900329589844,
-    "macro_score": 49.7,
-    "tech_bias": "neutral",
-    "summary": "Tech bias neutral. Nasdaq -0.38%, SOX +0.84%, US10Y 5.04, WTI +0.93%. Geopolitica: Iran says no talks with US unless sanctions lifted, naval blockade ended - Reuters",
+    "treasury_10y": 5.056000232696533,
+    "treasury_10y_change_bp": 2.0000457763672124,
+    "wti": 79.55999755859375,
+    "wti_change_pct": -0.4130702635822603,
+    "brent": 87.83999633789062,
+    "brent_change_pct": -2.562401718124385,
+    "nasdaq_level": 25031.048828125,
+    "nasdaq_change_pct": -0.23746725056033036,
+    "sox_level": 9700.0,
+    "sox_change_pct": -1.2729711698946211,
+    "vix": 15.649999618530273,
+    "vix_change_pct": 1.4257894297040163,
+    "dollar_index": 106.6449966430664,
+    "macro_score": 33.1,
+    "tech_bias": "negative",
+    "summary": "Tech bias negative. Nasdaq -0.24%, SOX -1.27%, US10Y 5.06, WTI -0.41%.",
     "quote_times": {
-      "treasury_10y": "2026-12-28T19:55:00+00:00",
-      "wti": "2026-12-29T08:40:00+00:00",
-      "brent": "2026-12-29T08:40:00+00:00",
-      "nasdaq": "2026-12-28T21:00:00+00:00",
-      "sox": "2026-12-28T21:00:00+00:00",
-      "vix": "2026-12-29T08:35:00+00:00"
+      "treasury_10y": "2026-12-29T16:30:00+00:00",
+      "wti": "2026-12-29T16:35:00+00:00",
+      "brent": "2026-12-29T16:35:00+00:00",
+      "nasdaq": "2026-12-29T16:45:00+00:00",
+      "sox": "2026-12-29T16:45:00+00:00",
+      "vix": "2026-12-29T16:30:00+00:00"
     },
-    "geopolitical_risk_score": 39,
-    "geopolitical_risk_status": "INDEXED_INDICATIVE",
-    "geopolitical_headlines": [
-      {
-        "title": "Iran says no talks with US unless sanctions lifted, naval blockade ended - Reuters",
-        "source": "Reuters",
-        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQV2NoR0FWcDU3VlM0RDZZTllLRmNYWHJpTnhzWTdOMXF0VlVhWS1IU2JXYXlFUm1kNU0zSnd5aTZ6VlFfTk9WUHBBZkdIeU05OE9GNFdncnY0ME1XTFVaVlRsWlFrYnlQYnZsbkVjMGZmdXFnUnhnWnlybmcwZmFKNjBJUmlXQWRoWE5uSVQ2WTIwOWpZV0h5T0tBTnd4QnBPUFQ5LVhKUmdRN1FXRmUzLTNobUJrc3FmcUROY1VDVkpjODQ?oc=5"
-      },
-      {
-        "title": "Trump says U.S. has 'total control' of Hormuz as Iran questions Washington's commitment to talks - CNBC",
-        "source": "CNBC",
-        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBiRHg3ck1ibkg1UDRRTzc2bmZDc2Q4ZU9XUXRfVkNhSUZXUEgzemZLcnkwVk9fNUhxNFFaYUttU2FBbFFuc19xMm1aam1uR2lseWxkNnRmcmZwcU94RjBDY2tWUjVQN1FyZXfSAW9BVV95cUxOcWpMSTI5cmZKUWVpQ3p5a0h5M0dUZ3ZaVnRPMnBtaERlSE5GRmNyaUZtMWZfWXRFNkRWOW02aEI3dDYxRnNEelk0ckR2N0Y3eEJsQi1aMkJMclNhc0NHaGVHSjZibnJDbnRPeEUwM2s?oc=5"
-      }
-    ]
+    "geopolitical_risk_score": null,
+    "geopolitical_risk_status": "UNKNOWN_NO_RECENT_VERIFIED_HEADLINES",
+    "geopolitical_headlines": []
   },
-  "catalysts": [],
-  "movers": [],
+  "catalysts": [
+    {
+      "id": "16bf616850c0",
+      "ticker": "E",
+      "company": "Eni",
+      "category": "Energy",
+      "priority": "normal",
+      "satispay_status": "check",
+      "headline": "Eni Completes Acquisition of Prax Service Stations in Europe - Rigzone",
+      "reason": "Possibile evento ma indicizzato da Google News. La data e quella della pubblicazione: verificare fonte primaria e data dell'evento prima di considerarlo un catalyst nuovo.",
+      "source": "Rigzone",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQnVVQ25DVGlDV1kwZmJYOTgwWU5NSG1VSWlrT3Rla01DMWNmMHd6OGh3Q0tocjdsODB1SXJSN25fZnhoZDVlb3h3anFGZDJSbnFheV9nN1pONGlaOTAzMXVOSnBFT0NNa0dVTkNOOVZUZzRTYjZxMmFPWDRKMmdJUDZQcXBIZVdKRi1zNkduZkRsYTVKT0kyRld3Qi1CcEVkS1NkNk5heDlrZkNjTkhJRTl2d2ZtcU54?oc=5",
+      "published_at": "2026-12-29T12:04:00+00:00",
+      "age_label": "4 h fa",
+      "catalyst_type": "ma",
+      "current_change_pct": 1.48,
+      "short_term_change_pct": -0.06,
+      "relative_volume": 1.21,
+      "volume_metric": "1h vs previous NY trading session same clock window",
+      "quote_at": "2026-12-29T16:45:00+00:00",
+      "quote_status": "RECENT_UNOFFICIAL",
+      "quote_age_minutes": 4.6,
+      "early_signal": false,
+      "signal_status": "NEWS_TO_VERIFY",
+      "estimated_impact_pct": 3.8,
+      "confidence_score": 68.0,
+      "source_verified": false,
+      "verification_status": "RSS_INDICIZZATO_DA_VERIFICARE",
+      "headline_published_at": "2026-12-29T12:04:00+00:00",
+      "event_occurred_at": null,
+      "tradingview_symbol": "E",
+      "risk_flags": "Notizia RSS da verificare alla fonte originale.",
+      "factors": {
+        "source_quality": 68,
+        "catalyst_strength": 90,
+        "freshness": 62,
+        "volume": 52,
+        "momentum": 49,
+        "macro": 50,
+        "extension_penalty": 0,
+        "stale_quote_penalty": 0
+      }
+    }
+  ],
+  "movers": [
+    {
+      "ticker": "APP",
+      "company": "AppLovin",
+      "category": "Software / Adtech",
+      "priority": "normal",
+      "satispay_status": "check",
+      "current_change_pct": -0.55,
+      "short_term_change_pct": 0.29,
+      "relative_volume": 1.97,
+      "quote_at": "2026-12-29T16:45:00+00:00",
+      "early_move": true,
+      "status": "ANOMALY_NOT_A_CATALYST",
+      "tradingview_symbol": "APP"
+    },
+    {
+      "ticker": "MRNA",
+      "company": "Moderna",
+      "category": "Biotech",
+      "priority": "critical",
+      "satispay_status": "check",
+      "current_change_pct": 7.19,
+      "short_term_change_pct": 2.48,
+      "relative_volume": 1.77,
+      "quote_at": "2026-12-29T16:45:00+00:00",
+      "early_move": false,
+      "status": "ANOMALY_NOT_A_CATALYST",
+      "tradingview_symbol": "MRNA"
+    },
+    {
+      "ticker": "NET",
+      "company": "Cloudflare",
+      "category": "Cloud / Cybersecurity",
+      "priority": "normal",
+      "satispay_status": "check",
+      "current_change_pct": 1.89,
+      "short_term_change_pct": 0.4,
+      "relative_volume": 1.86,
+      "quote_at": "2026-12-29T16:45:00+00:00",
+      "early_move": false,
+      "status": "ANOMALY_NOT_A_CATALYST",
+      "tradingview_symbol": "NET"
+    },
+    {
+      "ticker": "CRWD",
+      "company": "CrowdStrike",
+      "category": "Cybersecurity",
+      "priority": "normal",
+      "satispay_status": "unavailable",
+      "current_change_pct": 2.2,
+      "short_term_change_pct": 0.38,
+      "relative_volume": 1.84,
+      "quote_at": "2026-12-29T16:45:00+00:00",
+      "early_move": false,
+      "status": "ANOMALY_NOT_A_CATALYST",
+      "tradingview_symbol": "CRWD"
+    },
+    {
+      "ticker": "CRDO",
+      "company": "Credo Technology",
+      "category": "Semiconductors / AI",
+      "priority": "normal",
+      "satispay_status": "check",
+      "current_change_pct": -3.27,
+      "short_term_change_pct": 0.07,
+      "relative_volume": 1.53,
+      "quote_at": "2026-12-29T16:45:00+00:00",
+      "early_move": false,
+      "status": "ANOMALY_NOT_A_CATALYST",
+      "tradingview_symbol": "CRDO"
+    }
+  ],
   "news_watch": {
-    "updated_at": "2026-12-29T08:51:05.906211+00:00",
+    "updated_at": "2026-12-29T16:49:28.548363+00:00",
     "open_market_required": false,
     "window_hours": 48,
     "status": "OK",
@@ -55,28 +158,28 @@
         "status": "OK",
         "fetched": 16,
         "recent": 16,
-        "accepted": 11
+        "accepted": 12
       },
       {
         "area": "Russia / Ucraina",
         "status": "OK",
         "fetched": 16,
         "recent": 16,
-        "accepted": 15
+        "accepted": 16
       },
       {
         "area": "USA / Cina / Taiwan",
         "status": "OK",
         "fetched": 16,
         "recent": 16,
-        "accepted": 15
+        "accepted": 16
       },
       {
         "area": "Titoli tech e AI",
         "status": "OK",
         "fetched": 16,
         "recent": 16,
-        "accepted": 12
+        "accepted": 6
       },
       {
         "area": "Farmaceutica e settori",
@@ -88,228 +191,228 @@
     ],
     "geopolitics": [
       {
-        "title": "Russia's Vladimir Putin acknowledges missile crossed into Finland in rare admission, blames \"technical malfunction\" - CBS News",
-        "source": "CBS News",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNbnNab2VKeERvcmlfWDdXZzgySjYtVmRzbXZVU2kzenpPd2FYZjdoQ1hfNlVPREtoczBxM2NYYnB5b3BIMVVkSWNkU2c4bVNXb1hYZ0NZM2dUR1ZGR1VFc1daNHpZRC1RWENLS1l4V2NtQWpWLVpaSm91SFY2SGxoQ3hVUS13Z3ZZb3c?oc=5",
-        "published_at": "2026-12-29T08:19:35+00:00",
-        "area": "Russia / Ucraina",
-        "classification": "POSSIBILE_ESCALATION_DA_VERIFICARE",
-        "verification_status": "INDICE_RSS_DA_VERIFICARE"
-      },
-      {
-        "title": "Trump Signs Farm Bill and U.S. and China Extend Trade Truce - AG INFORMATION NETWORK OF THE WEST",
-        "source": "AG INFORMATION NETWORK OF THE WEST",
-        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNTE5ORWdFWnFLb2RTVFJUN0VWdF9qa0dzcEMyNFcxejhOVW9sNUFIb0NCbzhJbm0yWVRFSnFkOU84M01uNUhTRkU2RkZoeXVrNVFZZ1NTdkNkTnI4NTZVM0xPb1VhZERObGpEX21FMzVlX0xkMnFZRWtWcDB3SkU1MUc5dGlhUVNodUQybmRyQ0pCTFhWYldTTkVVV1dUbGtORVdwWHhFWUxSZGNIWGtOMUhrY1lXR1BwbXc?oc=5",
-        "published_at": "2026-12-29T08:02:18+00:00",
+        "title": "China’s Trade Surplus Hit Record $1.18 Trillion in 2025, 52 Times 2001 - ClashReport",
+        "source": "ClashReport",
+        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOVXk2WnlDbFBBcklFZnpZZ1hvRjJxSmFUUklOeW1NZEJIbFJrbHNXU3dmMU8tZkJFNFdSUkptU3c1dXB0QXpWcVJjZmRPNC1sM1NMTU0tZm90NTB1SHoyZm1lY1ZZdmVtUEg5a29aeUJGdHhrTGVrcEdBcUNTakoxa2dnNmZSa19lc1NFLXpnQVczdG5lRXQ4NVdoQ0ZybjNJQ0Z4VE1oREN6REdTX1NJaG42aFJlbDQwS3VFX1BaZkFRZlFqeFE?oc=5",
+        "published_at": "2026-12-29T16:26:00+00:00",
         "area": "USA / Cina / Taiwan",
         "classification": "CONTESTO_NON_CLASSIFICATO",
         "verification_status": "INDICE_RSS_DA_VERIFICARE"
       },
       {
-        "title": "Iran says US attack on Cuba aims to conceal its ‘strategic failures’ against Tehran - Anadolu Ajansı",
-        "source": "Anadolu Ajansı",
-        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPNXNONkM3VHpJV2tVandBVEVHOWdtZW9HOFI4aTg2czIzYUxwajdKV0k0TjJUdDhJaGc4elg0clFtNFM0MXM3OWZ4YlJ0eHBGMHN0WkEyN3NKWXY5aXJpVnFpTUxWcWdVUXNTOXNZc2c5b0NFZmtGUkJDYUpNQ1lob2RRZjR6dnVLZ3pZLUFnUXlIZmUxSWxVZG5JQm9DRkdUd1JkU0ZRaUNZd3NJaXdwV3V0Tjc5LUU5MzNhTms2aw?oc=5",
-        "published_at": "2026-12-29T08:02:01+00:00",
-        "area": "Medio Oriente / energia",
-        "classification": "POSSIBILE_ESCALATION_DA_VERIFICARE",
-        "verification_status": "INDICE_RSS_DA_VERIFICARE"
-      },
-      {
-        "title": "Would China defend Cuba after the US strike? Beijing condemns it but pledges no military help - Nacionale",
-        "source": "Nacionale",
-        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVlVhbEFlOTh1Z2pCWWJBd0gyalluY3p2allYTWVMRnppWXJmcFpnSEVyMWswakw2cDh6aDVfM1dNZTM5MmJ5QllhUFZxeG1NNDJBbUFQQi1xZndVTTd1Z1RaWThWUm1UdTRGTnhEUlJyeXZFTzluemhkbUNsRm9Ndk9DV0xfSzN5NjhaaTA4X0RSQl9yM2JKdHIybGhJWmNDaUhITV85b3AxMGVh?oc=5",
-        "published_at": "2026-12-29T07:55:20+00:00",
-        "area": "USA / Cina / Taiwan",
-        "classification": "POSSIBILE_ESCALATION_DA_VERIFICARE",
-        "verification_status": "INDICE_RSS_DA_VERIFICARE"
-      },
-      {
-        "title": "Drone washes ashore on Türkiye's Black Sea coast - Türkiye Today",
-        "source": "Türkiye Today",
-        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNMlJwQmd6SXFQbnQtQ0t1YncwRkdCeGRIS2xvTVY4NlVrbE83R2RQZFJRM1MzQVdvcXIwaFA3dDllWERodjRid1FfQVBYNFQzM1FiUXZFZnI2bUI4Uk9jTkxTd005VGVyekNYLVNCdHpKb01VLWc3enN1QW1NT1hjS0hzY0hTcGZDSmVuemc2U0NDV0JGd0E?oc=5",
-        "published_at": "2026-12-29T07:24:49+00:00",
-        "area": "Russia / Ucraina",
-        "classification": "POSSIBILE_ESCALATION_DA_VERIFICARE",
-        "verification_status": "INDICE_RSS_DA_VERIFICARE"
-      },
-      {
-        "title": "Iran Rejects U.S. Direct Talks Offer Unless Sanctions and Naval Blockade End - Haaretz",
-        "source": "Haaretz",
-        "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQU0tjTVBuWXdxTGE4eGxyaGcwWEQ3MjFDaXRGSG5pWEtiWk85YzMzZ2EyaVJoN1ZGZDl1djRVUHpfcmRkVlUtVlRkSVFnQnc5NTh1U2JBVWpUS3N5dEVCUDllaEJNSFhFNUpqZDdrNVFZU1UtT2FBbnBuUTQ0eWZ1WUgtOHJ2OUIweFdWUlBjZTItbVBFRGdqeXZoTXBZTHplOG1JdmRpQmpCeGt3NzRTdzEySDJsVzRLaVFvRkQ0QXljT2NkaUVaOE03V2VPQ2pnNG9ZdFhZeEpEOWpicXdNUkxOZFVyS1FqeXhIbEJsREtocnAtOFAwWW5pRkdYekUxblVBMS16bngtSWZt?oc=5",
-        "published_at": "2026-12-29T07:13:00+00:00",
-        "area": "Medio Oriente / energia",
-        "classification": "POSSIBILE_ESCALATION_DA_VERIFICARE",
-        "verification_status": "INDICE_RSS_DA_VERIFICARE"
-      },
-      {
-        "title": "How exposed are China’s trade, energy and mineral ties in Cuba after US strikes? - South China Morning Post",
-        "source": "South China Morning Post",
-        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQYzFJQk9UTmRURkpxVDRESjN2dFRMTXNXbGx6UjQycjJYd0N6UGZRWGZiT0Rhdi1LcWx0UFBvRTM4b0g0ZENpZVFrYm1WWUVacE1wYWVydVpocmlvR3JrYmNzX1Rhd3o5MjJ2TGJldXZFcm8zeW9YLXRUcmlCclZ5ZTdJNnZFbEp0Z0xsWU1ndU8ycnJBVnN1WGFlLTNSeFdvaTdVQWpwNDBXeTZCX05udURHb0RleXR3Y0t6S3VjclpzamVtN21HYlJxNGtLeFXSAc8BQVVfeXFMTmJQSEdpa1dCb3ZNeHpHX0J2UjhYbF9qblhzRXB4UmxmQS0xby1xWllPZ0RCVE1qMV91OFg0MHIyTTRXZTUzUllrZ215blQ0SnFxMFdWTXphQmdvNWt0WlhOQmhzdHJhaERaOVRLcmpZMzlNOFZOMktTRWFjV2FiRW9jSS1wRXN4b2ZRWjdpWlZ3eXNBR2FSYk5SZWRBckdIT3MzYTM0NFNGLXNlSWEyUl84QUZjbFlsX1VfTGt6d0c2ZmVrb2NUdV9YWHFwX2ln?oc=5",
-        "published_at": "2026-12-29T07:00:10+00:00",
-        "area": "USA / Cina / Taiwan",
-        "classification": "POSSIBILE_ESCALATION_DA_VERIFICARE",
-        "verification_status": "INDICE_RSS_DA_VERIFICARE"
-      },
-      {
-        "title": "Ukraine War, Day 1,769: Putin — Our Missile Entered Finland’s Airspace - EA WorldView",
-        "source": "EA WorldView",
-        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQV19kU2pzR3M2RXB5eUtaeG9qblhTZGtlZFBPdEplU3ZDbm1lU2N1MnA5VW96eGEzemI0UUNZQng0cTgySEVGY3VCcTJYMXRVdUNYUkZVUkFsNUVCSlNwbnYyaEoxZUFwZ09JWlZwREZFMVgtT29YdnZmcjNmZGRQOGxzRTRVYkZzRWxLZDhSWGQ?oc=5",
-        "published_at": "2026-12-29T06:51:39+00:00",
-        "area": "Russia / Ucraina",
-        "classification": "POSSIBILE_ESCALATION_DA_VERIFICARE",
-        "verification_status": "INDICE_RSS_DA_VERIFICARE"
-      },
-      {
-        "title": "China’s Wang slams US attack on Cuba but hails ‘historic’ year in US ties - Al Jazeera",
+        "title": "Finland boosts air defences after shooting down Russian missile - Al Jazeera",
         "source": "Al Jazeera",
-        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUHJGYXppQ1JXU2kydlZGcWNxdDl4VTZ6eVlHcll0YUpmSFQ0ZjdkeEFUODFzWS0wclZWMjhqSmphMXk2cnZhSFlKZFFUQVR1SWhYb2NkSV9aQVhVRGM4cU9wMVNTemRoSXdwdnZPSWFnLV9QT1VBNVZXTFZ3ZFFjUXJKcVZIMUFSRmE4WHlHd3V5UjFLcjZCY0ZQQVBUV2JWMngtQmhMbkEyX3ZqZ05XRVR30gG3AUFVX3lxTFBBM1VLQXNJdkpRT0lJQTE1UGZCWjFCUHlOV1pPcmRxWHh4QWxubmdBZ3NTWEdYTDBDQmY1TmNlYTJPSWlUb1h0aEJiaEdKanQxbmFJa0Vad3U5ZjFxam9nUTdTcDVTd0MxSE44N28xTk53d2U0YnhHcnV4ejZna2ZlQmRvQU1kRHVSN1JlUVZYNkFjcjBOSWVSeFRpLVFxNkt3TGhnLUFwV1I0T3EyeVB6bGNQaEFnWQ?oc=5",
-        "published_at": "2026-12-29T06:38:46+00:00",
-        "area": "USA / Cina / Taiwan",
-        "classification": "POSSIBILE_ESCALATION_DA_VERIFICARE",
-        "verification_status": "INDICE_RSS_DA_VERIFICARE"
-      },
-      {
-        "title": "Oil Prices Rise as Fresh Tanker Attacks Rock the Strait of Hormuz - Crude Oil Prices Today | OilPrice.com",
-        "source": "Crude Oil Prices Today | OilPrice.com",
-        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPM19iT2Q5akVsd0JTaHZYYVB4dEFSejJiQnNUcEdPZE9mMlBra1lIWlVsOTR6T3NCNHhsUzJESklFVEkyX2hJaU9MajFRM3BiVDVQYWJLMV9LeEtHSW1XQUk0X0M2RWM1NFNoeFRiaEp0cWxyUzI5RGZ1LWNYY2phSUxhSWt6SnpKT00tNE9YUFBlN0Q2QWFWbGxobXNrVjR6T2FpSHZYcHNjS2x6V05DQnMzVVA2QTA1T1ROc1l30gHDAUFVX3lxTFA1WUhkZ1k5b0g4WjlhVGgxX2hqYi1iMEJKc0RvcWxqRDEybmtxb3RjaGVHN3ByaGIxSU9sQTBXWDI2UXFITXBFZy1FSDVkR2FMbUpULURaanFzZGc4Y2tqRUFrcHVTc1RHOExJOGNWR0FTVFBNSzhJREhDeVFjNV9NcjJqNENfNHBjR1pLYmd0Nk1KbERqLTFYSmZ1b1RmWVJNaTBsNDFyc1BHY09aa1dYaHNha2lyVjNob2lyUzJYN2RDZw?oc=5",
-        "published_at": "2026-12-29T06:30:00+00:00",
-        "area": "Medio Oriente / energia",
-        "classification": "POSSIBILE_ESCALATION_DA_VERIFICARE",
-        "verification_status": "INDICE_RSS_DA_VERIFICARE"
-      },
-      {
-        "title": "Iran says no talks with US unless sanctions lifted, naval blockade ended - Red Lake Nation News",
-        "source": "Red Lake Nation News",
-        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPMDJ0LW1najFPRy11Q3dabGhrN1NoWDlMdzF4Z2t1WGQwbGlHT1RLekdHcGJpYlhHRlpNbXZMbExYemVFLUZBTE9rWmdvNlpwSlZGLUpSTTRBSnB1a2NtRXJUUHlJMk41VERHNjF2NEMyR2d5QWQ2ZzRWTU9aX0N6US1SQkdQX2xEeWZxVE5SeDY0cEM3ZXRfUlo5dXVub0lpY1lLRm1PWTdnTWotaUJwSFlQWVdHREFPTUIzeWpTSmJXNkR1UHhTR0o0S21FcTNiODVjQkRB?oc=5",
-        "published_at": "2026-12-29T05:53:26+00:00",
-        "area": "Medio Oriente / energia",
-        "classification": "POSSIBILE_ESCALATION_DA_VERIFICARE",
-        "verification_status": "INDICE_RSS_DA_VERIFICARE"
-      },
-      {
-        "title": "Russia's Putin admits Finland missile incursion, blames technical fault - Reuters",
-        "source": "Reuters",
-        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNc09QNjA0eG9LaGZTbVUyRkhtZ3NIMF9UZ090Ny1MS2xPTnY5ZUNJVFc1RGplM19DU0NQS2hRbjNZREZuWThxUmhBeWdxSU5IOE9JZGh1QnNyN0ZkeGhuVzRxQlpRdjhFRGM2MzViOFJ6Ny1UMzVEMnFDc01TbzBiR054UTZ1cy1xR2F0cElYY1RoYjVpRHVLMFpPWEFmWHlIVjFUVHdWelNqa3lXZFhMdkFjOEVBOXdoNlg5ZEN6LUU2MC0tS3Zfbw?oc=5",
-        "published_at": "2026-12-29T05:19:52+00:00",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPWkhha05OMUVobzlTZW9xelF0VThnRk0yd0pnam5XazJPaEo1SHF6QlhIWnhFb29PdFlESWFxNkpjN2c3bmktYW5ZcXhlSmdwX1hSVTdxXzlDdGh0RVh5UGR0UF9uelZXNTVKSVE5MF80UXNNTkRnck8zVExRV2hUVjl0XzZKeUtYQ0hqekN5OXhjSmduRHhFeXAxTnhlbmhVX29ROTFKNXLSAa4BQVVfeXFMT3pTbFpZbGpxZkF2cDVDLXlOTXhFS0hzZEVKYVlERUJqaGllR1lha2RRWnlqMk83dUV6Z085RUlMUFppdF9qN3NRQ01RRG9ZUWNpOUhNR0dvRUU0TDE3NFpfbGJqQmlrSVdmOTZScTBYTG5qX0VPMktNTnNKalEwQWZzTEdlOGhtRXl2VU1rckwtYnoxYkU5ZDdEVDB3VWJVa1VKaGIyVFhMNS1ta2pR?oc=5",
+        "published_at": "2026-12-29T16:03:54+00:00",
         "area": "Russia / Ucraina",
         "classification": "POSSIBILE_ESCALATION_DA_VERIFICARE",
         "verification_status": "INDICE_RSS_DA_VERIFICARE"
       },
       {
-        "title": "China has a trade advantage — but not because of subsidies - Financial Times",
-        "source": "Financial Times",
-        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQeGd4Q1NoYVBNWUJEQ05GeFJrU1dsVTJWQXZDN3dHelA2NWJ3U2RGV0R3RG8xb1ZOUjZKYV9ibDhOTDljb2xvS3VfaUFkX2JmVl9oc3B6SHZmZGhPX2dRVi1oVExMVXZ3elVXNGVJZTJHYmpkM1B3bXdwa1NQSHQwcjdGNDc?oc=5",
-        "published_at": "2026-12-29T05:01:55+00:00",
+        "title": "Russia and Ukraine will swap more POWs as Kyiv warns of a major missile strike before ceasefire - AP News",
+        "source": "AP News",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPQ1FDRmQ1X3ljeS1GOE5faTVfNHNyTmpMSkRreHB0Z1pUcURGSnBEdjdpaE9QT3BxeHJJWUJpZHVWd2JQUl9IRDRkTmJlV25RT1R0OERzN1FRaWNQS3g2aWlOZ0tRUC1xamt5R01uc3ZVOFRaSmNyd2h2RjZYd1hJVVFmNDdhdUNnSDFMRTFNSW1IWXprZnN3cw?oc=5",
+        "published_at": "2026-12-29T15:53:00+00:00",
+        "area": "Russia / Ucraina",
+        "classification": "POSSIBILE_ESCALATION_DA_VERIFICARE",
+        "verification_status": "INDICE_RSS_DA_VERIFICARE"
+      },
+      {
+        "title": "Russia Has Stopped Building Drone Launch Sites in Crimea, Ukrainian Commander Says - UNITED24 Media",
+        "source": "UNITED24 Media",
+        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOVG4zRG54ZXdOWWVNb1ZSZF91LUl6U3RoM3pQZm50WXV5dk5xTEdGajlfVnZvY3UyS3VJS05nb0l0bmFPbTRKcDlaejEwNk53WnIzcW5RYVlWYUhGNmVPSmZLZlhDWGxhZkhsU0laZlp4cThkVjlwdFdEYzhoblhtd2tZSmt6MjVRNnphRVZZcWdXb01qaHFvWjNwRWRSdThhb2JVQ0k4TUV1a0Q5R0xYT3RwWmF0bHhXaTVVMTBfTXdRSTdlZ2dR?oc=5",
+        "published_at": "2026-12-29T15:37:51+00:00",
+        "area": "Russia / Ucraina",
+        "classification": "POSSIBILE_ESCALATION_DA_VERIFICARE",
+        "verification_status": "INDICE_RSS_DA_VERIFICARE"
+      },
+      {
+        "title": "U.S., China faces another trade hiccup - Brownfield Ag News",
+        "source": "Brownfield Ag News",
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5DTGU2M3pzcDhfRzloQk9Yb3paZHNhN1Itd3A4TGVKSVhqSjlpUnVzQWVudkZ3S1F5NVVncTdkUHBkRW9TRXhZbEh6cUhGWWVpTmhWeUNNb09Oa2JZeERJVXhpTUJBZUpubEs0blVWRENkRWdpLS1hcm9YRQ?oc=5",
+        "published_at": "2026-12-29T15:26:54+00:00",
         "area": "USA / Cina / Taiwan",
         "classification": "CONTESTO_NON_CLASSIFICATO",
         "verification_status": "INDICE_RSS_DA_VERIFICARE"
       },
       {
-        "title": "Iran says no talks with US unless sanctions lifted, naval blockade ended - Reuters",
-        "source": "Reuters",
-        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQV2NoR0FWcDU3VlM0RDZZTllLRmNYWHJpTnhzWTdOMXF0VlVhWS1IU2JXYXlFUm1kNU0zSnd5aTZ6VlFfTk9WUHBBZkdIeU05OE9GNFdncnY0ME1XTFVaVlRsWlFrYnlQYnZsbkVjMGZmdXFnUnhnWnlybmcwZmFKNjBJUmlXQWRoWE5uSVQ2WTIwOWpZV0h5T0tBTnd4QnBPUFQ5LVhKUmdRN1FXRmUzLTNobUJrc3FmcUROY1VDVkpjODQ?oc=5",
-        "published_at": "2026-12-29T04:28:28+00:00",
+        "title": "Russia Launches More Deadly Strikes on Ukraine as Putin Acknowledges Missile Strayed Over Finland - Democracy Now!",
+        "source": "Democracy Now!",
+        "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOdGF3a0E0N3kwMERWSGVhbFgyNzI3VlRWTTFiNF9EOTZONzZ5OWswcmtCVUdvXzBBNFhxTDR5THI4YXFRUDJHbXFPbHl0dUJXZkNqazh3UDhXNG5NT181Y3JrY1plVUdTdW1fOVZYaUZuRkU3U3hEX0JfNWptdW4xR2hqcWFQWnZNM1VJcHE2RHhrOWxFdm85V0Zra0dzNGt3WThSdUVxOHUzMjMxSktIN3JwRG40MHNlUThnQ3FyMWVMaDJieDAxY2dlcTcwNXBSSkE0NVBXOER1cTA2NEtjVQ?oc=5",
+        "published_at": "2026-12-29T15:24:35+00:00",
+        "area": "Russia / Ucraina",
+        "classification": "POSSIBILE_ESCALATION_DA_VERIFICARE",
+        "verification_status": "INDICE_RSS_DA_VERIFICARE"
+      },
+      {
+        "title": "Antisemitic Conspiracy Theories Blame Jews and Israel for US Strike on Cuba - Combat Antisemitism Movement",
+        "source": "Combat Antisemitism Movement",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPTnJJdFBtNTVXVnVfLXVLMnc5VmxwY0xGMk10NUc1UlQ1UjR6WGNUd2sxbjRyRkpHT0tYbTVGRmJfSjV5WmJQSmw1VzNHQlYya044RWxOTzdyMy02aFE4NUxJSjNsN0RlNjFPT3Bib0Q4WWtDd0tNZ0FOTV9kWGxGUWZadU4wbmFLS2sxZWZPRUdDTFZmX0RVanJjVDRtbm1ZV2p3NlplYUVybUJtYjR2TWF6a3VCV1U?oc=5",
+        "published_at": "2026-12-29T15:20:18+00:00",
         "area": "Medio Oriente / energia",
         "classification": "POSSIBILE_ESCALATION_DA_VERIFICARE",
         "verification_status": "INDICE_RSS_DA_VERIFICARE"
       },
       {
-        "title": "Zelensky says Ukraine's strike on a Russian factory used four homegrown missile types - Latin Times",
-        "source": "Latin Times",
-        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxONGQ1ck9QZS13YUZBajVfT1Y3STNnbTNoakkwZ1FzM29GWDZ2MGhxNGc5QWdhUmVwaXhhaDRDVEJPLVFmM2lfWlF4MEYzc01KQkltak5wUjZCaFFRR3BCY202dWJEbHNLUks5dHhicTBjVzlpMGZJRnhZbWo3dlZpWmx6V1Rhd2VL?oc=5",
-        "published_at": "2026-12-29T02:36:53+00:00",
+        "title": "Ukraine’s Drone Campaign Cut Traffic on Russia’s Supply Route to Crimea by 89%, Madyar Reveals - UNITED24 Media",
+        "source": "UNITED24 Media",
+        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPUWFrWk1vNmRJb2RVQm5qblBPanRCOVBVVTVQekZicElJS3Vsby04RGhRMDFrOVN2WXQ1M3NVeGlrWTdJNzNBRU9Fci10NDVjU2xWcWprVkhKZ09iR1hPLTZFb1NXTy10b1ZULTJoTDZTUmdqNi11Mzg5MkJOWHo0ODV2SnFyV1NLZUlSVEFhX0doekJqelBPSlpRNm1zbzVna1RFdDFMbnl1aUpTY3RkN0ZiSU5XOHpwQzBEWWVfRFJMMlY1VWxOQkE4T2hvclVMQThJ?oc=5",
+        "published_at": "2026-12-29T15:16:44+00:00",
         "area": "Russia / Ucraina",
+        "classification": "POSSIBILE_ESCALATION_DA_VERIFICARE",
+        "verification_status": "INDICE_RSS_DA_VERIFICARE"
+      },
+      {
+        "title": "China completes its U.S. trade barrier investigations - Transport Topics",
+        "source": "Transport Topics",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0zcFpwQUdfQzhJMFFadkt0QmFrUVRpczcxaW15WjBqVnkydG5tZHVVQU9WWXVsWk0yR0pVdUo2M01mUUM1b3NIQzQzRTJyWEJHV2JKVTU3M3RWR1pjb040YmRwekpxQmRyQVY2Qw?oc=5",
+        "published_at": "2026-12-29T15:05:21+00:00",
+        "area": "USA / Cina / Taiwan",
+        "classification": "CONTESTO_NON_CLASSIFICATO",
+        "verification_status": "INDICE_RSS_DA_VERIFICARE"
+      },
+      {
+        "title": "Oil Futures Little Changed As Market Weighs Iran, Cuba Events - WSJ",
+        "source": "WSJ",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdTdhTnRGSzhYLU5OMmtFMHVRWUl4cVhmMUpMbWtDRVh2WC1YbngycXZYUGpOMnpuVkZRZGdvYVVjYW5BTGZUVlpUUmdCUlJBck05ZFc5bXFta2lHWU84MU5maTZ5OS00UEpna25zVlFURGh1RmFtU0xrcGtLb1A0dGNKOWpjbWQ1ZU02NlNTYkg3XzNKNkd6NGdLRnJ2WXd6MTlvQ1VIMDg1ekE?oc=5",
+        "published_at": "2026-12-29T14:18:45+00:00",
+        "area": "Medio Oriente / energia",
+        "classification": "CONTESTO_NON_CLASSIFICATO",
+        "verification_status": "INDICE_RSS_DA_VERIFICARE"
+      },
+      {
+        "title": "Yemen's Houthis say Saudi airstrike kills 28 in Mocha - Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOV21raHNRM2VLTFpoX2h1MWhSc2FsdGRzc2lCMG5ra0JBM1lpMTk1Y3djNXBoVjNxeDVEVHVfeGg5bDR4elkyM29kamJMbHF5cVJIMUFOeVFYNC11aHE1S1gxcld6LXhJNjJ5cXd2UWwxY2U3ejJLb0xzNTdQelhjSlZreWpJS25WQ0M4Z1JaMjBoZXpsNUZZbURhUmdVeUd3MGV1dTd6WV9ZckpyWjZ1aThMQ1dNbGZqWWtibE9na3dXQmxheGtGcg?oc=5",
+        "published_at": "2026-12-29T13:53:54+00:00",
+        "area": "Medio Oriente / energia",
+        "classification": "POSSIBILE_ESCALATION_DA_VERIFICARE",
+        "verification_status": "INDICE_RSS_DA_VERIFICARE"
+      },
+      {
+        "title": "Trump snubs AI chip curbs, calls Taiwan part of China: What’s behind it? - Al Jazeera",
+        "source": "Al Jazeera",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNQk1WNDhVYXlNUjVLQTkySHlhLVhEaWRVTm1LM2lJNHVFaDlpOHhZSGVqYVZTQWpKaUwyTkV0SjJGajk3RGhqLTZfZDZwZHdOQ1VfdWlmampUS1lidkxqN19PQno1ODNxUnlma1hEb3hOQXlhN3M2S2dxc2syMHdQVHhmZUdrck95MWE2VlNiZkc5eVNvbHpmakY5MnZEemlTTjhtNnp3LWE1bmQwS1Uw0gG0AUFVX3lxTE9WS2pwejFsNm9fSkRiQ3FYajlaUDB1YnpjVGhOS0hkWWxtcVB0Q3hFemRfQ1NnNzluLVFkQW5qVXJ0LXBfSTBlWWVjNDczaEpTRVI3aVZRVk4tNWhiZTlzbDlzUEVpVkRWdjVnSEdKQ2tWTnhaT1ppWUI3eDRYRGNTN3N5dEIzWFVJT3dlM2U0b2NjX01obXlYN0kzTVUzb1ctMjduaDZHeHJya3cyb1loM0V2Qg?oc=5",
+        "published_at": "2026-12-29T13:51:47+00:00",
+        "area": "USA / Cina / Taiwan",
+        "classification": "CONTESTO_NON_CLASSIFICATO",
+        "verification_status": "INDICE_RSS_DA_VERIFICARE"
+      },
+      {
+        "title": "Tanker catches fire after projectile strike in Strait of Hormuz - Middle East Eye",
+        "source": "Middle East Eye",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNbTJfSkEwdnh1Z2VnQlJHZW9CMnJQakVIaVNjaEdwaWlKc1k4RlRzSW1Wa3FYcmZubnNnRzVlN05rOTRvekd4QktRUURhZmlFcTN0a3Z2LTFGZzVzMVpNRzVUUmF1S1Z1NVJfQ2JuRUxRQk9XM3pzOU1LdkdjYldmdjNuRDlFaFJ1NE9jQlJYYmlFYldQN091TWtNeFNOenpJZnVXX2c4N2k2ck9aT0k2ekthTlY?oc=5",
+        "published_at": "2026-12-29T13:36:00+00:00",
+        "area": "Medio Oriente / energia",
+        "classification": "POSSIBILE_ESCALATION_DA_VERIFICARE",
+        "verification_status": "INDICE_RSS_DA_VERIFICARE"
+      },
+      {
+        "title": "China renews consumer goods trade-in scheme but leaves out smartphones and petrol cars - Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPNm1kUm1PX2xmQVZFMEtySXM1U0xXczZsOFcyQWRyOEkyV0RwQVhrOVdERjJtbnB4ZG5BZ0ZWWGh1MW1ETVJTZkgyWGZjcUV6ZU1pRkFKSUJvTlFYbW85bE1qUjVmTENEZmdjMTliM0xZUnIwUk9WNlVPWVJ5c2ZGaWR0aUNzT2o5VEpXM1RKT2ljRVRCSUQxVF9KNGV0ekM5MEpOVWdKbVlNeWxOMWwtWXBxaWlSMFVoX3RDOUoyQnAtaGp1UHBGbURTZmpNbFh2WUFGdmZ3?oc=5",
+        "published_at": "2026-12-29T13:19:06+00:00",
+        "area": "USA / Cina / Taiwan",
+        "classification": "CONTESTO_NON_CLASSIFICATO",
+        "verification_status": "INDICE_RSS_DA_VERIFICARE"
+      },
+      {
+        "title": "Oil Prices Steady As Traders Weigh Attacks On Tankers In Strait of Hormuz - Yahoo Finance Singapore",
+        "source": "Yahoo Finance Singapore",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOWlpIbnVPd0QtRjJ1Vjh5azZuV2JSc0VmcVFmVTZhTFk4NDBoTkczbjJ6RFdEQll4MlFRd1dMbjFFNWQxbEEwQ2pkX0ZIZlZtM2JmZGZsYTVrbF9ibTJLZHBxWWhOQjI4SE56T0pjZkpuUUZYNXNkQmZlR3kwendpMUFDSlBjMUE?oc=5",
+        "published_at": "2026-12-29T12:51:58+00:00",
+        "area": "Medio Oriente / energia",
         "classification": "POSSIBILE_ESCALATION_DA_VERIFICARE",
         "verification_status": "INDICE_RSS_DA_VERIFICARE"
       }
     ],
     "corporate": [
       {
-        "title": "Korean biotech CellBion seeks trial amendment for prostate cancer candidate - 더파마뉴스",
-        "source": "더파마뉴스",
-        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE43d0tfaEhGV0JCVVNWMmNoanhyVW5rZTFFRE5tc3JpdThLdjR6ZGN2TngtNDNQalNNN0xaNkFTdEhqWFRXUlg0dnlZQUJzVHpvVFFlcHFDODBzS1NhU2xJSVF1NWFXNVFBMW9hdTlVTC1tNmhjVHc?oc=5",
-        "published_at": "2026-12-29T07:10:41+00:00",
+        "title": "Lotus Pharma's first oral oncology product receives US FDA approval under 505(b)(2) regulatory pathway - BioSpectrum Asia",
+        "source": "BioSpectrum Asia",
+        "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPcUYzaUJJMWNtaXdlTEZkMDhhd0syM0F5Q0o4REhOWXBOZ2Nuck1Nc2FyaC15MV8yaFNUUVJ5d1prRV9rYkJqeHdPcThFQ3NjSWFtZ2lsNjBYNzM1Rl9wYTIyR2JZdkY3WVgtZ1QwZ2F1a1Y0a2trZ3FyNmh6WldaUUxYVXRBOEc5WDRGVGtUTTN2eVM3SjA4WXY0YjJ6YldSWEpDeHdNeG1fbjRFTWpQbEpoZjBac2gwTTZDc2piOENfT2J3MmtGbE8wbEU5NGZiSlI0ajM3cFFTV1dKemxMNzN3?oc=5",
+        "published_at": "2026-12-29T16:46:18+00:00",
         "area": "Farmaceutica e settori",
         "classification": "NOTIZIA_SOCIETARIA_NON_VERIFICATA",
         "verification_status": "INDICE_RSS_DA_VERIFICARE"
       },
       {
-        "title": "Recall Bridge FDA Approval Sends Carotid-Stent Stock Up 23% - The Globe and Mail",
-        "source": "The Globe and Mail",
-        "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNalRYYl9oR0R4MkF4REJQdEF3eS16M3dpSnFBeU5nYzFINWpZZk5XWG1ockJyU05iTWpIMEFfRXZNMl91b0g2ZldvTWFRblhkeXVoUWVEZ241d05iSTRYN1hWLVg3UDBiYXdRek40cHNLZklRZEg5QnUwZTBodW5JektlRzUtNy11eDk1N1JZczZRWmxtQmJydk93SW9rY3g0VWxNSjVySTFHVkJqX0pMSGdCSzF0aU5WTERtaW8tRG15ME5MQ2pBV0hOR2NNWkhlUXZWNGd1Yk02eTAtSEtKTC0zYw?oc=5",
-        "published_at": "2026-12-29T06:33:45+00:00",
+        "title": "Evolus stock Buy rating reiterated by BTIG on FDA approval of Evolysse Sculpt - Investing.com UK",
+        "source": "Investing.com UK",
+        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNOWtmNHhOdjBYeThUeGhCR2JpamVQQV90MDJoZ1dnZC1aQmtNeE4tNFlGNTZNUDhiNEd0QWpucW51RlJnR0lYZWdHYTB6YzhRclJiT0ZlTmNOTm9hRVFSNmZTMTY1MElsUnZTUU1FN1hLdmxndjEzWDVidkJFVlM3NHVYRkJRcWhHRnhkWWNSX0JZV1M3UzZ4Nnl3UEhJc09ZazdOeTlaUjVYSmVBOVpDVXNlbzlpQkQyQXIzNUVnU1pubmg3VXBSOWM3aEV1and3Z0dKYw?oc=5",
+        "published_at": "2026-12-29T15:50:00+00:00",
         "area": "Farmaceutica e settori",
         "classification": "NOTIZIA_SOCIETARIA_NON_VERIFICATA",
         "verification_status": "INDICE_RSS_DA_VERIFICARE"
       },
       {
-        "title": "Singapore charges Megaspeed over alleged illegal transfers of Nvidia AI chips - KSHB 41 Kansas City",
-        "source": "KSHB 41 Kansas City",
-        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNTkE2U29GYmdsbS13ZXJjOTRWNkQ0dlE2MlMtOXNqaFhrdVNiWC1zYWtYR3JMQ2tGeFNCNHNxR0xnVk8tdXR3WDJ1LVhwZjBJcE82ZXpTWlVBcVJ2Z3VjcTg0VVBWckktaHo5QnNuSTBpR1VuUFRFMEloNm5SUlVtOENxaXE1WUgxek5pSHc1TFNBcmJkeVowSFBvUV92NU9NdWdRWUZLZUpVZmQ2WWtVSQ?oc=5",
-        "published_at": "2026-12-29T06:24:03+00:00",
+        "title": "Evolus Receives FDA Approval for Evolysse Sculpt Cheek Filler - grafa.com",
+        "source": "grafa.com",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPRlVtLTZ6TGVwN2kwT3VWdlB5ZzRRd2s5MFE3NTllSUtpRzZudjhoZmN6amJUM2Z3ajNaS0Z4WmVWM2hrQ1RZeEpKcXhEd2s4eHUtTENwdlBwMXNhUXR3WEVuZnlNenk2dDJfSUozLVpKb0FOVmR1SW1KUElPNEZBOUNURW9CRnNRLTItWUVHOUtHaG9PRDFJcTFn?oc=5",
+        "published_at": "2026-12-29T15:20:10+00:00",
+        "area": "Farmaceutica e settori",
+        "classification": "NOTIZIA_SOCIETARIA_NON_VERIFICATA",
+        "verification_status": "INDICE_RSS_DA_VERIFICARE"
+      },
+      {
+        "title": "Evolus wins FDA approval for Evolvsse Sculpt cheek filler - Investing.com",
+        "source": "Investing.com",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNXzZTemVLd3p0aExsTXhHaDdDa2k0VWkwX003dWRXRlZDODZINXJ6YVEwZlpweDZ5Wk5RRnVXOE5MUmdxYnI0YXkzLWVEZmc3bFNNalluWjUwVUZrYng2dDVrV1BRT25xU0QyWERLUG90cGtfUVZqcS1fTHNHeU5QWXBaNjBHejRNcXRMbDBZdGZUUjRwVGpYWVFvMTlSUmV4eDgxSk1FaGpMWnhRRXhNNm1vcVY?oc=5",
+        "published_at": "2026-12-29T15:16:47+00:00",
+        "area": "Farmaceutica e settori",
+        "classification": "NOTIZIA_SOCIETARIA_NON_VERIFICATA",
+        "verification_status": "INDICE_RSS_DA_VERIFICARE"
+      },
+      {
+        "title": "Evolus Announces FDA Approval of Evolysse® Sculpt Injectable Hyaluronic Acid Gel Product - Yahoo Finance",
+        "source": "Yahoo Finance",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOTlVEUVh2dkJRb0xfZFVEdUZQZ2lVQ01LNjYtWWJvaGI2bE0yOWhmTnJjOXpDODlBZ2JNd3NacFc3V3NmTWxSaXBYNkhmdVNob3U0WmFrTVQtNjJBZFZtOG1FbmdwWUxTak1pc3lKeTBlb1Y5QWQtZmVTLUM0VGtxRzNHbTBHUHc1Q1RuZC10WE9ha2pZUkJ6cFh5eEZGOGht?oc=5",
+        "published_at": "2026-12-29T15:00:00+00:00",
+        "area": "Farmaceutica e settori",
+        "classification": "NOTIZIA_SOCIETARIA_NON_VERIFICATA",
+        "verification_status": "INDICE_RSS_DA_VERIFICARE"
+      },
+      {
+        "title": "Micron Stock Hasn't Had an Up Day Since Earnings. Buy the Dip at 3.6 Times Forward Earnings? - 24/7 Wall St.",
+        "source": "24/7 Wall St.",
+        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQZlRNUVBDNzVtVHJFU056R05hTWYzOWlhYzdLcjRWSVp3ck5GNlBEanp6UkhHcU1jSTFtOVVUanR6RmZ5Q0pfc28ySFd4WGpjdmlIZ19KUVBSaVE0M2VneGFnV1FONXFXSE1XQnE5YlVxNl9EVkpoT2gzTTlxSGRSY1Q3V2kzaXpsQ2M3eEY2R2JXQTd5eXEybDVDbkJ3MTdpdWxzcExYRVRwaEZ2b05QcExjaUNZVUpuT1M1NFBybHVrOWRvYURPMFlRRnR4QQ?oc=5",
+        "published_at": "2026-12-29T13:37:00+00:00",
         "area": "Titoli tech e AI",
         "classification": "NOTIZIA_SOCIETARIA_NON_VERIFICATA",
         "verification_status": "INDICE_RSS_DA_VERIFICARE"
       },
       {
-        "title": "Michael Burry Says Nvidia Trouble Threatens AI Buildout - NVIDIA (NASDAQ:NVDA) - Benzinga",
-        "source": "Benzinga",
-        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxON0Jnc1AxZEo1Y214T0xUZHh1dlpUbXlMY3pISEZaUFlCZjZ4THFFbFhHNTZxZGtXMk5OYUgwVEh2RGVrM0ZBZ294UG90ZzV1ZUQ2SjZuVktneUZXak9nLTdTOG82c1I0cDZkOGlOM2NYTzZQMG8zTHpFb24tNnRrNWwtTWFCTlVCSHNIaUdRaFVMeGdPZ09BWDNLZm1FeFBkNU9YT3h4N1JTNnVWaFdjeDBhb3FwSFFlQW94VWdRRjZHaUxwa1E?oc=5",
-        "published_at": "2026-12-29T05:45:10+00:00",
+        "title": "Elon Musk says SpaceX pays 'same price as everyone else' for Nvidia chips - Yahoo Finance",
+        "source": "Yahoo Finance",
+        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPR3hkNG1kZHdIZHlrd3NXZEpnNm5HWVlSQXZzMjhDUHRXcThDZldDdXZYZUsxc0lHaTlYcUl3cTlBczJQZHlsN3RWUTRtVW5mdEpseGxMZEFZdjJOemszbmhhVExIOS1RZFNMQmdMU1JRSGhIb2ltWTIxVnFrczlLNEtJbXhEeDZIcXkwR3R1NHNRbFZMa2VlSVFleE9VZWhqeGdqSjIzOVVac0tlMXFTOTFaWjI0TXBrTGNoSHhWMWg4X3RlU09RUm9teGxoQXhq?oc=5",
+        "published_at": "2026-12-29T12:36:58+00:00",
         "area": "Titoli tech e AI",
         "classification": "NOTIZIA_SOCIETARIA_NON_VERIFICATA",
         "verification_status": "INDICE_RSS_DA_VERIFICARE"
       },
       {
-        "title": "Beth Kindig Sees Google Rivaling Nvidia In 2027 AI Chip Race — But Sees A Bigger Threat Putting Micron In Focus - TradingView",
-        "source": "TradingView",
-        "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNQjJCLWZRT1NUc0YtckFoX3JKTHlzMDhyZGx3Z19hTENiRzlPLTUtWDktNV85bEZ6ejFkazVPdVRRSkZWekdFYmdUZGw5T3BVYkRMeS15NWtHSXVVYVo1N25nR1h4THRiaVpXLURZWl9LM2dIZzk4dTFMWEVxXzJYdThUUE10NW1XMlNJS2VwWWd5Q1VsdU0wSmMybXVrbUhMb1Fvd3NEUGFoQk1DMi1Wa0lmcXY5aDVEeDItenQ0LWFxSko0dnk0WFk2RWVyOWUtYU53MXdJenpiakJ2dUxGMWliMmlQSkxEcWNqZXc5b1J5eFluZlh6UlI1YlF2bDg?oc=5",
-        "published_at": "2026-12-29T05:29:00+00:00",
+        "title": "Micron’s AI boom carries a costly warning for shoppers - TheStreet",
+        "source": "TheStreet",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNRlRrcVZfTlRNbEZaWC1LeF8tRzVMV2wwUV9UTlhhVHVuMmY0X2FIUkpVbTV0WTJaWUR1RmJTZHNPWlFONzNtazFMd0RaQTVLZXNOd2hrZGNuUDh1eFVFekVrQUNNaF9rTlI2eFNaWkk5UlVTRTlqU3pIaWlBdmpZQVNQTzdyU2ZWR2ZIb2VwM01FeDg?oc=5",
+        "published_at": "2026-12-29T11:03:00+00:00",
         "area": "Titoli tech e AI",
         "classification": "NOTIZIA_SOCIETARIA_NON_VERIFICATA",
         "verification_status": "INDICE_RSS_DA_VERIFICARE"
       },
       {
-        "title": "FDA Approval for GLEMWAY issued to NOVO - Quantisnow",
-        "source": "Quantisnow",
-        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNRWkxYS1sTWNUTFZfRm00TmoxeVkxbTNGbmNzVlUyZHhYTzdvZ2lZZUlGQmh3TmpabDZRb2E0UjJoeFFoTTQtb1JZQ3lWakFBemhNS1hIbW9WYU9jQmJEbm1LeXpKWVJKYy1YRnBJNGNxMzEtZ1JWUkxHRlpuWFY5QjZGR1I?oc=5",
-        "published_at": "2026-12-29T05:19:49+00:00",
-        "area": "Farmaceutica e settori",
-        "classification": "NOTIZIA_SOCIETARIA_NON_VERIFICATA",
-        "verification_status": "INDICE_RSS_DA_VERIFICARE"
-      },
-      {
-        "title": "Korean biotech Quratis joins African trial of QTP101-SV tuberculosis vaccine - 더파마뉴스",
-        "source": "더파마뉴스",
-        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPaHJVcTh3QVI0VFp1WTBpb1lEaEFONzloTFNPVHZ4aEFJOXYwbFE4LXVDN0NaZTV4UWJGWFM5NnpmanFxTERtUmN3bzBmUzEyWWQ2Q2J2SGZxRFJfRS1HQzF3U3BZVU56bjk2cUVpQTlRVmc1REpHaGxtRDR2TVRZR2ZGa094LUhYQnIwZ19YUUJVU0J4eVE?oc=5",
-        "published_at": "2026-12-29T02:14:30+00:00",
-        "area": "Farmaceutica e settori",
-        "classification": "NOTIZIA_SOCIETARIA_NON_VERIFICATA",
-        "verification_status": "INDICE_RSS_DA_VERIFICARE"
-      },
-      {
-        "title": "New hypertension drug gets US FDA approval: Can it help patients whose BP remains high despite multiple medicines? - The Indian Express",
-        "source": "The Indian Express",
-        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPM0R2YUpQUVYxSFhmNk4zOFNQRFctalVNV2Y3a2FHMmZuVUY1VTdRLWFvRzVqQWZrVkp6UlMwcW9uNFBfYmdhQWFoQ1o0djZXZjNpX1ptRjhSdWpKckJFWGFvUk1YalhESHBRdEJpaTdDWGwtSzJKSDB3Rmt0M3RaUmZpYnNUeFpNTUF0aGVCLWtQTmgxWjlMMGJTdEpGaU1GVGFnOVRRZDJweHZPRUE2dkUyazhpVUtvX2JB0gHCAUFVX3lxTE42TlIxTEVvcllqS0l6ZEFDSTNHLTlJM2J1UTJuQTg1N1FZRWxTb2pVdUpwazRqNHRoajI5STh1MDRZeG8tZDFhZzk1dUZ6cFJFakFlem1iQnZ2dmNZT3l5ZlBmMDV4Z04wdk1MaWNaNFdIZ1pZOHNQM1dyZy1XLXhuc3F4YjY2WWZWRzd3NWhneHZ2Sm1IdnNqNTFEOGM3YW83TDBvMUpndE9ZckF0OUtKUEdxbHhLeTdjenp4clEweS13?oc=5",
-        "published_at": "2026-12-29T02:08:19+00:00",
-        "area": "Farmaceutica e settori",
-        "classification": "NOTIZIA_SOCIETARIA_NON_VERIFICATA",
-        "verification_status": "INDICE_RSS_DA_VERIFICARE"
-      },
-      {
-        "title": "What to know about how new U.S. chip export controls may affect China and the world - PBS",
-        "source": "PBS",
-        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPb0xuWDFhZkRvV0pPMjVIdmhtcFhrU1JfSmw2TzhoLV82b0RtM3hDVUd4YTJjV3FwcHBxa2IxcUtxVUY4QS1kOVlaRURBNTA5SVNqajNZQV96S0NWNUI5dGhUcEdqOUdDR0F0M0ZyUnVBLTFTeklrTk40SUdYZ2lza3lpb01VSFBnUEpDNWNRREVaVmlXdlR0bmtTZDBNUTVLZWNWdmFUZDBfcGZSRTJMRmUzNGh4Z3Ew?oc=5",
-        "published_at": "2026-12-28T22:56:48+00:00",
+        "title": "Singapore Accuses Megaspeed Of Smuggling Nvidia Chips Into China - Forbes",
+        "source": "Forbes",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSTdMRVJ2dERSTkxMaHc3VlZwVnpZSkp5cFMycExvSzdNUGlkNmJraEJMMVgxRW80c1lrRDBjemZRZHRSZjBaUUc1X2VJZE41YlNoaHVTakNraHZ4bUxielRGTEQ4cW1xSEpDQ2R2RklJUkg4enN4TWhwdlpmay1JOGlFX0RyOHBSaTJjNmIyYnNWbWczZXVjZ3FwX3EyMUppdnZDdXZla05rQ1VyOGJPQllwb0dlUVRNbjdIcQ?oc=5",
+        "published_at": "2026-12-29T10:22:45+00:00",
         "area": "Titoli tech e AI",
         "classification": "NOTIZIA_SOCIETARIA_NON_VERIFICATA",
         "verification_status": "INDICE_RSS_DA_VERIFICARE"
       },
       {
-        "title": "Singapore Charges Megaspeed in Nvidia Chip Diversion Case - The New York Times",
-        "source": "The New York Times",
-        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNLV9RRmU5cTFFVHhzVDU5RkxFdmFWbEtCdHJZUkgzZUhXVldudHJaOVZHb3BWRjVHb2FWaHBEUVZHQnoxcGtOdmZ4Z21yY2FuT2xLQUpUekNlcEd0NkxITWEteVNJNWI4U250azlEX0tnM1NiX2g0cVZ2N05LRkM0M2VR?oc=5",
-        "published_at": "2026-12-28T19:03:14+00:00",
+        "title": "Micron Stock Is Down 39% Since June. Are Cheap Chinese Chips A Reason To Sell? - Trefis",
+        "source": "Trefis",
+        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPY3Z4NExrbndScXRteHpiazY3ZVdtZnFrYjk5NXd3NGRMTTlENzFnNjhUSkg3UDFVaGxzUjBtZGlHdnh0bHpQblF5ekNQNVBCcnhCZFI2Q0xDSnEzNmpDODFvY1AyOVYwUlA4b0lGaHIwMngtUlI1bjBoNklwM0p3aS1Jd3hsczY3bzF1NzRuY3hSOVdwVXhfUVJzSGM1TDVuVlVWMjZiQmRRRGFaQlBSbHAxWEk1U1oxbHJsRXlEM0ZCV1VPMVIyQzZwa3RaUG8?oc=5",
+        "published_at": "2026-12-29T09:02:32+00:00",
         "area": "Titoli tech e AI",
         "classification": "NOTIZIA_SOCIETARIA_NON_VERIFICATA",
         "verification_status": "INDICE_RSS_DA_VERIFICARE"
@@ -317,7 +420,7 @@
     ],
     "disclaimer": "RSS indicizzato, non notizia primaria verificata. Gli orari sono quelli degli articoli, non necessariamente dell'evento."
   },
-  "archive_count": 490,
+  "archive_count": 491,
   "background_schedule_minutes": 5,
   "push_configured": true,
   "fcm_configured": false,
