@@ -1,31 +1,31 @@
 {
-  "generated_at": "2026-12-31T18:53:43.107426+00:00",
+  "generated_at": "2026-12-31T23:56:45.632297+00:00",
   "status": "ok",
   "monitoring_enabled": true,
   "macro": {
-    "treasury_10y": 5.206000328063965,
-    "treasury_10y_change_bp": 15.000009536743113,
-    "wti": 80.55999755859375,
-    "wti_change_pct": 5.500257876730319,
-    "brent": 89.48999786376953,
-    "brent_change_pct": 2.826610500950455,
-    "nasdaq_level": 24358.435546875,
-    "nasdaq_change_pct": -1.501768961245864,
-    "sox_level": 9281.5048828125,
-    "sox_change_pct": -2.210905036679167,
-    "vix": 18.700000762939453,
-    "vix_change_pct": 11.17717658873525,
-    "dollar_index": 107.43099975585938,
+    "treasury_10y": 5.199999809265137,
+    "treasury_10y_change_bp": 14.399957656860323,
+    "wti": 80.63999938964844,
+    "wti_change_pct": 5.605027167478394,
+    "brent": 90.26000213623047,
+    "brent_change_pct": 3.7113678067774103,
+    "nasdaq_level": 24493.16796875,
+    "nasdaq_change_pct": -0.9569513274238384,
+    "sox_level": 9339.9208984375,
+    "sox_change_pct": -1.595439185886982,
+    "vix": 17.690000534057617,
+    "vix_change_pct": 5.172418876446905,
+    "dollar_index": 107.4469985961914,
     "macro_score": 0,
     "tech_bias": "strong_negative",
-    "summary": "Tech bias strong negative. Nasdaq -1.50%, SOX -2.21%, US10Y 5.21, WTI +5.50%. Geopolitica: Oil surges 7% as Trump weighs resuming Iran strikes - Reuters",
+    "summary": "Tech bias strong negative. Nasdaq -0.96%, SOX -1.60%, US10Y 5.20, WTI +5.61%. Geopolitica: Oil surges 7% as Trump weighs resuming Iran strikes - Reuters",
     "quote_times": {
-      "treasury_10y": "2026-12-31T18:35:00+00:00",
+      "treasury_10y": "2026-12-31T19:55:00+00:00",
       "wti": null,
       "brent": null,
-      "nasdaq": "2026-12-31T18:50:00+00:00",
-      "sox": "2026-12-31T18:50:00+00:00",
-      "vix": "2026-12-31T18:35:00+00:00"
+      "nasdaq": "2026-12-31T21:00:00+00:00",
+      "sox": "2026-12-31T21:00:00+00:00",
+      "vix": "2026-12-31T21:15:00+00:00"
     },
     "geopolitical_risk_score": 44,
     "geopolitical_risk_status": "INDEXED_INDICATIVE",
@@ -38,122 +38,9 @@
     ]
   },
   "catalysts": [],
-  "movers": [
-    {
-      "ticker": "TSM",
-      "company": "Taiwan Semiconductor",
-      "category": "Semiconductors",
-      "priority": "high",
-      "satispay_status": "check",
-      "current_change_pct": -1.14,
-      "short_term_change_pct": 0.09,
-      "relative_volume": 8.62,
-      "quote_at": "2026-12-31T18:50:00+00:00",
-      "early_move": true,
-      "status": "ANOMALY_NOT_A_CATALYST",
-      "tradingview_symbol": "TSM"
-    },
-    {
-      "ticker": "OXY",
-      "company": "Occidental Petroleum",
-      "category": "Energy",
-      "priority": "normal",
-      "satispay_status": "check",
-      "current_change_pct": 0.61,
-      "short_term_change_pct": 0.17,
-      "relative_volume": 2.17,
-      "quote_at": "2026-12-31T18:50:00+00:00",
-      "early_move": true,
-      "status": "ANOMALY_NOT_A_CATALYST",
-      "tradingview_symbol": "OXY"
-    },
-    {
-      "ticker": "ASML",
-      "company": "ASML Holding",
-      "category": "Semiconductor Equipment",
-      "priority": "high",
-      "satispay_status": "check",
-      "current_change_pct": -1.5,
-      "short_term_change_pct": 0.13,
-      "relative_volume": 1.71,
-      "quote_at": "2026-12-31T18:50:00+00:00",
-      "early_move": true,
-      "status": "ANOMALY_NOT_A_CATALYST",
-      "tradingview_symbol": "ASML"
-    },
-    {
-      "ticker": "STM",
-      "company": "STMicroelectronics",
-      "category": "Europe Semiconductors",
-      "priority": "normal",
-      "satispay_status": "check",
-      "current_change_pct": -0.77,
-      "short_term_change_pct": 0.2,
-      "relative_volume": 1.53,
-      "quote_at": "2026-12-31T18:50:00+00:00",
-      "early_move": true,
-      "status": "ANOMALY_NOT_A_CATALYST",
-      "tradingview_symbol": "STM"
-    },
-    {
-      "ticker": "NBIS",
-      "company": "Nebius Group",
-      "category": "AI / Cloud",
-      "priority": "critical",
-      "satispay_status": "check",
-      "current_change_pct": -3.3,
-      "short_term_change_pct": 0.01,
-      "relative_volume": 6.31,
-      "quote_at": "2026-12-31T18:50:00+00:00",
-      "early_move": false,
-      "status": "ANOMALY_NOT_A_CATALYST",
-      "tradingview_symbol": "NBIS"
-    },
-    {
-      "ticker": "DDOG",
-      "company": "Datadog",
-      "category": "Cloud / Software",
-      "priority": "normal",
-      "satispay_status": "check",
-      "current_change_pct": -2.07,
-      "short_term_change_pct": 1.71,
-      "relative_volume": 2.65,
-      "quote_at": "2026-12-31T18:50:00+00:00",
-      "early_move": false,
-      "status": "ANOMALY_NOT_A_CATALYST",
-      "tradingview_symbol": "DDOG"
-    },
-    {
-      "ticker": "SHOP",
-      "company": "Shopify",
-      "category": "E-commerce / Software",
-      "priority": "normal",
-      "satispay_status": "check",
-      "current_change_pct": -2.58,
-      "short_term_change_pct": 0.59,
-      "relative_volume": 1.95,
-      "quote_at": "2026-12-31T18:50:00+00:00",
-      "early_move": false,
-      "status": "ANOMALY_NOT_A_CATALYST",
-      "tradingview_symbol": "SHOP"
-    },
-    {
-      "ticker": "ENPH",
-      "company": "Enphase Energy",
-      "category": "Clean Energy",
-      "priority": "normal",
-      "satispay_status": "check",
-      "current_change_pct": -2.01,
-      "short_term_change_pct": 0.67,
-      "relative_volume": 1.71,
-      "quote_at": "2026-12-31T18:50:00+00:00",
-      "early_move": false,
-      "status": "ANOMALY_NOT_A_CATALYST",
-      "tradingview_symbol": "ENPH"
-    }
-  ],
+  "movers": [],
   "news_watch": {
-    "updated_at": "2026-12-31T18:53:32.948829+00:00",
+    "updated_at": "2026-12-31T23:56:35.218972+00:00",
     "open_market_required": false,
     "window_hours": 48,
     "status": "OK",
@@ -163,7 +50,7 @@
         "status": "OK",
         "fetched": 16,
         "recent": 16,
-        "accepted": 15
+        "accepted": 14
       },
       {
         "area": "Russia / Ucraina",
@@ -177,14 +64,14 @@
         "status": "OK",
         "fetched": 16,
         "recent": 16,
-        "accepted": 9
+        "accepted": 8
       },
       {
         "area": "Titoli tech e AI",
         "status": "OK",
         "fetched": 16,
         "recent": 16,
-        "accepted": 7
+        "accepted": 5
       },
       {
         "area": "Farmaceutica e settori",
@@ -196,44 +83,116 @@
     ],
     "geopolitics": [
       {
-        "title": "Ukraine and Russia exchange prisoners and airstrikes as second holiday ceasefire commences - Washington Examiner",
-        "source": "Washington Examiner",
-        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNRnJnd3ZKMU0yN3p2TU9OVERBUlRXRk1IQ3RPR2ZibnhkeFA3dVp3ZVZwUVFIaXowSDBOdTYxRjVZOS1zS1g0YkpnanNvSy11Z0hjU1dTaTRxeXBLQmFKSkdCY2VGWHFnZkYxX0tQNUdRQXpsTXQzTjNnX1dRemZfeHUzYm9KQUdWN3JDb2VmMXlrU0ZQcHNCSmJwdXVTWHh3T0FzczFmbkpuakh2YUE?oc=5",
-        "published_at": "2026-12-31T17:57:04+00:00",
-        "area": "Russia / Ucraina",
-        "classification": "POSSIBILE_ESCALATION_DA_VERIFICARE",
-        "verification_status": "INDICE_RSS_DA_VERIFICARE"
-      },
-      {
-        "title": "Russia and Ukraine enter 2-day New Year’s ceasefire and swap hundreds more prisoners - AP News",
-        "source": "AP News",
-        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQVC1BZzFBYkJaa1Q2TE15WVdXdkF4M0ZIZWFUS3BYMlQzSkVzSUxKaEhQeGVGdlRVdEFub0g2YzU0MnJmN1Q5SkdZd3AtQkFvNTN1MHp4elkyY0h5WnpJVUFsZEplUUpYZllFR3BHYm84UmZiOWdJV2lIekUtUzNKLUFMRDU0ZkJKc2c1YlF5NGlJZFBYNmdZbDFTdHdVY1pCZXgxUXd5bXpRQQ?oc=5",
-        "published_at": "2026-12-31T17:40:00+00:00",
+        "title": "‘Feel the silence,’ Zelensky urges Ukrainians, as ceasefire with Russia largely holds - AppleValleyNewsNow.com",
+        "source": "AppleValleyNewsNow.com",
+        "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOS2J0dmVGQjJ3aFp2MjM5UFpycFctUWlLTTU5SkZkbHVBa3dqdzJQVWdwbXMyb0k1ZnUweXRIX3lSc1JLUE9fekkyOVJfaUkzX0YxT1N2eFdzY2czR0ZNS2R2a0U3MF9IVmkxX1hEWVdRZDRqcGc2YUgtdWRBNlEtUXpJdE9oLUtYOGY5TkJQM1J3a0ZKNFU3MTNKQWVBTEhoUC01OTl2cFVwMjRoTXdqQXpNYTZxWUZEYTRtOXBQQURsNnR0c0E4bGlIVGVCdGY5bFhkblhmSF9DcGFUTllwRjY2V2RGcVBPRUtLTDhTZXpDVmJ4ZC1DMzhNS0RzTTRVaFdtM1JzMmVZN3h4eVVZ?oc=5",
+        "published_at": "2026-12-31T23:16:55+00:00",
         "area": "Russia / Ucraina",
         "classification": "CONTESTO_NON_CLASSIFICATO",
         "verification_status": "INDICE_RSS_DA_VERIFICARE"
       },
       {
-        "title": "Russian FPV drone kills 33-year-old civic activist fighting on Ukraine's front line - The Kyiv Independent",
-        "source": "The Kyiv Independent",
-        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPeHZSRnFSYkVETFFyOXJGcUsxSm5ySDBLNXBFTUZSdmZDYU05QXpHUy1wUW1WZW5XSzBMV3QyXzdJeElxam93NVZuclp1NFpDU3g3RFRpcjFMczVDcjBaVVlSaG1lWUQ2cktHMEZDMmRiZjBFb1NoOFQyNTl0aWtwNFkzSld5TXR0Yml1SVltWU1wMnBPX1E4bWFOQW5iYnowTnNpSG4zTHp6U0hIOE9MZw?oc=5",
-        "published_at": "2026-12-31T17:35:51+00:00",
+        "title": "Trump says will extend China trade truce - AFP.com",
+        "source": "AFP.com",
+        "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB1RVI4Xy0zYll5NnRlWmZEYkFESTlxQzlOQl8wejFqa2RUVmhpM096VEZkRERSazl1YTh0YWRkekpsc2JsS2doa0Zxcw?oc=5",
+        "published_at": "2026-12-31T23:01:35+00:00",
+        "area": "USA / Cina / Taiwan",
+        "classification": "CONTESTO_NON_CLASSIFICATO",
+        "verification_status": "INDICE_RSS_DA_VERIFICARE"
+      },
+      {
+        "title": "The Case for Selling American AI Chips to China (opinion) - Yahoo",
+        "source": "Yahoo",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZmVwSmFIeFZqNEo4bktZb3lkR0dtV0lkNkl6bzVCTGhhTWkxd0hyZkRqZ0xrVkhJdjNlRktTMlh4QjdsalpFZjZsT1cteEY5OVJoLVJqLWlVMXg5Z3pKSmRUMVpCNUZTOW8xd1hXSWI2UWxKVFpDeklyWHRaMFB3WGVrUHJZOFZMVEhBWFlobWZWWEUz?oc=5",
+        "published_at": "2026-12-31T20:41:55+00:00",
+        "area": "USA / Cina / Taiwan",
+        "classification": "CONTESTO_NON_CLASSIFICATO",
+        "verification_status": "INDICE_RSS_DA_VERIFICARE"
+      },
+      {
+        "title": "Russia, Ukraine trade accusations of breaking New Year truce as 700 POWs are exchanged - Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUHQ5YnQ0MUxpdTU2azRjMk1XcjJhT0NSN0M1S1JYQjZsdUxQUHFXT2cyQlFRNF9maGN6Zlg2TnJBVFRNRXVVU0NiR0VBQS1pRjd6ZUZhWG9xekFNRkloYXNVUGhrcnlsSllMckpLTjhhaE84MzhPRzF0U29tOHNRM0xwRFE2TC1lOU5VdnZRYUNZYjFHeFRzUW5pSXNaT0tVQ2pKRTRJVnhZNmxLa29JZndfTTl2cGNXdWl3?oc=5",
+        "published_at": "2026-12-31T20:15:36+00:00",
+        "area": "Russia / Ucraina",
+        "classification": "CONTESTO_NON_CLASSIFICATO",
+        "verification_status": "INDICE_RSS_DA_VERIFICARE"
+      },
+      {
+        "title": "Russia, Ukraine trade ceasefire violation accusations - Washington Times",
+        "source": "Washington Times",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNNXhJbXlnblNZekFDUkxSRWM0c2lETEdrT0EwZDRCZUV2M3l3MXVDYWtlNTdVTGtLc25mdjNtUE5FbVVmQmNKRm9xSmtGMDVnd0s4amFWeUczYW9NNHZwNkJCUER0eEVmbDZIZVpHbU90V0VSTTFRS2U2eHpNdDBUWEU3Zk84SEFIVF9iTFRreThaUFRxVERNMGVSSnlLYkEtQXJZQg?oc=5",
+        "published_at": "2026-12-31T20:13:38+00:00",
+        "area": "Russia / Ucraina",
+        "classification": "CONTESTO_NON_CLASSIFICATO",
+        "verification_status": "INDICE_RSS_DA_VERIFICARE"
+      },
+      {
+        "title": "EXCLUSIVE: China reliant on foreign chipmaking gear as US curbs loom, records show - Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPYlAyczI1YzRJWUxseV9xdkt0VnlJX2I2cDhHNDlqc0hIZ0lzeTNEQU85ZjlNdGVpRWZZWTdaZWZfRFNtZ25iVkRuNThSZzlacFpheGJ2YkY5Wm1wNFFOLVlLZFlCWHlISmZMV05rdXA2Ni03SnV1X1QwcWJWbkhaT2psNUZvX3pPTHAyS1ptZk9xWDI4S2dvVEVBcVlibGNyakk0THpQUm1wcHdkWlh3NnZB?oc=5",
+        "published_at": "2026-12-31T20:10:27+00:00",
+        "area": "USA / Cina / Taiwan",
+        "classification": "CONTESTO_NON_CLASSIFICATO",
+        "verification_status": "INDICE_RSS_DA_VERIFICARE"
+      },
+      {
+        "title": "Oil surges 7% as Trump weighs resuming Iran strikes - Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMkF0elRIakw4V0NmeFFla2VLbmR5REJwSEl5RTVkem9jTDZvRUxRMUJaczZwNlE5TWhFUUFoNXpKam1hczNZQTlpS1JLWmg2NGgyU1JIcXUwRjJMeWNxTUN0bU5ld09UcERENTFmanNiRGM2TVljcTZCZ0cwUER3Y3h1SWFyOXRlYmlZclRxQUlSZC1jZks1NEJDQmU3dGdTNXBFb29ORUdaVmpjZGQxNDFKSQ?oc=5",
+        "published_at": "2026-12-31T20:03:15+00:00",
+        "area": "Medio Oriente / energia",
+        "classification": "POSSIBILE_ESCALATION_DA_VERIFICARE",
+        "verification_status": "INDICE_RSS_DA_VERIFICARE"
+      },
+      {
+        "title": "Israel's cabinet meets as Iran vows 'unlimited' response to any strike - Haaretz",
+        "source": "Haaretz",
+        "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNVG43bG1BSU1vM3JQTThydU9ZRnlNRU9Wa3piY3NERXZEaF8tQVdyWUJFZGxRUWhnamZkNDRGSFBuZXZNY3lobEdrSE9seU95Vm1MQ0YtZ1hONklKdENTbUJuUHl3RmdXVmhQY0d5RmRWa1RjSUlYNFljNkt5SVBaRlBoZFBNS2dYeWNuRWpFdFFFblFXY1VEMy1GSURVNk9GZzQ4STlCMlFwUnRRY01BT3NGTENnTXJlbHo3aTRiMXVlZjdJMzdzY2U1TkNBX0QxX3ZBa2E3VWlaVjQycVJqOG4zcjR4emNjR0tJUXhLUQ?oc=5",
+        "published_at": "2026-12-31T19:58:00+00:00",
+        "area": "Medio Oriente / energia",
+        "classification": "POSSIBILE_ESCALATION_DA_VERIFICARE",
+        "verification_status": "INDICE_RSS_DA_VERIFICARE"
+      },
+      {
+        "title": "Russia Violates New Year Ceasefire 3,940 Times in 21 Hours, Ukraine Reports - UNITED24 Media",
+        "source": "UNITED24 Media",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNZWxTQUQ4SlZGQ3FHS1BYa3FSbWMtdHhnQko0SjNzRUdhblM4OVoxeFlXQ1h1Q1M4VnpoaExsMUlUZ3BuaWZmVUU3M2tkcklDV2ZZWlVKbk1BNzBDZS1HSGdZUGIybGlYb0lLWDREblFrSm00RTZRMlhDNzZxcFpoUnRRNEhFRGpyZjF5bXBiNlJuM3RvQW0zaXVabHB4U25Ha2lqNThzeHR2MG8yMUVKRjRNZUpKaUpfeHRFRg?oc=5",
+        "published_at": "2026-12-31T19:22:38+00:00",
+        "area": "Russia / Ucraina",
+        "classification": "CONTESTO_NON_CLASSIFICATO",
+        "verification_status": "INDICE_RSS_DA_VERIFICARE"
+      },
+      {
+        "title": "Deadly attacks, deadlocked talks, a defiant regime: Why Trump is considering new strikes on Iran - CNN",
+        "source": "CNN",
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE91S2h5dXJuREgtZGdyNWV5emQySUxZaEhNTUhfNmE4RkItUFlNcGd1U0hqNTRBT1VHTnlUTlNiSV9vd3A5Q3g1Y25lV1Z5bTNUR1BRNGtFcVo2dFJjWnBYRjNpS2FkZ2lnMkJmRVFVek5UeWYxMkFmcUwzbw?oc=5",
+        "published_at": "2026-12-31T19:21:37+00:00",
+        "area": "Medio Oriente / energia",
+        "classification": "POSSIBILE_ESCALATION_DA_VERIFICARE",
+        "verification_status": "INDICE_RSS_DA_VERIFICARE"
+      },
+      {
+        "title": "Asian markets mixed as US-China trade truce offsets chip tensions - AFP.com",
+        "source": "AFP.com",
+        "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBCbTIwWEl6UGV5dWx1aHJ1ZVBtTGpTWHBqcUdCYVRIX3hrV0JXLW9MeDZRVEJMblE4WE0xSU96VzJSZjlUWlZ4aThQZw?oc=5",
+        "published_at": "2026-12-31T18:32:28+00:00",
+        "area": "USA / Cina / Taiwan",
+        "classification": "CONTESTO_NON_CLASSIFICATO",
+        "verification_status": "INDICE_RSS_DA_VERIFICARE"
+      },
+      {
+        "title": "Ukraine War, Day 1,771: New Year’s Ceasefire Begins - EA WorldView",
+        "source": "EA WorldView",
+        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5hOUxybzlqNDRGZmlGOXBYZ3pMclFDM1ozTDJrOTA2czB4ZVJpYm0xWFU1STlOc3dMTHZXTmtNTkJMOVJjdmw0eE1iMFpWUlFXSS1kUHAyUG51N0xSMnhScGtIcFdYaEVJNTM2UElmRXotdExQV2NucjBB?oc=5",
+        "published_at": "2026-12-31T18:27:32+00:00",
         "area": "Russia / Ucraina",
         "classification": "POSSIBILE_ESCALATION_DA_VERIFICARE",
         "verification_status": "INDICE_RSS_DA_VERIFICARE"
       },
       {
-        "title": "Ukraine Says 37 of 87 Identified Parts in Russia’s Kh-69 Missile Are US-Made - The Defense Post",
-        "source": "The Defense Post",
-        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPR1NzZVh6U25EbTEzMHdFM2RqX0hYeEVfMWY5WE1XTi1Ja3FxNkMzZ2VadE0wRDRXU1NwNmp4Z2FhYXNQZDZyWHNrTGJjSWV1VXIwQlI1ZFlkbTVCMWVzYzMxMEtTWnhiaExHM1BhUU1uVk4tTzVUbHIxWXctaUhvMkFjOVNtdW5vbWh4OUxkZnc2MmlPZ2QtUDVsSFZqbC1XZl9JMnlBUXJfb0ZlUE41Zjd6d28?oc=5",
-        "published_at": "2026-12-31T17:35:02+00:00",
-        "area": "Russia / Ucraina",
-        "classification": "POSSIBILE_ESCALATION_DA_VERIFICARE",
-        "verification_status": "INDICE_RSS_DA_VERIFICARE"
-      },
-      {
-        "title": "Israel Convenes Security Cabinet Amid Fresh Iran Strike Risk - Bloomberg.com",
-        "source": "Bloomberg.com",
+        "title": "Israel Convenes Security Cabinet Amid Fresh Iran Strike Risk - Bloomberg",
+        "source": "Bloomberg",
         "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVGhwMnJfT1g5T0d3b3RhVHBkekg0ZnhUNnI0dDN0UnR5VzJSUFFtX1F4c0RYcDMxZ080a2k0SVNVQ2tBcTc5SUFHSVhUbHlYYmVwRWRGX05DN0F4WmhaVm5pVDM5ZmdRbGxQRE1VTGwzTFdyaVQ1YW1oNmpDallDRURPS2NjYy1XdWxEWmRhZHltaGlWVkRaLV9YV2s0ckJNd20yWERIRWh2ZVptVjh3M1BZWkFtZw?oc=5",
         "published_at": "2026-12-31T17:22:39+00:00",
         "area": "Medio Oriente / energia",
@@ -241,66 +200,12 @@
         "verification_status": "INDICE_RSS_DA_VERIFICARE"
       },
       {
-        "title": "Russia and Ukraine exchange prisoners but accuse each other of violating ceasefire - NBC News",
-        "source": "NBC News",
-        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNMlF3bE1POElPWVQ5RUVFVm00YmZkUFlrOTB2TVlxZEZzOHowMmdfWTFVTXJZTl9hVU1MLWJZRFFwZExoanZERzZ1bll4c04xSVBGUmtZWHZJMEtoV3VkRUtNeWQyRzdFNWJ4bEUwdFJFM0dCcEJvNFR4OTVQRzhhZDYyWlByNEp0M3pCYUJCUFJYQ005Z0QxRzBwRWYtLWQ3YndPVFNGQjVUSHM5VE9CSXE1SzdmSGVVQ1p2R2M4aGJHcGs?oc=5",
-        "published_at": "2026-12-31T17:11:02+00:00",
-        "area": "Russia / Ucraina",
-        "classification": "CONTESTO_NON_CLASSIFICATO",
-        "verification_status": "INDICE_RSS_DA_VERIFICARE"
-      },
-      {
-        "title": "Oil price jumps after Trump said to be weighing up fresh strikes on Iran - The Guardian",
-        "source": "The Guardian",
-        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQOEc1ZktESERwWUFIVy1PNVYxTzY5NVQ1eHd0VkJXbGZDcVQzUGkycC1teXN6MGo0M2RtV0hwR0ZyM3g5eTRTQ3c1THlXZEV3a2J1OEoyN19yTm1jaGphNHVPZ3hHRmJSOVNDT0N6dHZzVm05Zm5jRzNwRzdSN1NwQnRnc1lXeDI2OE9NRE1FS2JBcFZpd2d1U1pxeGhzNldzZy1YbQ?oc=5",
-        "published_at": "2026-12-31T17:04:00+00:00",
-        "area": "Medio Oriente / energia",
-        "classification": "POSSIBILE_ESCALATION_DA_VERIFICARE",
-        "verification_status": "INDICE_RSS_DA_VERIFICARE"
-      },
-      {
-        "title": "Oil surges 7% as Trump weighs resuming Iran strikes - Reuters",
-        "source": "Reuters",
-        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMkF0elRIakw4V0NmeFFla2VLbmR5REJwSEl5RTVkem9jTDZvRUxRMUJaczZwNlE5TWhFUUFoNXpKam1hczNZQTlpS1JLWmg2NGgyU1JIcXUwRjJMeWNxTUN0bU5ld09UcERENTFmanNiRGM2TVljcTZCZ0cwUER3Y3h1SWFyOXRlYmlZclRxQUlSZC1jZks1NEJDQmU3dGdTNXBFb29ORUdaVmpjZGQxNDFKSQ?oc=5",
-        "published_at": "2026-12-31T16:58:36+00:00",
-        "area": "Medio Oriente / energia",
-        "classification": "POSSIBILE_ESCALATION_DA_VERIFICARE",
-        "verification_status": "INDICE_RSS_DA_VERIFICARE"
-      },
-      {
-        "title": "China's response to export controls is a 'wild card,' but AI demand is unchanged: Ives (SMH) - Seeking Alpha",
-        "source": "Seeking Alpha",
-        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNTWU2NjVrb29MbmhvN2M5RTdLMkZta2FvR0Z0MUc1Z0c5dTkxQWRicjkxS2NnVkdiV29FZDUtWWJ4S1JWckQxdEIxMHZsSmZCV3Jyb2MxSDYzd3BvX1pRX1RxOTFrekpYQ05CVGRhSEZ1bHBBSDhRc2g1VXdyQWxGT0h2MXR1VHBLVFJraFlPdXRRd0h0NFM4RXdkbHotaEp5aEdwUHZ2UmVSOS15SEVWMm4wdlI0ems?oc=5",
-        "published_at": "2026-12-31T16:55:57+00:00",
-        "area": "USA / Cina / Taiwan",
-        "classification": "CONTESTO_NON_CLASSIFICATO",
-        "verification_status": "INDICE_RSS_DA_VERIFICARE"
-      },
-      {
         "title": "Houthis deploy mines at oil chokepoint in southern Red Sea, Saudi military says - CNBC",
         "source": "CNBC",
-        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPOVhQeXdiOFFnMng4TEFROGJIaS1UMUdRd1JaQUNpY3ZQVWtscGVaTGdCVXR2d1NSWTBqMDVlb0t0Mm5ySHF2N3VkMV9aNmpsTHZTY0FpU3IwUjRGbk40ZmlQNXFFTmNhU043c1JMM0EyRlRkamlZcGhZZHEyLXRSYjRXa04?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPOVhQeXdiOFFnMng4TEFROGJIaS1UMUdRd1JaQUNpY3ZQVWtscGVaTGdCVXR2d1NSWTBqMDVlb0t0Mm5ySHF2N3VkMV9aNmpsTHZTY0FpU3IwUjRGbk40ZmlQNXFFTmNhU043c1JMM0EyRlRkamlZcGhZZHEyLXRSYjRXa07SAYoBQVVfeXFMTkFQWTBsM1p5Q2xDeVYzbFgxNmNMYTQwN2xzQUlyZHJZdU9CZ2JibWJzcE8yNFdiM2xpRmh2ZHdOLWdYV0xLUUJ1WEpQQmJubWpyU1dsR0ZnNmpQZGprNDg4UF80eTFVYjlnOGZtcFhEZkNPUkVmTjhQa0VWMFh2bTB1eEpRNWlhWlB3?oc=5",
         "published_at": "2026-12-31T16:18:46+00:00",
         "area": "Medio Oriente / energia",
         "classification": "CONTESTO_NON_CLASSIFICATO",
-        "verification_status": "INDICE_RSS_DA_VERIFICARE"
-      },
-      {
-        "title": "Trump aims to soothe China on US chips law, analysts say - Taipei Times",
-        "source": "Taipei Times",
-        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBuLXk5Wlp4WHJSeWc0eHpJQ3dDcWtDbmwyWFdvRzVDaW1kMlRIUVNWSG1BTkI4dFpsa3c5eEVweXNabjJPdXIwMWN5UVZwdjdoMHdBOFdQYmlVcDlLNVU3V1RUZ0I5ZVV6Xzg0M0NrRjA5SUZfaTN5bWtB?oc=5",
-        "published_at": "2026-12-31T16:00:00+00:00",
-        "area": "USA / Cina / Taiwan",
-        "classification": "CONTESTO_NON_CLASSIFICATO",
-        "verification_status": "INDICE_RSS_DA_VERIFICARE"
-      },
-      {
-        "title": "Red Sea Shipping Threat Grows as Houthis Reportedly Deploy Naval Mines - Modern Diplomacy",
-        "source": "Modern Diplomacy",
-        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPRDVnby1NZ3NKNzlPbDhReWpXWkEyeDFtOUhqYURyYUZtc1E1dVprRUFUSzV6STJ6UHpQaXpGWVpkNXpxME9HcTZWTzRvcmZhaXlrbG40Rm0wMHN2YkZuTkxDa1c3SWM1MmE2aTZSTm14VTA4RWExZkotbUV3THJaY0QxU2V3dTF2empsR0FhSmdvY0tzY1dOMW95RE5abEYtZ1BjbFFzMldMMmdiY0E?oc=5",
-        "published_at": "2026-12-31T15:42:45+00:00",
-        "area": "Medio Oriente / energia",
-        "classification": "POSSIBILE_ESCALATION_DA_VERIFICARE",
         "verification_status": "INDICE_RSS_DA_VERIFICARE"
       },
       {
@@ -311,60 +216,51 @@
         "area": "USA / Cina / Taiwan",
         "classification": "CONTESTO_NON_CLASSIFICATO",
         "verification_status": "INDICE_RSS_DA_VERIFICARE"
-      },
-      {
-        "title": "China pursues ‘launch-on-warning’ nuclear posture, new Pentagon report says - Military Times",
-        "source": "Military Times",
-        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPV3plSHYtbG02Zk1fX3hsMVE3NExCaUhQZkhfb2thSkNNZWVIZERkRlhFUUVlTnpSQzEyZldNcXBhTlVsc3RZNUlQQWNWU1BGYzEtcjBWTklmd2NaYVpRZ0taaW5TcHRwNHZXOTA1VWsxVEpkUHNXaTU4Rm8wRWZaeE40UzVZU0U3MmtQSDFFdjAtU2tTWG9VRGNXMVpUdVFxTWt2cTdJLXFLMUd2aGJ0MThVQWtEQncweTVpbXhweWZJSDhQTmFaYjZKWjZjeTdSWjZn?oc=5",
-        "published_at": "2026-12-31T14:44:49+00:00",
-        "area": "USA / Cina / Taiwan",
-        "classification": "POSSIBILE_ESCALATION_DA_VERIFICARE",
-        "verification_status": "INDICE_RSS_DA_VERIFICARE"
-      },
-      {
-        "title": "Is the China-US Trade War About to Restart? - The Diplomat – Asia-Pacific Current Affairs Magazine",
-        "source": "The Diplomat – Asia-Pacific Current Affairs Magazine",
-        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZ3d3Si00V3BMY2tFdnhwVkxaeG50Vzd2VUo2dy05T3M3UmNXSy00eEdFc2I1cUwwTUs4TFEyTkViTVdEc1dqX3NjQlBkRUhDT0UxbmtMTTZIR3Rtb3pBWnV0cjBXZ1FkZDc2WlVQTXlMOXBTZWN3OFd2QUhVanlpdQ?oc=5",
-        "published_at": "2026-12-31T14:43:22+00:00",
-        "area": "USA / Cina / Taiwan",
-        "classification": "POSSIBILE_ESCALATION_DA_VERIFICARE",
-        "verification_status": "INDICE_RSS_DA_VERIFICARE"
       }
     ],
     "corporate": [
+      {
+        "title": "Prediction: Nvidia Stock Will Trade at This Price by the End of 2027 - The Motley Fool",
+        "source": "The Motley Fool",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZWZwU1ZXTlliU3V0UlJ6WWFqd3BrbWxvUWx4aXVIYmxmWGxtM05YRUNRNVhCN0RmVGpCQmdRcFhaNUVBbmdleWF6UVl2SUVFTmV5MmgyWXhoMUNBa3g3d0lyVUQ4Vnh4d2FoR1VfWm9yLVkyc2t4MU5NaER3T1IwdF9mN2VzSU5kM2dHLWp6SFFLaVoxc1pydVFTWDFXTmFISkVsNmRpSmVkUjlMTVdN?oc=5",
+        "published_at": "2026-12-31T22:33:01+00:00",
+        "area": "Titoli tech e AI",
+        "classification": "NOTIZIA_SOCIETARIA_NON_VERIFICATA",
+        "verification_status": "INDICE_RSS_DA_VERIFICARE"
+      },
+      {
+        "title": "Stock Market Today, Dec. 31: Nvidia Ends 2026 Down Amid AI Chip Probe Fallout - The Motley Fool",
+        "source": "The Motley Fool",
+        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPcTUzd2t4QXl5NnU3aVlxSEY0Qzg0NVBjb25Jel9ZVWJvV01NdVF5UHdIN3dGYWg4VEhQdFVsaFVsbVhfenh2M1R0MFhmcGRMSFN3Z3l5Mk1PME9sZjc5R3lJUlRNdVFTU1RtUzNmREJpTlIyMVZ4ZnhsenRaRXduRWhSQVdrNjhmUVM3b0RQUG1iVWZfZ2xjSFlNN1ljSnZGbGNYTmlDRnRtTDNSV3p5UWRLVFBEcG04UWlfUHVxUlRmOWJxMlRiUkR1WjBwajhr?oc=5",
+        "published_at": "2026-12-31T22:19:21+00:00",
+        "area": "Titoli tech e AI",
+        "classification": "NOTIZIA_SOCIETARIA_NON_VERIFICATA",
+        "verification_status": "INDICE_RSS_DA_VERIFICARE"
+      },
+      {
+        "title": "Prediction: A $10,000 Investment in Nvidia on the First Trading Day of 2027 Will Be Worth This Much by Year's End - The Motley Fool",
+        "source": "The Motley Fool",
+        "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOMWJIaFFqdDZPcE9VRTZxc1dRSDVYNGJvdzBicGRQR0NhSVcyMmRpZWlPR0ZXM2tLY0lFMmhGVWZ5WlJLT295bWs3MENySS1GMWRQWFFpZlQ3eFM3MVY5WFBwVGZoRk5aT19ZSlM5cUQ0dW02dHY1S3VUR1ZsNE1uSFYtanZtZWF5djNQVnlFRXdZSE9jQ0VRX0lyS1ExLTNCMFdCNWlfWDUxOVRRTFJIZ2ZwRHMzZEs4T3hEQWlKajJBOE9raW55RXVrSEhXX3NweENDbDRVY2ZNNDRydjdUZ0YtQm9qOUZ5dHlfMnBn?oc=5",
+        "published_at": "2026-12-31T20:24:02+00:00",
+        "area": "Titoli tech e AI",
+        "classification": "NOTIZIA_SOCIETARIA_NON_VERIFICATA",
+        "verification_status": "INDICE_RSS_DA_VERIFICARE"
+      },
+      {
+        "title": "Nvidia to invest $6.8 billion in Samsung Electro-Mechanics’ AI chip substrate expansion - KED Global",
+        "source": "KED Global",
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA4UUxyMl8zZGF5bU0xRGVnWFVYaDE5aW90eVdidV90Qmo3cGJ2RWpOQWdySXlPZGpvY3NqZjM4UlJXeW9Ia1YzLWlLU2JhcUdVRjI5TXBHLS01NVhPanZjeGMtSEZibzdJaHRIOXp0czBQSEVTQkJlQm9LMA?oc=5",
+        "published_at": "2026-12-31T18:55:38+00:00",
+        "area": "Titoli tech e AI",
+        "classification": "NOTIZIA_SOCIETARIA_NON_VERIFICATA",
+        "verification_status": "INDICE_RSS_DA_VERIFICARE"
+      },
       {
         "title": "Pharma and Biotech Layoffs 2027: Which Drugmakers Are Cutting Jobs, and When? - Contract Pharma",
         "source": "Contract Pharma",
         "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOSjZhZ0tuVmN4Nk9IU19WUE9IS3BXNzN2MEdlcEV1QTRocHhHN3RiOFo4cGE2Y0dCaEMyS1NvYVJvM3A2ZnlEcUYzZUFPeTg5eFpJeWE0VXZjYVRXWS1RQ2hudDA0NkZNQXBRYnhlb3BFZDdreU9BS0NIakVkTG5QTmNOMA?oc=5",
         "published_at": "2026-12-31T18:17:54+00:00",
         "area": "Farmaceutica e settori",
-        "classification": "NOTIZIA_SOCIETARIA_NON_VERIFICATA",
-        "verification_status": "INDICE_RSS_DA_VERIFICARE"
-      },
-      {
-        "title": "Groq seeks to dismiss employee lawsuit over $20bn Nvidia licensing deal - Financial Times",
-        "source": "Financial Times",
-        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPRzdfWWRxRUgzLVllcHF5Qkh5eUdPYXlONGxXcF9xTEZZUFpONGVScGRuMmFwamdvNE9GYkJCYkw1UVl6aGp3T25lOWd4UjlDaTVLcURQOXY5N2djMnpybWN4VHRvZmJPbVhLUGdja0wzQXR4OGZTWlpUeUh6bGV0T2dDSG0?oc=5",
-        "published_at": "2026-12-31T17:32:38+00:00",
-        "area": "Titoli tech e AI",
-        "classification": "NOTIZIA_SOCIETARIA_NON_VERIFICATA",
-        "verification_status": "INDICE_RSS_DA_VERIFICARE"
-      },
-      {
-        "title": "Nvidia: The Center Of The AI Trade Going Into 2027 (NASDAQ:NVDA) - Seeking Alpha",
-        "source": "Seeking Alpha",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOdFNkTnJydE1yNUR1ZEt6XzJRNm1mYUhhWGE2RUJBc1J1QlRhc3F3NXFTX1hnOVotS000Rk5QYmEzOVBUdW10RDVfVlUwRTQ4ajFCNDBPNHVVdWc2Qlk1Tl9wSDVJTUZuQ2hrWHRvcjEtSm1YQkdRMU5mMzYxSnpWQ1p1TkhuUHZucERMOS1RN1F3MDRY?oc=5",
-        "published_at": "2026-12-31T17:26:37+00:00",
-        "area": "Titoli tech e AI",
-        "classification": "NOTIZIA_SOCIETARIA_NON_VERIFICATA",
-        "verification_status": "INDICE_RSS_DA_VERIFICARE"
-      },
-      {
-        "title": "Experts name Nvidia, AI agents, drones as top events of 2026 - The Jerusalem Post",
-        "source": "The Jerusalem Post",
-        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9ablg3aEk2YzhQZkZGUFhZTnBIX0RUcHM3MDJ0Vm0ydEE1M0pUcno3aEJsajk5SzllZGpNeHZlZnpKeFg1YUhJUFloZEFjelZxSmZ0QmhnaHduY3pyNmE3Q2tFZ1pGTzNmWGJuQ1hBeG9kOVFsdmtVTg?oc=5",
-        "published_at": "2026-12-31T16:21:45+00:00",
-        "area": "Titoli tech e AI",
         "classification": "NOTIZIA_SOCIETARIA_NON_VERIFICATA",
         "verification_status": "INDICE_RSS_DA_VERIFICARE"
       },
@@ -392,15 +288,6 @@
         "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQVjhVbURrSThJeERuLUpYM3BCMmk2QUk5VGh2dmdvWEY1Y2huZGZFREpSTWJNcG9ReE5nU24tMGp2bUxVNjdLWFB5dWU1ZkhpbjZWUk9lcTUyNjF3ZmZNODJjSUNTWklMUDVJa3lBcjR1dXNQSjR2aFF2Y1BWY3h5OXB2MFFaclhxMVJOdE1BN3A1QVFHeWtNNzd3MXdzdFBlOWF0azFrN191RkxjdXhpZGtfSDNSS1IwLUpvNDFvVW4zbm4xbkZBcWdlcnlCYXVwdFc5dXphZ1BvcHJwQ3N5OExoUTQ?oc=5",
         "published_at": "2026-12-31T14:19:11+00:00",
         "area": "Farmaceutica e settori",
-        "classification": "NOTIZIA_SOCIETARIA_NON_VERIFICATA",
-        "verification_status": "INDICE_RSS_DA_VERIFICARE"
-      },
-      {
-        "title": "Micron, SK Hynix in focus as report says DRAM contract prices flatlined in December (MU) - Seeking Alpha",
-        "source": "Seeking Alpha",
-        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPeXNKSnplZm9KU2ltMXEyd1duaUZjZ3plNVJ0OGVuRVdvUllGNjBPZF9iWkFDM011QnRyVUF3a0RNVHJVYW5zZnNJakpaSzk2ckx2ajBoR0ZxMEt1d0sweldxWXhYYXhpUU1DdzhMaHFrUVpOTVNCdzhTVWxoZWViWlBSRWdPTUhfWXpaLWVXZkYxTUVtenlpUVQ2VlNaV2RwS05DeEFtM0VnVkVNX2lZc0F0RzBTWkJLakJSOQ?oc=5",
-        "published_at": "2026-12-31T13:32:14+00:00",
-        "area": "Titoli tech e AI",
         "classification": "NOTIZIA_SOCIETARIA_NON_VERIFICATA",
         "verification_status": "INDICE_RSS_DA_VERIFICARE"
       },
