@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T01:51:54.886927+00:00",
+  "generated_at": "2027-01-02T08:36:23.845695+00:00",
   "status": "ok",
   "monitoring_enabled": true,
   "macro": {
@@ -18,7 +18,7 @@
     "dollar_index": 107.44000244140625,
     "macro_score": 0,
     "tech_bias": "strong_negative",
-    "summary": "Tech bias strong negative. Nasdaq -0.96%, SOX -1.60%, US10Y 5.20, WTI +5.91%.",
+    "summary": "Tech bias strong negative. Nasdaq -0.96%, SOX -1.60%, US10Y 5.20, WTI +5.91%. Geopolitica: Renewed attacks on Iran put fresh upward pressure on oil prices - Reuters",
     "quote_times": {
       "treasury_10y": "2026-12-31T19:55:00+00:00",
       "wti": null,
@@ -27,14 +27,20 @@
       "sox": "2026-12-31T21:00:00+00:00",
       "vix": "2026-12-31T21:10:00+00:00"
     },
-    "geopolitical_risk_score": null,
-    "geopolitical_risk_status": "UNKNOWN_NO_RECENT_VERIFIED_HEADLINES",
-    "geopolitical_headlines": []
+    "geopolitical_risk_score": 53,
+    "geopolitical_risk_status": "INDEXED_INDICATIVE",
+    "geopolitical_headlines": [
+      {
+        "title": "Renewed attacks on Iran put fresh upward pressure on oil prices - Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPaGpXZmlheEV0VWFmZjBKR25fSTAxYTlmRmVpZFZnX3VxN1pQUTRMWjMzcV90ckRnZnY2djNjM1AzVG5uTVNOdVpoUVpUekpWT0dZdXd5UC05VHN6SFVWN2s4OG9TRjcxaU11UzFXNzduaVVQT1ZaTlNCdUlybVZCZHctbmcwWjc2LUJXX0dsR2ZLaWxnbHNDcnBwUHYzeGc2YmFtRERtcmRJUERUMlE?oc=5"
+      }
+    ]
   },
   "catalysts": [],
   "movers": [],
   "news_watch": {
-    "updated_at": "2027-01-02T01:51:44.511543+00:00",
+    "updated_at": "2027-01-02T08:36:13.788694+00:00",
     "open_market_required": false,
     "window_hours": 48,
     "status": "OK",
@@ -44,7 +50,7 @@
         "status": "OK",
         "fetched": 16,
         "recent": 16,
-        "accepted": 13
+        "accepted": 15
       },
       {
         "area": "Russia / Ucraina",
@@ -58,166 +64,175 @@
         "status": "OK",
         "fetched": 16,
         "recent": 16,
-        "accepted": 13
+        "accepted": 11
       },
       {
         "area": "Titoli tech e AI",
         "status": "OK",
         "fetched": 16,
         "recent": 16,
-        "accepted": 5
+        "accepted": 7
       },
       {
         "area": "Farmaceutica e settori",
         "status": "OK",
         "fetched": 16,
         "recent": 16,
-        "accepted": 10
+        "accepted": 9
       }
     ],
     "geopolitics": [
       {
-        "title": "US, Israel Attack Iran With Large-Scale Airstrikes; Massive MOAB ‘Mother of All Bombs’ Dropped - Air & Space Forces Magazine",
-        "source": "Air & Space Forces Magazine",
-        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPQVN4b3hYOTRCT2VrUktnTE5HaHlqRWFxMTdoS0xsdWxxTWVnemI2VXVRZzJyTWVXaDZtT3IxS0EwQ3JyQS14Y3RabDFFQVo4c2tTdjN3Q203dURjWkVHQkFodkRBR0xudlBsN1U1TWYwd2lkeFBMNEJubEJPYzVBc25fSTEwOGxIQk9ZMXByVXY5ZENFYTU0Ny1JMzR6dw?oc=5",
-        "published_at": "2027-01-02T01:32:51+00:00",
+        "title": "Ukraine says Russian attacks killed 16 during New Year ceasefire - Euronews.com",
+        "source": "Euronews.com",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNU1dVRUlOOHhPYlVkOGtYdFRMazJManZtVU4tNmQyVHFCWWxzb2FRZHZFMC1Ud3dHMEllS0J1OWNwanByS3MtSkdFakJNNDkycWg1eElTLXo0QkpqYV9wcjJGMUdPaFBnWE1kWjhHRUVoNWQ0SnhWTUxTRlZNc3kwQ2ZSNWktMS13WFFVV3pGbGlqVGp5RGl1OHNhWUZIelN1NEE?oc=5",
+        "published_at": "2027-01-02T08:18:11+00:00",
+        "area": "Russia / Ucraina",
+        "classification": "POSSIBILE_ESCALATION_DA_VERIFICARE",
+        "verification_status": "INDICE_RSS_DA_VERIFICARE"
+      },
+      {
+        "title": "US, Israel strike Iran in major escalation of 10-month-old war - Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZV9BSjkwOG1SWG8zZVExRVg0U0N1Mk1TSGN5cGJGREFnWFBWQzlqclNOUFR0YXNQTUVIQWMtYnBSckJ3a2VqOHNaOEFDN0dEb2J6bFIyMUhWclk0NEl0V3p2bDVxNXhseTFqNTRWSkxRUndtaTg5VVlFVFRQc2VzSDlLN0ZPQjhoZHh0c0lTT0dWSVRVQkd4b0xJMmlYREMxZlpIR2d4OXJXNUE?oc=5",
+        "published_at": "2027-01-02T07:58:41+00:00",
         "area": "Medio Oriente / energia",
         "classification": "POSSIBILE_ESCALATION_DA_VERIFICARE",
         "verification_status": "INDICE_RSS_DA_VERIFICARE"
       },
       {
-        "title": "Live updates: U.S., Israel launch new strikes against Iran - PBS",
-        "source": "PBS",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNSWg1UV9yN1dtSzlRbmFqZDRETUhGUklRSHNjOU4tMnZmQnkyN1FBcDZRSHAxNTlqemZzaF9aMFk2c2RQbnpSR2R0a2JSZ3o1LTR4NGEzdjYyaURfdEJGUmdaU1puSEU2SjBXeVVUajRUdkJISGY3blpNWkJETGo0enNQT21sbGZWQnFKNFctWXoxWXRq?oc=5",
-        "published_at": "2027-01-02T01:23:34+00:00",
+        "title": "Renewed attacks on Iran put fresh upward pressure on oil prices - Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPaGpXZmlheEV0VWFmZjBKR25fSTAxYTlmRmVpZFZnX3VxN1pQUTRMWjMzcV90ckRnZnY2djNjM1AzVG5uTVNOdVpoUVpUekpWT0dZdXd5UC05VHN6SFVWN2s4OG9TRjcxaU11UzFXNzduaVVQT1ZaTlNCdUlybVZCZHctbmcwWjc2LUJXX0dsR2ZLaWxnbHNDcnBwUHYzeGc2YmFtRERtcmRJUERUMlE?oc=5",
+        "published_at": "2027-01-02T07:51:58+00:00",
         "area": "Medio Oriente / energia",
         "classification": "POSSIBILE_ESCALATION_DA_VERIFICARE",
         "verification_status": "INDICE_RSS_DA_VERIFICARE"
       },
       {
-        "title": "US, Israel Launch Major Attack on Iran; Tehran Fires Missiles at Israel - الحرة",
-        "source": "الحرة",
-        "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1CaU1LYXBycGdpQnNYREZtVGNNQ1h3cXRyN1ZIR3BIbTU0eVM3LUNsclNKdFlVS1o2V1NveUtPdFlIQQ?oc=5",
-        "published_at": "2027-01-02T01:09:11+00:00",
+        "title": "US and Israel attack Iran again: What we know so far - Al Jazeera",
+        "source": "Al Jazeera",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNYUFtNXB2d3dNVm9sWU9zMjBlMUxxaHFSOXBqRU15WEc2Q080cXFNSFVtem1OOHdYbEZqaGpKLU1LOWIwUVRNcVF0S2haYTFPbFM4ejNKM2J1QUVuZlJRSTc4SVFOcU5WOVk5UW1Xb2RSTEh6MU5KM21ER2JBMjhJdWdnVWJScm85eGFSMVhqNzVTY1F3TVHSAZsBQVVfeXFMT2RDNEFpZWppTzZqYk5JMXhBYy1FTlZkSXlLMk9vdzFLd2hrSHBGa0c3WXdYcWo4T1JZLU1wZGtCZzVXOFlSeFJINkRhMkpCcGlZS3VKYjJvVmRmYUxlMk0tbXZRUHd1YldxcDVOQnFORGdYYzJ3VFd1aVg0ZmxmN2FUS1k3MElfcjdlRGdDY0tyQkRrdzJiLXUzS2s?oc=5",
+        "published_at": "2027-01-02T07:50:13+00:00",
         "area": "Medio Oriente / energia",
         "classification": "POSSIBILE_ESCALATION_DA_VERIFICARE",
         "verification_status": "INDICE_RSS_DA_VERIFICARE"
       },
       {
-        "title": "Here's where things stand as US and Israel attack Iran again and Tehran responds - ABC News - Breaking News, Latest News and Videos",
-        "source": "ABC News - Breaking News, Latest News and Videos",
-        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNLThsaTNLd0R5d1dUTXVMeUktZVlSZzJPOUFhaWFjMVNnOXJXVDh4eHJsZmJ4RDhEcWhaMFVHbXJJY19BXzFFcm9uUTF5eW1WaWY2c1o5VUhsaGQwRTlWbG5semhsSEVVeFNiQjZKSmVJcW93NEJxMHRTX3ZmUUlFdldqV1dvY25sWE9zY0RMb3d5RW1ET0paN9IBngFBVV95cUxNeVJ2YWFLYUJfWGpSX3Zyc250VGlsQzdjU251bmJKcDBZQ1pLTjZONFJWOWNjTG96ZWtCdHUyTW92OFZPemo5dWJ1VWxqYm8wamQzc2VoOWVuVFpuNTlvRmh5NVdlVHlNdzdoc1UxbUZLbndrYWZoeS0tNC1WbkQ0cmpFSmZ5bXFiYndxZE1FdkpRTTJSWDhKNXMyNXd3Zw?oc=5",
-        "published_at": "2027-01-02T01:00:03+00:00",
-        "area": "Medio Oriente / energia",
-        "classification": "POSSIBILE_ESCALATION_DA_VERIFICARE",
-        "verification_status": "INDICE_RSS_DA_VERIFICARE"
-      },
-      {
-        "title": "US-China trade tensions rise again - Medya Press",
-        "source": "Medya Press",
-        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA5dXNpd0MxYzNrX21fbG5XU3NuenhrTDdnRF9zSGxEMWtDcEhQTHlUNEk4ZFhRTWVYSTFLRWpjS1ZGeURDUVNLVVBJYUtrOG5XS01rZDhtVVRJbHV6LUhILWJVVlN4X3Z2MFE?oc=5",
-        "published_at": "2027-01-02T00:54:00+00:00",
+        "title": "Analysts say Trump aims to soothe China on US chips law - ET Manufacturing",
+        "source": "ET Manufacturing",
+        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPWnNRMDZQME5vWTFJdE5qVG0yV3FKNl9lQUhudnh0N2hnclBZN2JVcGVlWWRselZTYm5MMVYzZTV2c3lxQlBDeUlEWS1ELWNRVVNFeDRGMHF0ZjhoM2tUbTBRa2t4VFZLWFZLNHhWRzhZWUZVZ0txcDBwN3dfbW1Uekp6VzhJLUNPTEVfMy1YQUNSRk5lTzdrWGhNZFF4TUtfa3VpSDhZaXVUOE1Fdzd5UV9PS3ZFckoteFh5a2dqQXpmMUJraEZMSNIBzgFBVV95cUxQbVdlbDdGV1JKQ0J0a0Nzb2xXQzZQV05LVWNnanZYbWlKNFJfcEdmbDZxQTNMUXFhOW5BZWFqLTYzMzROODdadkJmOHdzSE1ISnVJanBmLW1aMVEwUEtsYk95NlplX1h3N0pnenRHa3JZX2pfMHpONjFtSFpNSktzVFE0WF82ZDFTUVhfQk9aZ09aX1cwOE0xTjQzTW81ME12QXhqamlkMk1IeG1iRjNlcEdrdmNETWdxWU5tVFNrRHlfMXkycjJIcngxTDV1QQ?oc=5",
+        "published_at": "2027-01-02T07:41:15+00:00",
         "area": "USA / Cina / Taiwan",
         "classification": "CONTESTO_NON_CLASSIFICATO",
+        "verification_status": "INDICE_RSS_DA_VERIFICARE"
+      },
+      {
+        "title": "Iran fires missiles in response to new joint US-Israeli attack - Al Jazeera",
+        "source": "Al Jazeera",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOUUdwaFlyZ181TnNmRUtIekVha0RzaTRtd19yVTNnaGFQRUlQZl9pTWYtUWRENERPNDY0WFAtNU01ZkhXSzRXWFMyU3VpV2dBbTlNV0QwWHVWX3lwYjlRMU00QkRxYUxReDJNWDRjWTIxVU5zanRNeGt5aktOaTltM0twbWZmbFoxYVFPRGk0N1dOdjMyc2wxdlRhbW8wOHJj0gGmAUFVX3lxTFBaaHZhYy1McGNBcW4zcmFtMHBJei1IaFI2UUZSOFhnZjZGbFRDb0owbEdyVzNxZUxpUjRGQTdpSmEweE1aUnBMTnVYc2pjMmYtWFplNUlGN0ZDX1NkQWdMdTYyOFlZMHhHbE92VkdrblV6dkxvRGdMVnBpaUEwVWZHMzd3QlJaTEZlLVRsYzNwaTNfUGhoRjFWSGRMZFRfS0lteTZfY3c?oc=5",
+        "published_at": "2027-01-02T07:34:15+00:00",
+        "area": "Medio Oriente / energia",
+        "classification": "POSSIBILE_ESCALATION_DA_VERIFICARE",
+        "verification_status": "INDICE_RSS_DA_VERIFICARE"
+      },
+      {
+        "title": "China vows to retaliate against US chip export controls - AFP.com",
+        "source": "AFP.com",
+        "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1reWVrWlQ0cFJsM3VzMjZNTk1SR2dxa04yaFV1OEE0cEtfTVBjRVFBY2ZPNFNUYkMxMC1oLXNMTWwtSnJnYVZuX0M4VQ?oc=5",
+        "published_at": "2027-01-02T07:00:22+00:00",
+        "area": "USA / Cina / Taiwan",
+        "classification": "CONTESTO_NON_CLASSIFICATO",
+        "verification_status": "INDICE_RSS_DA_VERIFICARE"
+      },
+      {
+        "title": "Ukraine Picks 33-Year-Old Colonel to Lead Drone Forces - Kyiv Post",
+        "source": "Kyiv Post",
+        "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1fU0ppWmFXQ3pZWjNRU1hZR0lDMkdlZlFSQ216R3I2dnU4eEEtMTBGTXFFTlhJTHpHT0IzRGhLT0lBQ0NSOHVIWkduUQ?oc=5",
+        "published_at": "2027-01-02T06:42:09+00:00",
+        "area": "Russia / Ucraina",
+        "classification": "POSSIBILE_ESCALATION_DA_VERIFICARE",
         "verification_status": "INDICE_RSS_DA_VERIFICARE"
       },
       {
         "title": "U.S. and Israel launch major strikes against Iran - Axios",
         "source": "Axios",
         "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB6SnR1TmdTejVnbFhselpxeGVaa1FlTC1EWUNoa3drd1Bac2hNcm5kdjJHVDJncGVKMTdiNndlWktteTM0TG0wOHdpbHdZQTA2N2Q0bl9XWlRUNkNnWkFZSFlQamNIMFNOSkhtbm1B?oc=5",
-        "published_at": "2027-01-02T00:42:58+00:00",
+        "published_at": "2027-01-02T06:34:21+00:00",
         "area": "Medio Oriente / energia",
         "classification": "POSSIBILE_ESCALATION_DA_VERIFICARE",
         "verification_status": "INDICE_RSS_DA_VERIFICARE"
       },
       {
-        "title": "Ukraine war briefing: Kyiv and Moscow accuse each other of multiple ceasefire violations as New Year’s truce ends - The Guardian",
-        "source": "The Guardian",
-        "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOMGNKUlZWei1Xcm1FbkdCazR4QkZDS2U5NzBSZTVZbV9GZFRfQ1JNUUpQTlJ1UWtEMWVJVFJPZFBmRTZJNXlRcEdSLThPT0F6RGtVUkV5NTFxSGZSQk0xQXkta1VUT1pzcWphdEN1N1QwblI2UUI0MFdzWldpb3JQdmx0OTRFbnZzQWcxc2pScTJTenVkeHhHdFY1aUtUUnkwSE4tMks3T3JBMzRFbEJUclRISnhOSUQzUkV0cGhyeGkxNERaV2tZVEI1dmF5MzY0bEpPTkkxWGdUWFZpRmZMeFZXQTlCb2YyV1FsX1Fn?oc=5",
-        "published_at": "2027-01-02T00:39:00+00:00",
+        "title": "Ukraine-Russia New Year truce ends amid fears of renewed missile strikes - South China Morning Post",
+        "source": "South China Morning Post",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNWVBoVzFsd2Zyd0kzNU9VNm9jeGwxRXdDUml6RjlKY0JoS2Jlcmx6bkJTbEQzdWtlcUNIOEF3TnZaMnItSkVkdzBEbXBPRXdoV0Y3b3JyaE5zR05TLUxzS05SOVNWOTE3ekpocWs5MVRiM2dZWW9zM09tQzlNU3ZWeFFQZnZMN01UMWVPcXFiZHZFZW1JMzdoTUQ2OUxqb3ZPTl9vMklTYmdOcmdmemFXMVl0UzR6TjhOZnBYZy1yOVllUQ?oc=5",
+        "published_at": "2027-01-02T05:53:52+00:00",
         "area": "Russia / Ucraina",
         "classification": "POSSIBILE_ESCALATION_DA_VERIFICARE",
         "verification_status": "INDICE_RSS_DA_VERIFICARE"
       },
       {
-        "title": "Missile alerts issued across Ukraine after New Year ceasefire ends - Al Jazeera",
-        "source": "Al Jazeera",
-        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdlptQlNVZFZMQWg2YUV6VEh2TGlISmcxTm0xdjZuZHkwdG5sQTRCb2pLVFBXa2JTSUJKci1FemdxWnZJQ18wSHlZNUtfVmlJdjU0d0hfN1JDWnJta0J2NTN4cmRieXRoS0JJeC1CcFhLeC1ESV9iQnIyMUpoY2E0WUt3RWdVSTJMUUFleE1LSzdEVjJEQVdpT002aDFQOV9pcGJ6eTVNWjRZUdIBrwFBVV95cUxQWFJZRHVaZkNlbk1jRHllXzF4M3ZlMUFWdjRkS3Z4X3ByQmZDb1poY0tDQm5TTUhvSHNBMS1odFh5Z083MDhvUFNDbnI0TEd0cnJkWUlwRHFRRk9vN3RPNjhhamVJMmtGY2ZUSmR5d2NjbHkzOEE4eXhuaEZQd2g3VVdxbWYyeUZDMzdmckJ3MjdGbzVjTng5WXllcVZUZXFXUUtscmtRTnN4cnN1ODNF?oc=5",
-        "published_at": "2027-01-01T23:44:39+00:00",
-        "area": "Russia / Ucraina",
-        "classification": "POSSIBILE_ESCALATION_DA_VERIFICARE",
+        "title": "US restricts China's access to AI chips following Nvidia scandal - Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUGkxZzlfdE9kQkx0d01taGduM05ZVU9vS1M3QkloeldPVGVUNmNPMjd5VTR1LVd4ZVFUS2NtajFENnV6YXFUcXdYT1FFV000bmFiRGx1MlJJRFZFc3FJejg4SHRpdjhiVmxkVGtqcUpGUkNERlExSlNfcDFaVmlJZU92Y3JyUWpiTTZtODlVRW9Ed1RFQy1VUjFzanEtZnpPYXBIWWE3dEpZSmJ5VGtKN3NjczJPVFhQMEE?oc=5",
+        "published_at": "2027-01-02T05:49:06+00:00",
+        "area": "USA / Cina / Taiwan",
+        "classification": "CONTESTO_NON_CLASSIFICATO",
         "verification_status": "INDICE_RSS_DA_VERIFICARE"
       },
       {
         "title": "Stocks rise on US-China trade truce in thin pre-Christmas trade - AFP.com",
         "source": "AFP.com",
-        "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5LbUszUnk0aFJnaVNTM3dZbzVuTDhjRlBMOTNvcFlZUFdaZy1mallQU2ZoSUkxT1k4cjlidm8xUS1tZ1lQZEkxREFNZw?oc=5",
-        "published_at": "2027-01-01T23:01:37+00:00",
+        "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1odmJ0bnFyQVNDOXJtUkZ6NnBsNW5kT0dyU0JfaVNlS1YtQjJEaWVGLWdKSmQ3dlRVRkxVMmowZXBYLUdBTWNXcEFhRQ?oc=5",
+        "published_at": "2027-01-02T05:03:43+00:00",
         "area": "USA / Cina / Taiwan",
         "classification": "CONTESTO_NON_CLASSIFICATO",
         "verification_status": "INDICE_RSS_DA_VERIFICARE"
       },
       {
-        "title": "US chip curbs on China set to become law, risking renewed trade tensions - Reuters",
-        "source": "Reuters",
-        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUGkxZzlfdE9kQkx0d01taGduM05ZVU9vS1M3QkloeldPVGVUNmNPMjd5VTR1LVd4ZVFUS2NtajFENnV6YXFUcXdYT1FFV000bmFiRGx1MlJJRFZFc3FJejg4SHRpdjhiVmxkVGtqcUpGUkNERlExSlNfcDFaVmlJZU92Y3JyUWpiTTZtODlVRW9Ed1RFQy1VUjFzanEtZnpPYXBIWWE3dEpZSmJ5VGtKN3NjczJPVFhQMEE?oc=5",
-        "published_at": "2027-01-01T22:45:17+00:00",
+        "title": "US restricts China’s access to AI chips following Nvidia scandal By Reuters - Investing.com",
+        "source": "Investing.com",
+        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOOVpfbmUwVHVieWg5czlQOXFJaWV1S3hqVEt4LXlWOGJWMVN3bmNfNW9QQzlKNTRjc2FweUdPSFR0WDRhMm9rRk53cTBObUZVeDFnSWZLbHNYa3dKS251VGdzZUN5aTZOYTVsUTd0WVJaN3J6SHc5TGtKVWd5azY0dks3VjZ3RldTZlZYN2NLcTFBYkljYzB2dXN3aElrZUZKUlVGeXBmbVREdVJidW03OG5LYnB4TzFBa1B4XzFzTXJxbFFlLWc?oc=5",
+        "published_at": "2027-01-02T04:36:34+00:00",
         "area": "USA / Cina / Taiwan",
         "classification": "CONTESTO_NON_CLASSIFICATO",
         "verification_status": "INDICE_RSS_DA_VERIFICARE"
       },
       {
-        "title": "Ukraine: Russian attacks kill 6 during ceasefire - Charleston Gazette-Mail",
-        "source": "Charleston Gazette-Mail",
-        "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQWk80WUxoRlh0ZU9RRXppZ2hCaDFUenRZdTZDdGpWdU4xWUk1bDM1d2dDRm92VHhQNU5fZE93cDdGZnJlbnlkVGc0NUMyZHJ6dmZnZERQdzlnQWppckh4MlVlRmd4ZXoycFZxZFJSX25RRF9pRWlEaGU1a2FuQnVnUzhxNlVUMUZ6X1loSGQ1NjRFTUlSZTZTcTFoS3pDN2tBQk1fQlJkdjlvN2l3V1hkNG4zZThjR0ZkVmxIYjdSZXBVNXZSWmVVQlE3OUN0cHRhZmJkNm50QkxtLUxa?oc=5",
-        "published_at": "2027-01-01T22:28:08+00:00",
-        "area": "Russia / Ucraina",
-        "classification": "POSSIBILE_ESCALATION_DA_VERIFICARE",
-        "verification_status": "INDICE_RSS_DA_VERIFICARE"
-      },
-      {
-        "title": "China tightens control over advanced robotics exports - Ticker News",
-        "source": "Ticker News",
-        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQN05McFBGZWJETEM2SFZHRmhGQU4tcGRrdnpyOHk3SmdfT1VfTjZkM2hJc0RRUkd1NUVxb0VwQkZaaUtxNkNZaHNjazF3MF9EUHQ3RXhuWUwtVWp4X0Z4a2RRcXExNnFsbC1JTnEzVWw1dFMyU3oxaVN3T3ZSeXB2N0hR?oc=5",
-        "published_at": "2027-01-01T22:17:42+00:00",
-        "area": "USA / Cina / Taiwan",
-        "classification": "CONTESTO_NON_CLASSIFICATO",
-        "verification_status": "INDICE_RSS_DA_VERIFICARE"
-      },
-      {
-        "title": "Missile alerts across Ukraine minutes after U.S.-brokered New Year ceasefire ends - NBC News",
-        "source": "NBC News",
-        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPaGhxaTRwakZOMHQ2ZTViVGRfY1NDc1RuSUVWVHNfb0N1SDZaLXBRNG5SUFVFMjFnYXBZX1pJZVY0alluM295RnNmVWNYRjRhaFY4OFI1c1hDWThySEpMWGRpdmpmQUctUWIzTDdYQlVrTlFxeVBSVWtPY3RXc2VGYXB6V2U0bGZOVUV3OTI3eUVYOGxWZFE?oc=5",
-        "published_at": "2027-01-01T22:03:58+00:00",
-        "area": "Russia / Ucraina",
-        "classification": "POSSIBILE_ESCALATION_DA_VERIFICARE",
-        "verification_status": "INDICE_RSS_DA_VERIFICARE"
-      },
-      {
-        "title": "Russia, Ukraine accuse each other of violations as fragile New Year ceasefire ends - France 24",
-        "source": "France 24",
-        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPeHVhNU1KaktDMEFIbmYxZEZ2cHBqRzJWUmFsMnRkUTQ2RHhrUllOT01odjRKbS1adERtRDFWT2NCR2N1LVNkWG02bWhnaFFPaW9xN3hhSFdDQ0JCVW1mVE42X05BVTJyZHlVcGRhLUJqdnpkdGQ4dEFDaDZOQUNoVGpJR05JMWI1LW1jeGowbml1VmdTd1ZCMjdwVXd2NUg3NDJLYWRCMndjWUtFZ2xJQTNRWU5BZGQyUHk0?oc=5",
-        "published_at": "2027-01-01T21:59:01+00:00",
+        "title": "Russia violated new year ceasefire killing six people, says Ukraine - The Guardian",
+        "source": "The Guardian",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPeHo2MG1QazdsWnhhbjhfU2w1LTFTNmxieGVIdjNYMTNBZEtHcTliSzJGNEpKTlFlRnNYR21ULWwyVGRLa2t0Rzk3aUtxV3AwckJlTWMzRDRIUU5IcnNYeE1VRk0yZG5ycmJxa05GUlIwSXNXUzFnMWdacTNZMDF0VmhLOGxRVmx0US1JZmdKaE44NXlDbkk4WGpEczlNcFNpY1lUc2FpemNxeWx6Tld1UGlB?oc=5",
+        "published_at": "2027-01-02T02:30:00+00:00",
         "area": "Russia / Ucraina",
         "classification": "CONTESTO_NON_CLASSIFICATO",
         "verification_status": "INDICE_RSS_DA_VERIFICARE"
       },
       {
-        "title": "China Supplies Drone Technology as Cuba, Nicaragua Bolster Military Defenses, U.S. Intelligence Says - The China-Global South Project",
-        "source": "The China-Global South Project",
-        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQTTQ1MDB5SnViRGVsYXR2THFSUHdraUNnbWRFSGhVdS1RdTZLWjFRYzI2SENjQ0gxN1ZFUXBTYUNiSmtpWDFiaGlJclBwYldOemtISDYycW1ENnl1YXVMbmpfYzZwNWJDZ1I1djB2cHFlUjZ2MnUzODVfaGJrN3liNXFaWFhVaUhXWGRMbzNaTGNzcHppa29PMk93?oc=5",
-        "published_at": "2027-01-01T21:35:41+00:00",
-        "area": "USA / Cina / Taiwan",
+        "title": "World in Brief: Russia-Ukraine ceasefire holds despite violation claims; Trump considers strikes on Iran - The Economist",
+        "source": "The Economist",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOd2tiZlhvTUxUZG9hTVlvNVVUTk9TX1A5MHF5UFBucnVac3hDTW53QWVETmtYT2lfR1Z1VjZvWHNWZU50R2VPbWdMUGlPWXNjMFFCTk5CSGxIZVJqckxZazg0SHJtSUJWazBOTzYyZTZlUjZjVnRNazBieXY4NE5PQUpjOWsyMXJzSjFFeXBnM3FLQmV1RS13?oc=5",
+        "published_at": "2027-01-02T00:09:09+00:00",
+        "area": "Russia / Ucraina",
         "classification": "POSSIBILE_ESCALATION_DA_VERIFICARE",
         "verification_status": "INDICE_RSS_DA_VERIFICARE"
       }
     ],
     "corporate": [
       {
-        "title": "AMD Was an $11 Stock 10 Years Ago. Here’s What a $1,000 Investment Became - 24/7 Wall St.",
-        "source": "24/7 Wall St.",
-        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSkNsUjY0bGJXNHRPbkFscWE1R1RlLXhsbGp2TV9vdE1BRGpEOTk0dVBMSHh1WS1FLWtoS3FDMHNKWEpMY1dJZ2w4ZlhhYXFiU3VVb1E1U05KaTZ4ZG90enJHbGlnT2NDUGFoX193dUYzekpSMDVzbVdBUHhOS3hSVUw2cTBvUFlSdFlJSWplZ1NYbEtQOHRWTURDSjR5c042LXpuR2dtZUNYMlVGUWRaOHpB?oc=5",
-        "published_at": "2027-01-01T23:07:00+00:00",
+        "title": "US restricts China's access to AI chips following Nvidia scandal - Yahoo Finance",
+        "source": "Yahoo Finance",
+        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE0xMFJlYnZKX05nVnNTUTZZT1AyeVVDZ2xQcW1YLXNaQkpGMGF5bFk5cjdEb19kOEdrcXhSejZ5dFRjc0oxdTdyUVBxUXg4V01pY3VwQ25CNVpvS3l6MEYzU3l6a0VkcTVaX3JoNzA3OVd5UGlOTzZCOQ?oc=5",
+        "published_at": "2027-01-02T05:26:15+00:00",
+        "area": "Titoli tech e AI",
+        "classification": "NOTIZIA_SOCIETARIA_NON_VERIFICATA",
+        "verification_status": "INDICE_RSS_DA_VERIFICARE"
+      },
+      {
+        "title": "AI Chip Shortage Through 2027: HBM Could Reach $200B - shattered.io",
+        "source": "shattered.io",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNRElCREdrNXZ4ejVhMW1tbWxTZXBVTkk2OTJUcjc1Mko3eG9IeDhkcjA4UFJNWjhUbnRKR25kMGxaTjRMVHJ3NFY0VDZXeFBpTFY5N0tnTFhqU2VFQ25yU0pIdWZ1bHYyWW9EcF92MmpielItN2syY0hocFRJeTNMemt2Q0pFakZuakxuQ0VQbC1pZw?oc=5",
+        "published_at": "2027-01-02T02:12:45+00:00",
         "area": "Titoli tech e AI",
         "classification": "NOTIZIA_SOCIETARIA_NON_VERIFICATA",
         "verification_status": "INDICE_RSS_DA_VERIFICARE"
@@ -277,28 +292,19 @@
         "verification_status": "INDICE_RSS_DA_VERIFICARE"
       },
       {
-        "title": "Alphabet Could Make as Many AI Chips as Nvidia Next Year. Here's What That Could Mean for Nvidia Stock in 2027. - Nasdaq",
-        "source": "Nasdaq",
-        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPcUdsSkxhamVVek9DNVVhckhwckVBQnJXdXJBSElwZWlkS2JiUUpNbzRpeTQtMmpzNkEwSEVvWEFqM2RsS2JzSkJyRVBYazl4NDI4Z2otMFdEZzNBa0RfVXJQS2ZVQTR5RGx4ZmwzRFJWLTBweDd5aE1OT3F1VGRyb3VCSnAwUDNqbG1jSE1wWG5OLXBQMUFJUzczT08xS253MUwzNmxWTnJxeTNzRlJ2c1pSQmVESk5SVV9aUGQtMA?oc=5",
-        "published_at": "2027-01-01T12:08:00+00:00",
-        "area": "Titoli tech e AI",
-        "classification": "NOTIZIA_SOCIETARIA_NON_VERIFICATA",
-        "verification_status": "INDICE_RSS_DA_VERIFICARE"
-      },
-      {
-        "title": "VERA Stock Surges After Drug To Treat Rare Kidney Disease Gets FDA Approval – Retail Sees The Move As Catalyst For Vera Therapeutics - Stocktwits",
-        "source": "Stocktwits",
-        "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxPWkdCOHhqN2ZtcmFxQUNfdW10TGtadFkxT2FFbG8ydjlkLWZUTmFaQnhjM0t0NDlXOGpFSmd4LVFqSHFweXg5S18xSC13R3hJc3VUaDNrRHc2WFl4SnRNa1ZlS0FQYVZ2LWFCLVRGaHVnLUxzZGFjS3pJWVIyVHF5X0pmSWQxSDQxeGc5c3FocnVSTW94MTBwemdYc2ZONTBXaHIyVmpIM0Y1Wk9SUy1KMGcweW1PczQtZ0drWUVxdHBLYXVZOUFidGlKUzd2Tlo1NkZFN1djVDJybjdUb2VYRVZRLTljdFVOc2tCSnVEcUZ0WlBZZE9QRmQ1cDJMSi1ET3VXZ0h1dXlPV2Q2UFdhdTlqTkZ3d2Q5T3Y1N0xvQQ?oc=5",
-        "published_at": "2027-01-01T11:06:38+00:00",
+        "title": "Alembic gets FDA final nod for osteoporosis drug - ETPharma",
+        "source": "ETPharma",
+        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNblhRU05UaGtQX1NCRTVmVWVIcHlDZ0dPTUoxck12bkpwaEF0aU5ReGdtMlp4eFhraThFcEtqcTBoMzJkX1pFX19RVUdZQTRseFJvd1JTUGNtYVp0X2o2Ull2N1JFTlA4SUZOT2Jlci1temZJVHFhRFFjcXJJNURPR0tiWWZaazFfU2JINS1IR21YOWkyTnUtNFRNbGFVRmVDcHVvbDkxaFpUXzIxU1lZdkVwNkdFRm1vOHhLemdWT05UM29mVTd2dnhva0VtNmxp0gHWAUFVX3lxTE1rS3JRM2pBak1kWGlpYkhlMjJiNDhSYjB6bkFoMEY5SFNfVU13NzJiQUN5ampjX3VBaVRyQzJfUEpRcG9uQl9ibnhyRlBCQVNSVzhzOUdxN0VlRWFLazJHZGEwT1ZOM3phalViSW9wTDNMMWxINnlid2tyZU1tUGZBVXBzaWRlVHBjVDByRmJ6SmtHNzFvZXBYSmFTOXFNY1JMT05UX2pmeDktRFJseVlLb1dTOWcxcUk1akJ3bkVZbVhQS3JCR1pQZkMzSHlzcU1Fb196cHc?oc=5",
+        "published_at": "2027-01-01T02:12:05+00:00",
         "area": "Farmaceutica e settori",
         "classification": "NOTIZIA_SOCIETARIA_NON_VERIFICATA",
         "verification_status": "INDICE_RSS_DA_VERIFICARE"
       },
       {
-        "title": "Alembic gets FDA final nod for osteoporosis drug - ETPharma",
-        "source": "ETPharma",
-        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNblhRU05UaGtQX1NCRTVmVWVIcHlDZ0dPTUoxck12bkpwaEF0aU5ReGdtMlp4eFhraThFcEtqcTBoMzJkX1pFX19RVUdZQTRseFJvd1JTUGNtYVp0X2o2Ull2N1JFTlA4SUZOT2Jlci1temZJVHFhRFFjcXJJNURPR0tiWWZaazFfU2JINS1IR21YOWkyTnUtNFRNbGFVRmVDcHVvbDkxaFpUXzIxU1lZdkVwNkdFRm1vOHhLemdWT05UM29mVTd2dnhva0VtNmxp0gHWAUFVX3lxTE1rS3JRM2pBak1kWGlpYkhlMjJiNDhSYjB6bkFoMEY5SFNfVU13NzJiQUN5ampjX3VBaVRyQzJfUEpRcG9uQl9ibnhyRlBCQVNSVzhzOUdxN0VlRWFLazJHZGEwT1ZOM3phalViSW9wTDNMMWxINnlid2tyZU1tUGZBVXBzaWRlVHBjVDByRmJ6SmtHNzFvZXBYSmFTOXFNY1JMT05UX2pmeDktRFJseVlLb1dTOWcxcUk1akJ3bkVZbVhQS3JCR1pQZkMzSHlzcU1Fb196cHc?oc=5",
-        "published_at": "2027-01-01T02:12:05+00:00",
+        "title": "Earnings Calendar for: - Yahoo Finance",
+        "source": "Yahoo Finance",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNMm9WbUdUWmlIRkxSamtDRHFSUXdpWV9UNVVzT211QzdQdkNtNEtHMkRreWJyQjRhcjZzUnMwU2lKSE9XemJQRHlJSE1wY0huYl8xY2FlS1h0MHJuaktVeFNJQzF2eVRtMV8tazBTTkoxN3YzYlZRS2h0NkpvdjRYREFtc0tlSEVGX2kxcURzVzlwdw?oc=5",
+        "published_at": "2027-01-01T00:24:12+00:00",
         "area": "Farmaceutica e settori",
         "classification": "NOTIZIA_SOCIETARIA_NON_VERIFICATA",
         "verification_status": "INDICE_RSS_DA_VERIFICARE"
